@@ -1,0 +1,202 @@
+[
+ {
+  "key": "m:mcallister2014",
+  "type": "USE",
+  "severity": "high",
+  "problem": "Deadlift profile cited as emg:direct, but the study tested only leg curl, good morning, glute-ham raise and RDL; no conventional deadlift was measured.",
+  "abstract_says": "during the leg curl, good morning, glute-ham raise, and Romanian deadlift (RDL)",
+  "fix": "Remove from deadlift or downgrade to emg:analog (RDL only); keep direct for knee-flexion-bw, good-morning, romanian-deadlift."
+ },
+ {
+  "key": "m:mcallister2014",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "'of the hinge family' is wrong: glute-ham raise and leg curl are knee-flexion exercises, not hinges; the abstract compares all four exercises.",
+  "abstract_says": "hamstring activity was maximized in the RDL and glute-ham raise",
+  "fix": "Compared the leg curl, good morning, glute-ham raise and Romanian deadlift (85% 1RM, 12 men); hamstring activity was highest in the RDL and glute-ham raise."
+ },
+ {
+  "key": "m:kinoshita2026",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Squat is cited as growth:direct, but the trained exercises were knee extension and leg press; no squat was trained.",
+  "abstract_says": "performed KE with one leg and LP with the contralateral leg",
+  "fix": "Squat: growth:analog (leg press -> squat). Leg-extension and leg-press stay direct."
+ },
+ {
+  "key": "m:kassiano2025",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Seated-leg-curl cited as growth:direct. Seated curl was only one of several exercises in a varied rotation (once a week), and the group with no leg curls grew posterior thigh just as much, so growth cannot be credited to the curl.",
+  "abstract_says": "CON-RE performed a 45\u00ba leg press and stiff-leg deadlift in every training session ... (CON-RE: +7.8-17.7% vs. VAR-RE: +7.5-19.3%, p > .05)",
+  "fix": "Seated-leg-curl: growth:analog/weak at best; the study cannot isolate a curl effect."
+ },
+ {
+  "key": "m:wilson2019",
+  "type": "FINDING",
+  "severity": "medium",
+  "problem": "Abstract reports increased RF thickness and pennation angle; VL thickness change and a 'no difference between groups' result are not stated. Study was primarily tensiomyography.",
+  "abstract_says": "significant overall increases in RF muscle thickness (p < 0.001, p\u03b72 = 0.969)",
+  "fix": "Untrained men, 6 weeks twice weekly with squat, deadlift or hip thrust as the only lower-body exercise: rectus femoris thickness and pennation angle rose overall. (Drop the vastus lateralis and between-group claims unless verified in full text.)"
+ },
+ {
+  "key": "m:bourne2017",
+  "type": "FINDING",
+  "severity": "medium",
+  "problem": "'Nordics favoured the semitendinosus' is not supported: both exercises raised ST volume and the difference was not significant.",
+  "abstract_says": "these increases were not significantly different (d=0.69, p=0.239)",
+  "fix": "MRI, 10 weeks: hip-extension training grew the biceps femoris long head more than Nordics did; both exercises grew the semitendinosus similarly."
+ },
+ {
+  "key": "m:krauseneto2025",
+  "type": "FINDING",
+  "severity": "medium",
+  "problem": "'accumulating weekly volume matters more than which hip exercise you pick' is not in the abstract; it also says the barbell hip thrust should be prioritised when glute max is the aim.",
+  "abstract_says": "single exercises, such as the barbell hip thrust, should be prioritized",
+  "fix": "Meta-analysis of 12 studies: resistance training has a moderate effect on glute max hypertrophy (SMD 0.71); many exercises (hip thrust, squats, leg press, kneeling hip extension) can grow it, and the hip thrust is favoured when glutes are the priority."
+ },
+ {
+  "key": "m:heaselgrave2019",
+  "type": "FINDING",
+  "severity": "medium",
+  "problem": "'27 was no better and trended worse' and 'more is not always more' are not supported: no significant between-group differences, effect sizes were moderate-large for 18 and 27 sets vs 9, 27 sets (5.4%) grew more than 9 (4.3%), and authors say 18-27 sets may give greater strength gains.",
+  "abstract_says": "effect-size estimates revealed that the magnitude of response was 'moderate to large' for MOD and HIGH when compared with LOW",
+  "fix": "Trained men did 9, 18 or 27 weekly biceps sets for 6 weeks: all groups grew (4.3%, 9.5%, 5.4%) with no significant group differences, so 9 sets sufficed to grow the biceps, though effect sizes favoured 18-27 sets."
+ },
+ {
+  "key": "m:difonza2026",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Straight-arm-pulldown cited as basis, but the review covers pulldown/rows/pull-up/pullover and says the pullover favours the pec rather than the lat, which cuts against the movement.",
+  "abstract_says": "the pullover appeared to preferentially activate the pectoralis major rather than selectively target the LD",
+  "fix": "Do not use as support for straight-arm pulldown lat activation; if kept, note the review found pullover-type work pec-dominant."
+ },
+ {
+  "key": "r:helms2016",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Article is a how-to for the RIR scale; it contains no rep-range, hypertrophy, grip/low-back-limit or exercise-specific data, so it supports none of the three rationales beyond 'use RIR'.",
+  "abstract_says": "THIS ARTICLE OUTLINES HOW TO INCORPORATE THIS NOVEL SCALE INTO A TRAINING PLAN",
+  "fix": "Cite only for using RIR to autoregulate; remove as support for hinge_accessory, press and pull rep ranges."
+ },
+ {
+  "key": "r:schoenfeld2016",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Cited for 'hypertrophy is load-agnostic', but this meta-analysis found a trend favouring heavy loads for hypertrophy; it has nothing on balance, hinge or stretch-loaded isolation limits.",
+  "abstract_says": "a trend was noted for superiority of heavy loading with respect to these outcome measures",
+  "fix": "Remove from lift_unilateral_lower, lift_hinge_accessory and iso_chest_back, or reword: low loads (<=50% 1RM) still build muscle in untrained people, with a trend favouring heavier loads."
+ },
+ {
+  "key": "r:lopez2021",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Does not support 'stop at 2-3 RIR' (all studies were to volitional failure) or '<=5 reps for strength' (high load defined as <=8RM). Isometric/timed-hold claim is not covered by this review.",
+  "abstract_says": "Including only studies that performed sets to volitional failure ... high-load (\u22648 RM)",
+  "fix": "lift_heavy_lower and timed_hold: cite only for load-independent hypertrophy when sets go to failure and greater strength with high loads (<=8RM); drop the RIR and isometric claims or source them elsewhere."
+ },
+ {
+  "key": "r:schoenfeld2015",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Supports load-agnostic hypertrophy (8-12 vs 25-35 reps) but did not test 3-6 reps, so it does not back the '3-6 for strength' clause for presses.",
+  "abstract_says": "a high-load RT routine (HL) where 8-12 repetitions were performed",
+  "fix": "Use only for hypertrophy being similar at 8-12 vs 25-35 reps with HL superior for strength; not for a 3-6 rep range."
+ },
+ {
+  "key": "m:blazevich2003",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Vertical-jump cited as growth:direct, but the sprint/jump-only group did unspecified combined sprint and jump training on top of sports training, after a 4-week standardisation that included resistance training.",
+  "abstract_says": "4 wk of sprint, jump, and resistance training in addition to their sports training (standardization)",
+  "fix": "Vertical-jump: growth:analog (general sprint/jump training); keep horizontal-jump and sprint drills analog."
+ },
+ {
+  "key": "m:monti2020",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Training was seated jumping on a sledge-trampoline machine (8 men, no control group), not vertical jumping with body weight.",
+  "abstract_says": "6 weeks of bilateral PLT on the tramp-trainer machine ... while the subject is sitting on a chair",
+  "fix": "Vertical-jump: growth:analog."
+ },
+ {
+  "key": "m:plotkin2023",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "'only the squat grew the quads and adductors' overstates a between-group difference; the abstract says changes were greater for squat, not that hip thrust produced none.",
+  "abstract_says": "mCSA changes were greater in SQ for the quadriceps [3.6 \u00b1 1.5 cm2 ...] and adductors [2.5 \u00b1 0.7 cm2 ...]",
+  "fix": "9-week volume-matched trial in untrained people: glute growth was similar for hip thrusts and squats; quadriceps and adductors grew more with squats. Higher hip-thrust glute EMG did not consistently predict growth."
+ },
+ {
+  "key": "m:wong2025",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "Authors say growth may not have occurred 'to an extent that would require vascular adaptation', not 'to any meaningful extent'; 'only' the BFR group is inferred.",
+  "abstract_says": "Muscle growth may not have occurred to an extent that would require vascular adaptation.",
+  "fix": "Re-analysis of the 179-person handgrip trial: the blood-flow-restriction group had a significant muscle-thickness change (P=0.018), and thickness change did not mediate strength gains; maximal training raised strength without being driven by growth."
+ },
+ {
+  "key": "m:calatayud2017",
+  "type": "USE",
+  "severity": "low",
+  "problem": "The 'roll-out plank' is an isometric plank variant, not an ab-wheel rollout; rollout should be analog.",
+  "abstract_says": "stable roll-out plank, suspended roll-out plank",
+  "fix": "Rollout: emg:analog."
+ },
+ {
+  "key": "m:collings2026",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Lunge cited as basis but no lunge was tested; step-up was the nearest exercise.",
+  "abstract_says": "eight common hip adductor exercises: squat, deadlift, sumo deadlift, step up, lateral slide, lying leg lift, and Copenhagen",
+  "fix": "Lunge basis should rest on step-up as an analogue, or be dropped."
+ },
+ {
+  "key": "m:ramirezcampillo2022",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Meta-analysis is of plyometric jump training; Olympic pulls are not plyometrics, so it is a weak basis for olympic-pull.",
+  "abstract_says": "effects of plyometric jump training (PJT) on body composition parameters",
+  "fix": "Keep for vertical-jump; drop for olympic-pull."
+ },
+ {
+  "key": "m:chen2018",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Abstract describes general kettlebell training in sarcopenic elderly women (whole-body ASM), with no mention of swings; very loose analog.",
+  "abstract_says": "an 8-week training intervention involving 60-min sessions twice a week",
+  "fix": "Kettlebell-swing: weak analog; flag as low confidence or drop."
+ },
+ {
+  "key": "m:paoli2016",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "Abstract does not list the exercises (lat pulldown, seated row, six-exercise programme) or say the participants were men; it also tested protein supplementation.",
+  "abstract_says": "Eighteen healthy young subjects were randomly assigned to a progressive eight-week RT program",
+  "fix": "Healthy young novices trained 8 weeks (normal vs high protein diet): whole-muscle latissimus dorsi CSA rose on MRI. Exercises are not named in the abstract."
+ },
+ {
+  "key": "m:fischer2025",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "Trapezius peak excitation was significantly lower in upper-half ROM, so mid-trap did not 'change little'.",
+  "abstract_says": "The TT exhibited significantly lower peak excitation in the upper-half ROM compared to the lower-half ROM (p = 0.042",
+  "fix": "Prone barbell row ROM had a medium, inconsistent effect: lats were higher in the upper-half range and mid-trapezius peak was lower; rear delt and biceps did not differ."
+ },
+ {
+  "key": "m:escamilla2006",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "Bent-knee sit-up was one of several exercises with the highest RF activity, not uniquely the most.",
+  "abstract_says": "rectus femoris EMG activities were greatest for the bent-knee sit-up, SAM, Ab Twister, Ab Rocker, and Ab Doer",
+  "fix": "The bent-knee sit-up was among the exercises with the highest rectus femoris activity."
+ },
+ {
+  "key": "m:schoenfeld2017",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "'This is where 10+ sets entered programming' is not in the abstract; the 10+ categorical effect was only a trend.",
+  "abstract_says": "showed a trend for an effect of weekly sets (P = 0.074)",
+  "fix": "Meta-analysis of 15 studies: each extra weekly set was associated with ~0.37% more gain (P=0.002); the <5, 5-9, 10+ categories showed only a trend."
+ }
+]

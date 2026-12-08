@@ -1,0 +1,771 @@
+{
+ "group": "pressing",
+ "papers": {
+  "lanza2024": {
+   "pmid": "39593465",
+   "doi": "10.1016/j.jbmt.2024.07.054",
+   "kind": "growth",
+   "finding": "Bench press only (MRI, vs controls): pec major, pec minor, anterior deltoid and triceps all grew more than controls; the medial deltoid grew less than every other muscle and was not among those that beat controls.",
+   "quote": "Individuals in the RT group demonstrated higher changes in CSA of the pectoralis major, pectoralis minor, anterior deltoid, and triceps brachii (P ≤ 0.019) than in the Control group. It was identified in the RT group higher increases in CSA of all muscles compared to medial deltoid (P ≤ 0.016), while pectoralis major demonstrated larger increases in CSA than pectoralis minor and triceps brachii (P ≤ 0.030).",
+   "source_read": "abstract"
+  },
+  "kikuchi2017": {
+   "pmid": "29541130",
+   "doi": "10.1016/j.jesf.2017.06.003",
+   "kind": "growth",
+   "finding": "Load-matched push-ups grew pectoralis major and triceps thickness just like light bench press (17.0 to 20.8 mm pec in both groups); biceps grew only in the bench group.",
+   "quote": "Significant increases in 1RM and muscle thickness (triceps and pectoralis major) were observed in bench-press group (1RM, from 60.0 ± 12.1 kg to 65.0 ± 12.1 kg, p < 0.01; triceps, from 26.3 ± 3.7 mm to 27.8 ± 3.8 mm, p < 0.01; pectoralis major, from 17.0 ± 2.8 mm to 20.8 ± 4.8 mm, p < 0.01) and in the push-up group (1RM, from 61.1 ± 12.2 kg to 64.2 ± 12.5 kg, p < 0.01; triceps, 27.7 ± 5.7 mm to 30.4 ± 6.6 mm, p < 0.01; pectoralis major, from 17.0 ± 2.8 mm to 20.8 ± 4.8 mm, p < 0.01). Biceps thickness significantly increased only in the bench-press group",
+   "source_read": "abstract"
+  },
+  "kohiruimaki2019": {
+   "pmid": "31466083",
+   "doi": "10.1055/a-0989-2482",
+   "kind": "growth",
+   "finding": "Suspended (sling) push-ups to failure grew the elbow extensors 16%, elbow flexors 3%, rectus abdominis 27% and external oblique 14%; rectus abdominis EMG reached 46-88% of max during sets.",
+   "quote": "After the training, muscle thickness of the elbow extensors (+16%) and flexors (+3%), as well as abdominal muscles (rectus abdominis: RA,+27%; external oblique: EO,+14%) significantly increased. ... EMG significantly increased when reaching failure in all muscles (RA: 46-88%, EO: 32-50%, IO: 19-52%, start-end), and was particularly high in RA.",
+   "source_read": "abstract"
+  },
+  "kotarsky2018": {
+   "pmid": "29466268",
+   "doi": "10.1519/JSC.0000000000002345",
+   "kind": "growth",
+   "finding": "Only 4 weeks: neither progressive push-up training nor bench press changed muscle thickness, though both raised 1RM — too short to show growth.",
+   "quote": "Subjects were randomly assigned to PUSH (n = 14) and BENCH (n = 9) groups and were trained 3 days per week for 4 weeks. ... No significant differences were found within groups for MT and MBP (p > 0.05).",
+   "source_read": "abstract"
+  },
+  "welsch2005": {
+   "pmid": "15903389",
+   "doi": "10.1519/14513.1",
+   "kind": "emg",
+   "finding": "With heavy sets, pec major and anterior deltoid activation did not differ between barbell bench, dumbbell bench and dumbbell fly; the fly had less relative time of activation.",
+   "quote": "Motor unit activation of both muscles was not significantly different during all 3 lifts. However, dumbbell flys had significantly less relative time of activation than did barbell or dumbbell bench presses.",
+   "source_read": "abstract"
+  },
+  "lauver2016": {
+   "pmid": "25799093",
+   "doi": "10.1080/17461391.2015.1022605",
+   "kind": "emg",
+   "finding": "Barbell bench flat vs inclined vs declined: the -15° decline gave lower-pec activity (100.4% MVIC) equal to flat (100.1%), while upper-pec activity in mid-concentric was higher at 30° (122.5%) and 45° (124%) than flat (98.2%) or decline (96.1%).",
+   "quote": "differences during 26-50% contraction duration were found for both the 30° [122.5 ± 10.1% maximal voluntary isometric contraction (MVIC)] and 45° (124 ± 9.1% MVIC) bench condition, resulting in greater sEMG compared to horizontal (98.2 ± 5.4% MVIC) and -15 (96.1 ± 5.5% MVIC). The sEMG of lower pectoralis was greater during -15° (100.4 ± 5.7% MVIC), 30° (86.6 ± 4.8% MVIC) and horizontal (100.1 ± 5.2% MVIC) bench conditions compared to the 45° (71.9 ± 4.5% MVIC) for the whole concentric contraction.",
+   "source_read": "abstract"
+  },
+  "luczak2013": {
+   "pmid": "26464884",
+   "doi": "10.1155/2013/612650",
+   "kind": "emg",
+   "finding": "Dumbbell bench, incline and shoulder press in women: anterior deltoid and upper trapezius activity ranked shoulder press > incline > bench; bench and incline gave more sternal pec activity than the shoulder press.",
+   "quote": "For the upper trapezius and anterior deltoid muscles, shoulder press activation was significantly greater than incline press which in turn was significantly greater than bench press across both phases. The bench and incline presses promoted significantly greater pectoralis major sternal activation compared to the shoulder press (both phases).",
+   "source_read": "abstract"
+  },
+  "christian2023": {
+   "pmid": "36026487",
+   "doi": "10.1519/JSC.0000000000004250",
+   "kind": "emg",
+   "finding": "Trained lifters: anterior deltoid activity was higher on incline barbell than on decline barbell or dumbbell; medial deltoid stayed below anterior deltoid in every bench variation.",
+   "quote": "Activation of AD was significantly higher during incline BB compared with decline BB and decline DB ( p ≤ 0.019). Activation of MD was significantly lower than that of AD across all modalities ( p ≤ 0.040).",
+   "source_read": "abstract"
+  },
+  "cogley2005": {
+   "pmid": "16095413",
+   "doi": "10.1519/15094.1",
+   "kind": "emg",
+   "finding": "Narrow-hand push-ups produced more pec major and triceps EMG than wide-hand push-ups.",
+   "quote": "The EMG activity was greater in both muscle groups during push-ups performed from the narrow base hand position compared with the wide base position (p < 0.05).",
+   "source_read": "abstract"
+  },
+  "youdas2010b": {
+   "pmid": "20664364",
+   "doi": "10.1519/JSC.0b013e3181cc23b0",
+   "kind": "emg",
+   "finding": "Push-ups drew triceps 73-109% MVIC and pec major 95-105% MVIC; the narrow hand position most favoured the triceps.",
+   "quote": "A push-up required considerable muscle activation of the triceps brachii (73-109% MVIC), pectoralis major (95-105% MVIC), SA (67-87% MVIC), and posterior deltoid (11-21% MVIC) whether performed using the conventional hand-on-floor position or the Perfect·Pushup™ handgrips. The NB hand position was most effective for preferentially activating the triceps brachii and posterior deltoid muscles.",
+   "source_read": "abstract"
+  },
+  "gottschall2018": {
+   "pmid": "29809073",
+   "doi": "10.1123/jab.2017-0063",
+   "kind": "emg",
+   "finding": "Load-normalised push-ups and bench presses showed few differences in prime-mover activity except more core activation on the push-up; narrow hands generally raised activation.",
+   "quote": "The results demonstrated that there were few differences between closed versus open chain exercises for the primary muscle groups with the exception of core activation. In addition, in general, narrow hand positions yielded greater activation",
+   "source_read": "abstract"
+  },
+  "intziegianni2026": {
+   "pmid": "41892990",
+   "doi": "10.3390/muscles5010018",
+   "kind": "emg",
+   "finding": "Diamond push-ups gave the highest relative pec major and triceps activation, then standard, then wide.",
+   "quote": "TB demonstrated statistically significantly higher RMS (mV) and normalized RMS (%) than PM (p < 0.05), in diamond, followed by standard and wide push-ups. ... Diamond push-ups elicited the highest relative activation for both the PM and TB.",
+   "source_read": "abstract"
+  },
+  "lin2026": {
+   "pmid": "41673781",
+   "doi": "10.1186/s13102-026-01582-3",
+   "kind": "emg",
+   "finding": "Push-ups at five body angles: with hands lower than feet (-30°) both suspended and floor push-ups drew more anterior deltoid, triceps and upper trapezius; higher angles favoured the pec.",
+   "quote": "Both TRX and stable-surface push-ups produced greater AD, TRI, UT, and SA activation at - 30° than at higher angles. CONCLUSION: TRX push-ups at higher inclinations (+ 30° to 0°) effectively target the pectoralis major, while lower angles (- 30°) preferentially increase activation of the anterior deltoid, triceps brachii, upper trapezius, and serratus anterior.",
+   "source_read": "abstract"
+  },
+  "herrington2015": {
+   "pmid": "25455253",
+   "doi": "10.1016/j.jelekin.2014.10.002",
+   "kind": "emg",
+   "finding": "Across press-up positions, EMG of pec major, anterior deltoid and the other shoulder muscles rose with the weight borne through the arms.",
+   "quote": "There was a high correlation between increased weight-bearing load and increased EMG activity for all muscles in stable base conditions.",
+   "source_read": "abstract"
+  },
+  "freeman2006": {
+   "pmid": "16540847",
+   "doi": "10.1249/01.mss.0000189317.08635.1b",
+   "kind": "emg",
+   "finding": "Across many push-up styles, the more dynamic (ballistic) push-ups required more muscle activation; the one-arm push-up loaded the spine most.",
+   "quote": "This study revealed that more dynamic push-ups (i.e., ballistic, with hand movement) required more muscle activation and higher spine load ... The one-arm push-up resulted in the highest spine compression.",
+   "source_read": "abstract"
+  },
+  "garciamasso2011": {
+   "pmid": "21701289",
+   "doi": "10.1519/JSC.0b013e3181e4f7ce",
+   "kind": "emg",
+   "finding": "Three plyometric push-ups compared: the fall (drop) push-up produced the highest pec, triceps and anterior deltoid activation and the highest impact forces.",
+   "quote": "There were differences among exercises for the mean muscle activation of the pectoralis major (PM; p < 0.001), triceps brachii (p < 0.001), external oblique (p < 0.005) and anterior deltoid (p < 0.001) ... The FPU exercise achieved higher levels of muscular activation in the agonist and synergist muscle groups, and greater impact forces and impact force development rates.",
+   "source_read": "abstract"
+  },
+  "garciacarrillo2023": {
+   "pmid": "37833510",
+   "doi": "10.1186/s40798-023-00631-2",
+   "kind": "review",
+   "finding": "Meta-analysis of upper-body plyometric training (4 to 16 weeks): a moderate effect on upper-limb muscle volume, but GRADE certainty was low or very low.",
+   "quote": "Training duration ranged from 4 to 16 weeks. ... and upper limbs muscle volume (moderate ES = 0.64, 95% CI = 0.20-1.08, p = 0.005, I2 = 0.0%). The GRADE analyses provided low or very low certainty for the recommendation of UBPT for improving physical fitness in healthy participants.",
+   "source_read": "abstract"
+  },
+  "saeterbakken2013": {
+   "pmid": "23096062",
+   "doi": "10.1519/JSC.0b013e318276b873",
+   "kind": "emg",
+   "finding": "Heavy shoulder presses: standing dumbbell pressing gave the highest deltoid activity; seated cut posterior deltoid ~25% and medial deltoid up to 15%; triceps was ~39% higher on standing barbell than dumbbell.",
+   "quote": "For medial deltoid, ~7% lower for standing barbell versus dumbbells (p = 0.050), ~7% lower for seated versus standing barbell (p = 0.062), 15% lower for seated versus standing dumbbell (p = 0.008); For posterior deltoid: ~25% lower for seated versus standing barbell (p < 0.001) ... For triceps, ~39% greater for standing barbell versus dumbbells (p < 0.001) ... the exercise with the greatest stability requirement (standing and dumbbells) demonstrated the highest neuromuscular activity of the deltoid muscles",
+   "source_read": "abstract"
+  },
+  "padovan2025": {
+   "pmid": "42713087",
+   "doi": "10.5114/jhk/205466",
+   "kind": "emg",
+   "finding": "High-density EMG: the front overhead press excited the anterior deltoid and pec more; the behind-the-neck press excited the posterior deltoid, upper trapezius and triceps more during the lowering phase.",
+   "quote": "During the ascending phase, the front-OHP showed a superior HD-sEMG amplitude of the anterior deltoid (ES = 1.03) and the pectoralis major (ES = 0.70). During the descending phase, the front-OHP showed a superior HD-sEMG amplitude of the anterior deltoid (ES = 1.00) and the pectoral major (ES = 0.74), while the back-OHP showed superior excitation of the posterior deltoid (ES = 1.11), the upper trapezius (ES = 0.72) and triceps brachii (ES = 2.01).",
+   "source_read": "abstract"
+  },
+  "teixeira2022": {
+   "pmid": "35992501",
+   "doi": "10.70252/SYAL7537",
+   "kind": "emg",
+   "finding": "Isometric pullover vs pulldown at five shoulder angles: pec major activity depended on the exercise-angle interaction, while lat and posterior deltoid activity changed with angle but not with exercise.",
+   "quote": "For iEMG PM, there was significant a main effect for joint positions (p < 0.001). There was a significant interaction between exercises and joint positions (p < 0.001). For iEMG LD, there was a significant main effect for joint positions (p < 0.001). There was no significant interaction between exercises and joint positions.",
+   "source_read": "abstract"
+  }
+ },
+ "movements": [
+  {
+   "profile": "bench-press",
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "ogasawara2013",
+     "ogasawara2012",
+     "brandao2020",
+     "lanza2024",
+     "kikuchi2017"
+    ],
+    "measured": [
+     "chest",
+     "triceps",
+     "front delt",
+     "side delt"
+    ],
+    "summary": "Bench-only training grows the pecs most, plus triceps and anterior deltoid (Lanza 2024 MRI); the medial deltoid grew least and not beyond controls."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "campos2020",
+     "welsch2005",
+     "lauver2016",
+     "christian2023",
+     "gottschall2018"
+    ],
+    "summary": "Bench EMG: front delt 21% vs side 5% MVIC (Campos); pec activity similar for barbell and dumbbell bench (Welsch); flat bench activates both pec regions (Lauver)."
+   },
+   "searches": [],
+   "credits": {
+    "chest": 1.0,
+    "triceps": 0.4,
+    "front delt": 0.5,
+    "side delt": 0.05
+   },
+   "changes": [],
+   "note": "MRI shows bench-only training grows the chest most, plus triceps and front delt; the side delt barely grew (Lanza 2024). Barbell and dumbbell versions activate the chest alike.",
+   "confidence": "high"
+  },
+  {
+   "profile": "incline-press",
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "chaves2020"
+    ],
+    "measured": [
+     "chest"
+    ],
+    "summary": "Incline training grew the upper-pec site more than flat pressing in untrained men (Chaves 2020); delts/triceps were not measured."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "rodriguezridao2020",
+     "lauver2016",
+     "luczak2013",
+     "christian2023",
+     "campos2020"
+    ],
+    "summary": "Front-delt activity rises with bench angle (Rodríguez-Ridao, Christian, Luczak dumbbell incline > flat); upper pec peaks mid-press at 30-45° (Lauver)."
+   },
+   "searches": [],
+   "credits": {
+    "chest": 1.0,
+    "front delt": 0.65,
+    "triceps": 0.5,
+    "side delt": 0.1
+   },
+   "changes": [],
+   "note": "Incline pressing grew the upper chest more than flat (Chaves 2020). Front-delt work rises with the bench angle — dumbbell incline sits between flat bench and shoulder press (Luczak 2013).",
+   "confidence": "medium"
+  },
+  {
+   "profile": "decline-press",
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": [],
+    "summary": "No training study of decline pressing that measured muscle size was found."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "lauver2016",
+     "christian2023"
+    ],
+    "summary": "At -15° the lower pec works as hard as on a flat bench (100.4% vs 100.1% MVIC) and the front delt less than on an incline (Christian 2023)."
+   },
+   "searches": [
+    "(\"decline\"[tiab]) AND (\"bench press\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])",
+    "(\"bench angle\"[tiab] OR \"bench inclination\"[tiab] OR \"decline bench\"[tiab] OR \"decline press\"[tiab]) AND (pectoralis[tiab])",
+    "(\"bench press\"[tiab]) AND (deltoid[tiab]) AND (\"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR \"muscle volume\"[tiab])"
+   ],
+   "credits": {
+    "chest": 1.0,
+    "triceps": 0.5,
+    "front delt": 0.3
+   },
+   "changes": [],
+   "note": "EMG only: a decline press works the lower chest as hard as a flat bench and uses less front delt than an incline press. No growth study of decline pressing exists.",
+   "confidence": "low"
+  },
+  {
+   "profile": "fly",
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "pinto2025"
+    ],
+    "measured": [
+     "chest"
+    ],
+    "summary": "Pec-deck flyes alone grew upper and lower pec thickness (Pinto 2025)."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "welsch2005",
+     "campos2020"
+    ],
+    "summary": "Dumbbell-fly pec and front-delt activation matched barbell and dumbbell bench at 6RM, with a shorter active time (Welsch 2005)."
+   },
+   "searches": [],
+   "credits": {
+    "chest": 1.0,
+    "front delt": 0.35,
+    "biceps": 0.05
+   },
+   "changes": [],
+   "note": "Pec-deck flyes alone grew the whole chest (Pinto 2025); dumbbell flyes activate the chest about as much as a bench press, over a shorter part of each rep (Welsch 2005).",
+   "confidence": "medium"
+  },
+  {
+   "profile": "push-up",
+   "applies_to": [
+    "Body-Up",
+    "Clock Push-Up",
+    "Incline Push-Up",
+    "Incline Push-Up Medium",
+    "Incline Push-Up Reverse Grip",
+    "Incline Push-Up Wide",
+    "Push Up to Side Plank",
+    "Push-Up Wide",
+    "Pushups",
+    "Pushups (Close and Wide Hand Positions)",
+    "Single-Arm Push-Up"
+   ],
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "kikuchi2017",
+     "kotarsky2018"
+    ],
+    "measured": [
+     "chest",
+     "triceps",
+     "biceps"
+    ],
+    "summary": "Load-matched push-ups grew pec and triceps thickness as much as bench press over 8 weeks (Kikuchi 2017); biceps did not grow; a 4-week trial was too short to show growth in either group."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "youdas2010b",
+     "cogley2005",
+     "gottschall2018",
+     "intziegianni2026",
+     "herrington2015",
+     "freeman2006"
+    ],
+    "summary": "Push-ups drive pec 95-105% and triceps 73-109% MVIC, show few prime-mover differences from a load-matched bench press, and activation scales with load on the hands."
+   },
+   "searches": [],
+   "credits": {
+    "chest": 1.0,
+    "triceps": 0.5,
+    "front delt": 0.5,
+    "abdominals": 0.15
+   },
+   "changes": [
+    {
+     "muscle": "chest",
+     "from": 0.85,
+     "to": 1.0,
+     "paper": "kikuchi2017",
+     "why": "Push-ups grew the pecs exactly as much as a load-matched bench press over 8 weeks."
+    },
+    {
+     "muscle": "triceps",
+     "from": 0.6,
+     "to": 0.5,
+     "paper": "kikuchi2017",
+     "why": "Triceps growth matched the bench (credited 0.4) and EMG patterns match the bench (Gottschall 2018); kept slightly above bench because push-up triceps EMG is high (Youdas 2010)."
+    }
+   ],
+   "note": "A push-up taken close to failure grew the chest and triceps as much as a bench press (Kikuchi 2017). Hands-elevated versions are lighter, so take them nearer failure.",
+   "confidence": "medium"
+  },
+  {
+   "profile": "NEW:feet-elevated-push-up",
+   "applies_to": [
+    "Decline Push-Up",
+    "Push-Ups With Feet Elevated"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "kikuchi2017"
+    ],
+    "measured": [],
+    "summary": "Inferred from flat push-up growth (Kikuchi 2017); no feet-elevated training study."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "lin2026"
+    ],
+    "summary": "With hands lower than feet (-30°) push-ups drew more anterior deltoid, triceps and upper trapezius; flatter angles favoured the pec."
+   },
+   "searches": [],
+   "credits": {
+    "chest": 0.9,
+    "front delt": 0.65,
+    "triceps": 0.55,
+    "traps": 0.1,
+    "abdominals": 0.15
+   },
+   "changes": [
+    {
+     "muscle": "chest",
+     "from": 0.85,
+     "to": 0.9,
+     "paper": "lin2026",
+     "why": "Flat push-ups grew the pec like a bench (Kikuchi 2017), but pec EMG shifts away as the feet rise, so slightly under a flat push-up."
+    },
+    {
+     "muscle": "front delt",
+     "from": 0.5,
+     "to": 0.65,
+     "paper": "lin2026",
+     "why": "Anterior deltoid activation was greater at -30° than at higher angles — like an incline press."
+    },
+    {
+     "muscle": "triceps",
+     "from": 0.6,
+     "to": 0.55,
+     "paper": "lin2026",
+     "why": "Triceps activation higher than a flat push-up, which is now 0.5."
+    },
+    {
+     "muscle": "traps",
+     "from": null,
+     "to": 0.1,
+     "paper": "lin2026",
+     "why": "Upper trapezius activation rose at -30°."
+    }
+   ],
+   "note": "Raising the feet shifts work toward the front delts, triceps and upper traps, like an incline press (Lin 2026).",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:close-grip-push-up",
+   "applies_to": [
+    "Incline Push-Up Close-Grip"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "kikuchi2017"
+    ],
+    "measured": [],
+    "summary": "Inferred from standard push-up growth; no narrow-grip push-up training study."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "cogley2005",
+     "youdas2010b",
+     "intziegianni2026",
+     "gottschall2018"
+    ],
+    "summary": "Narrow/diamond hand positions raised both triceps and pec EMG compared with standard and wide."
+   },
+   "searches": [],
+   "credits": {
+    "chest": 0.9,
+    "triceps": 0.75,
+    "front delt": 0.5,
+    "abdominals": 0.15
+   },
+   "changes": [
+    {
+     "muscle": "chest",
+     "from": 0.85,
+     "to": 0.9,
+     "paper": "cogley2005",
+     "why": "Narrow hands raised pec EMG too, but chest credit kept below a standard push-up as the triceps takes a larger share."
+    },
+    {
+     "muscle": "triceps",
+     "from": 0.6,
+     "to": 0.75,
+     "paper": "intziegianni2026",
+     "why": "Diamond/narrow push-ups gave the highest triceps activation of the hand positions tested."
+    }
+   ],
+   "note": "Close hands raise triceps and chest activity compared with wide hands (Cogley 2005; Intziegianni 2026). Could alternatively be merged into the close-grip-press profile.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:suspended-push-up",
+   "applies_to": [
+    "Suspended Push-Up"
+   ],
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "kohiruimaki2019"
+    ],
+    "measured": [
+     "triceps",
+     "biceps",
+     "abdominals"
+    ],
+    "summary": "8 weeks of suspended push-ups grew elbow extensors 16%, elbow flexors 3% and rectus abdominis 27%; pecs not measured."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "kohiruimaki2019",
+     "lin2026"
+    ],
+    "summary": "Rectus abdominis EMG reached 46-88% MVC near failure; TRX push-ups drew more pec activity than floor push-ups at flat-to-incline angles."
+   },
+   "searches": [],
+   "credits": {
+    "chest": 1.0,
+    "triceps": 0.6,
+    "front delt": 0.5,
+    "abdominals": 0.5,
+    "biceps": 0.1
+   },
+   "changes": [
+    {
+     "muscle": "chest",
+     "from": 0.85,
+     "to": 1.0,
+     "paper": "lin2026",
+     "why": "Suspended push-ups out-activated floor push-ups on the pec, and floor push-ups already grow it like a bench (Kikuchi 2017)."
+    },
+    {
+     "muscle": "abdominals",
+     "from": 0.15,
+     "to": 0.5,
+     "paper": "kohiruimaki2019",
+     "why": "Rectus abdominis grew 27% from suspended push-ups alone — a real abdominal stimulus."
+    },
+    {
+     "muscle": "biceps",
+     "from": null,
+     "to": 0.1,
+     "paper": "kohiruimaki2019",
+     "why": "Elbow flexors grew only 3%."
+    }
+   ],
+   "note": "Suspended push-ups alone grew the triceps 16% and the rectus abdominis 27% in 8 weeks (Kohiruimaki 2019) — they count as real ab work too.",
+   "confidence": "medium"
+  },
+  {
+   "profile": "NEW:plyometric-push",
+   "applies_to": [
+    "Plyo Push-up",
+    "Incline Push-Up Depth Jump",
+    "Drop Push",
+    "Heavy Bag Thrust"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [
+     "garciacarrillo2023"
+    ],
+    "measured": [],
+    "summary": "No primary study measured pec/triceps size after plyometric push-ups or bag thrusts; a meta-analysis of upper-body plyometrics found a moderate upper-limb volume effect at low certainty."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "garciamasso2011",
+     "freeman2006"
+    ],
+    "summary": "Drop (fall) push-ups produced the highest pec, triceps and anterior-deltoid activation of three plyometric push-ups; ballistic push-ups need more activation than standard ones."
+   },
+   "searches": [
+    "(\"plyometric push-up\"[tiab] OR \"plyometric push-ups\"[tiab] OR \"clap push-up\"[tiab] OR \"drop push-up\"[tiab] OR \"depth push-up\"[tiab] OR \"upper-body plyometric\"[tiab] OR \"upper body plyometric\"[tiab])",
+    "(plyometric[tiab] OR ballistic[tiab] OR explosive[tiab] OR clap[tiab]) AND (\"push-up\"[tiab] OR \"push-ups\"[tiab] OR \"push up\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])",
+    "(\"heavy bag\"[tiab] OR \"punching bag\"[tiab]) AND (electromyograph*[tiab] OR hypertrophy[tiab] OR \"muscle thickness\"[tiab])"
+   ],
+   "credits": {
+    "chest": 0.5,
+    "triceps": 0.35,
+    "front delt": 0.3,
+    "abdominals": 0.1
+   },
+   "changes": [
+    {
+     "muscle": "chest",
+     "from": null,
+     "to": 0.5,
+     "paper": "garciacarrillo2023",
+     "why": "Explosive sets are short, low-rep and stop far from failure; upper-body plyometric growth evidence is low-certainty, so half a set."
+    },
+    {
+     "muscle": "triceps",
+     "from": null,
+     "to": 0.35,
+     "paper": "garciamasso2011",
+     "why": "Triceps works hard per rep, but a plyometric set is brief."
+    },
+    {
+     "muscle": "front delt",
+     "from": null,
+     "to": 0.3,
+     "paper": "garciamasso2011",
+     "why": "Anterior deltoid active in plyometric push-ups."
+    },
+    {
+     "muscle": "abdominals",
+     "from": null,
+     "to": 0.1,
+     "paper": "freeman2006",
+     "why": "Ballistic push-ups demand more trunk activity, but not a growth stimulus."
+    }
+   ],
+   "note": "Explosive pushes train power. High muscle activity, but sets are short and far from failure, so each counts as about half a chest set.",
+   "confidence": "low"
+  },
+  {
+   "profile": "handstand-push-up",
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": [],
+    "summary": "No training study of handstand push-ups that measured muscle size."
+   },
+   "emg": {
+    "status": "none",
+    "papers": [],
+    "summary": "No EMG study of the handstand push-up; handstand EMG studies cover static balance only."
+   },
+   "searches": [
+    "(\"handstand push-up\"[tiab] OR \"handstand push-ups\"[tiab] OR \"handstand\"[tiab] OR \"pike push-up\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR muscle[tiab])",
+    "(\"handstand\"[tiab] OR \"pike push\"[tiab] OR \"inverted push\"[tiab] OR \"vertical push-up\"[tiab]) AND (deltoid[tiab] OR triceps[tiab])",
+    "EuropePMC: \"handstand push-up\" AND (EMG OR electromyography)"
+   ],
+   "credits": {
+    "front delt": 1.0,
+    "triceps": 0.6,
+    "side delt": 0.45,
+    "traps": 0.25,
+    "chest": 0.1
+   },
+   "changes": [],
+   "note": null,
+   "confidence": "low"
+  },
+  {
+   "profile": "press-behind-neck",
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": [],
+    "summary": "No training study of the behind-the-neck press measured muscle size."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "coratella2022",
+     "padovan2025",
+     "campos2020"
+    ],
+    "summary": "Behind-the-neck pressing raised posterior-deltoid, upper-trap and (lowering) triceps excitation; the front press favoured anterior deltoid and pec."
+   },
+   "searches": [
+    "(\"shoulder press\"[tiab] OR \"overhead press\"[tiab] OR \"military press\"[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab])",
+    "(deltoid[tiab]) AND (\"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR hypertrophy[tiab] OR ultrasound[tiab]) AND (press[tiab]) AND (training[tiab])"
+   ],
+   "credits": {
+    "front delt": 0.85,
+    "side delt": 0.65,
+    "triceps": 0.5,
+    "rear delt": 0.2,
+    "traps": 0.25
+   },
+   "changes": [],
+   "note": "EMG only: pressing from behind the head shifts work from the front delt and chest toward the rear delt, upper traps and triceps (Coratella 2022; Padovan 2025).",
+   "confidence": "low"
+  },
+  {
+   "profile": "arnold-press",
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": [],
+    "summary": "No growth study of the Arnold press."
+   },
+   "emg": {
+    "status": "none",
+    "papers": [],
+    "summary": "No EMG study of the Arnold (rotational) press was found."
+   },
+   "searches": [
+    "(\"Arnold press\"[tiab] OR \"Arnold\"[ti]) AND (press[tiab]) AND (shoulder[tiab] OR deltoid[tiab])",
+    "(\"rotational shoulder press\"[tiab] OR \"Arnold\"[tiab]) AND (deltoid[tiab] OR electromyograph*[tiab])",
+    "EuropePMC: \"Arnold press\""
+   ],
+   "credits": {
+    "front delt": 1.0,
+    "side delt": 0.55,
+    "triceps": 0.4,
+    "traps": 0.2
+   },
+   "changes": [],
+   "note": null,
+   "confidence": "low"
+  },
+  {
+   "profile": "overhead-press",
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "lanza2024"
+    ],
+    "measured": [],
+    "summary": "No overhead-press training study measured deltoid or triceps size; the nearest is bench-only training, which grew the anterior deltoid and triceps but not the medial deltoid (Lanza 2024)."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "campos2020",
+     "coratella2022",
+     "saeterbakken2013",
+     "luczak2013",
+     "padovan2025"
+    ],
+    "summary": "Front 33% / side 28% / rear 11% MVIC (Campos); standing dumbbell pressing gives the most deltoid activity, seated cuts side and rear delt (Saeterbakken); front delt and upper traps more than incline or flat pressing (Luczak)."
+   },
+   "searches": [
+    "(\"shoulder press\"[tiab] OR \"overhead press\"[tiab] OR \"military press\"[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab])",
+    "(deltoid[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"muscle volume\"[tiab]) AND (\"resistance training\"[tiab]) AND (overhead[tiab] OR \"shoulder press\"[tiab] OR \"vertical press\"[tiab])",
+    "(\"anterior deltoid\"[tiab] OR \"lateral deltoid\"[tiab] OR \"medial deltoid\"[tiab] OR \"deltoid muscle thickness\"[tiab]) AND (\"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR hypertrophy[tiab]) AND (weeks[tiab])",
+    "EuropePMC: (\"shoulder press\" OR \"overhead press\" OR \"military press\") AND (\"muscle thickness\" OR \"cross-sectional area\") AND deltoid"
+   ],
+   "credits": {
+    "front delt": 1.0,
+    "side delt": 0.5,
+    "triceps": 0.5,
+    "traps": 0.25,
+    "rear delt": 0.1,
+    "abdominals": 0.1
+   },
+   "changes": [],
+   "note": "EMG only: the front delt does most of the work, the side delt about half. Standing and dumbbell versions activate the delts more than seated barbell (Saeterbakken 2013).",
+   "confidence": "low"
+  },
+  {
+   "profile": "pullover",
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": [],
+    "summary": "No training study measured lat or pec size after pullover training."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "marchetti2011",
+     "teixeira2022"
+    ],
+    "summary": "Pullover drives more pec than lat EMG (Marchetti 2011); in isometric tests, pec activity depended on the exercise and shoulder angle while lat activity changed only with angle (Teixeira 2022)."
+   },
+   "searches": [
+    "(pullover[tiab] OR \"pull-over\"[tiab])  — all 63 PubMed hits screened; none longitudinal with size measured"
+   ],
+   "credits": {
+    "chest": 0.55,
+    "lats": 0.5,
+    "triceps": 0.3,
+    "front delt": 0.1
+   },
+   "changes": [],
+   "note": "EMG only: the pullover works the chest at least as much as the lats, and which one depends on shoulder angle (Marchetti 2011; Teixeira 2022).",
+   "confidence": "low"
+  }
+ ],
+ "unresolved": [
+  "Solstad et al. 2020 (J Sports Sci Med 19(4):645-651, PMID 33239937): barbell bench out-activated dumbbell flyes on pec, anterior deltoid and triceps by 8-81% — but PubMed lists no DOI and Crossref --find did not return one, so not cited. It conflicts with Welsch 2005 (no difference).",
+  "Kikuchi 2017: biceps thickness grew in the 40% 1RM bench-press group (not push-ups) — single small study, not adopted as a bench biceps credit.",
+  "Häkkinen et al. 2022 (PMID 35719226, upper-body eccentric vs concentric training in women) grew triceps CSA and pec thickness, but the exercise used was not stated in the abstract and the full text could not be fetched; not cited.",
+  "Lauver 2016 triceps and anterior-deltoid values for the decline bench are only in the full text (not open access); decline triceps 0.5 remains an estimate.",
+  "Teixeira 2022 full text (PMC9362894) timed out; numeric pullover pec/lat values not read.",
+  "Isometric Chest Squeezes and Svend Press remain in the fly profile at full credit with no study of isometric pec squeezes; consider a reduced credit."
+ ]
+}

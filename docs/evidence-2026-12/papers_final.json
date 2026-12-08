@@ -1,0 +1,1511 @@
+{
+ "new": {
+  "alizadehkhaiyat2015": {
+   "short": "Alizadehkhaiyat et al. · Orthop J Sports Med 2015",
+   "cite": "Alizadehkhaiyat O, Hawkes DH, Kemp GJ, Frostick SP. Electromyographic Analysis of the Shoulder Girdle Musculature During External Rotation Exercises. Orthop J Sports Med. 2015;3(11):2325967115613988.",
+   "url": "https://doi.org/10.1177/2325967115613988",
+   "finding": "Of five external-rotation exercises, side-lying ER with a towel under the arm produced the most posterior deltoid, middle trapezius and rhomboid activity.",
+   "kind": "emg"
+  },
+  "alonsocalvete2021": {
+   "short": "Alonso-Calvete et al. · Int J Environ Res Public Health 2021",
+   "cite": "Alonso-Calvete A, Lorenzo-Martínez M, Padrón-Cabo A, Rey E. Effects of Copenhagen Adduction Exercise on the Architectural Characteristics of Adductors in U-17 Male Soccer Players: A Randomized Controlled Trial. Int J Environ Res Public Health. 2021;18(24).",
+   "url": "https://doi.org/10.3390/ijerph182412956",
+   "finding": "In U-17 soccer players, 8 weeks of Copenhagen adduction did not grow the adductors more than regular soccer training did (both groups grew).",
+   "kind": "growth"
+  },
+  "alonsofernandez2022": {
+   "short": "Alonso-Fernández et al. · Int J Environ Res Public Health 2022",
+   "cite": "Alonso-Fernández D, Fernández-Rodríguez R, Taboada-Iglesias Y, Gutiérrez-Sánchez Á. Effects of Copenhagen Adduction Exercise on Muscle Architecture and Adductor Flexibility. Int J Environ Res Public Health. 2022;19(11).",
+   "url": "https://doi.org/10.3390/ijerph19116563",
+   "finding": "8 weeks of Copenhagen adduction training in active adults raised adductor muscle thickness about 18% (ultrasound); it returned to baseline after 4 weeks of detraining.",
+   "kind": "growth"
+  },
+  "amanuma2025": {
+   "short": "Amanuma et al. · J Bodyw Mov Ther 2025",
+   "cite": "Amanuma MT, Ikeda PLT, Sakamoto MT, Justino JC, Abreu NS, de Sena Silva MV, de Salles Painelli V. Comparable regional hypertrophy of the knee extensor muscles in response to resistance training with machines versus free weights: a randomized within-subject approach. J Bodyw Mov Ther. 2025;45:562-568.",
+   "url": "https://doi.org/10.1016/j.jbmt.2025.09.027",
+   "finding": "9 weeks of lunges (one leg) grew vastus lateralis and rectus femoris thickness as much as the incline leg press on the other leg, e.g. RF +10.7% to +24.8%, VL +13.3% / +12.7%.",
+   "kind": "growth"
+  },
+  "andersen2008": {
+   "short": "Andersen et al. · Phys Ther 2008",
+   "cite": "Andersen LL, Kjaer M, Andersen CH, Hansen PB, Zebis MK, Hansen K, Sjøgaard G. Muscle activation during selected strength exercises in women with chronic neck muscle pain. Phys Ther. 2008;88(6):703-11.",
+   "url": "https://doi.org/10.2522/ptj.20070304",
+   "finding": "In women with trapezius myalgia, the upper trapezius was about as active in lateral raises (97% MVC) and upright rows (85% MVC) as in shrugs (102% MVC), at much lighter loads.",
+   "kind": "emg"
+  },
+  "andersen2012": {
+   "short": "Andersen et al. · J Strength Cond Res 2012",
+   "cite": "Andersen CH, Zebis MK, Saervoll C, Sundstrup E, Jakobsen MD, Sjøgaard G, Andersen LL. Scapular muscle activity from selected strengthening exercises performed at low and high intensities. J Strength Cond Res. 2012;26(9):2408-16.",
+   "url": "https://doi.org/10.1519/jsc.0b013e31823f8d24",
+   "finding": "In women, the one-arm row activated the middle trapezius more than the upper trapezius (difference 21-30 points of maximal EMG). It also favoured the lower over the upper trapezius.",
+   "kind": "emg"
+  },
+  "andersen2014": {
+   "short": "Andersen et al. · J Strength Cond Res 2014",
+   "cite": "Andersen V, Fimland MS, Wiik E, Skoglund A, Saeterbakken AH. Effects of grip width on muscle strength and activation in the lat pull-down. J Strength Cond Res. 2014;28(4):1135-42.",
+   "url": "https://doi.org/10.1097/jsc.0000000000000232",
+   "finding": "Lat pull-downs with narrow, medium and wide pronated grips (1, 1.5 and 2 times biacromial width) produced similar latissimus, trapezius and infraspinatus EMG across the whole movement.",
+   "kind": "emg"
+  },
+  "andersen2014b": {
+   "short": "Andersen et al. · Biomed Res Int 2014",
+   "cite": "Andersen LL, Andersen CH, Skotte JH, Suetta C, Søgaard K, Saltin B, Sjøgaard G. High-intensity strength training improves function of chronically painful muscles: case-control and RCT studies. Biomed Res Int. 2014;2014:187324.",
+   "url": "https://doi.org/10.1155/2014/187324",
+   "finding": "Ten weeks of five-exercise dumbbell training (lateral raise, shrug, one-arm row, reverse flyes, upright row; 3 per session, 3 sets of 8-12RM, 3x/week) in women with trapezius myalgia increased upper-trapezius type II fibre cross-sectional area (biopsy); cycling did not.",
+   "kind": "growth"
+  },
+  "andersen2018": {
+   "short": "Andersen et al. · J Strength Cond Res 2018",
+   "cite": "Andersen V, Fimland MS, Mo DA, Iversen VM, Vederhus T, Rockland Hellebø LR, Nordaune KI, Saeterbakken AH. Electromyographic Comparison of Barbell Deadlift, Hex Bar Deadlift, and Hip Thrust Exercises: A Cross-Over Study. J Strength Cond Res. 2018;32(3):587-593.",
+   "url": "https://doi.org/10.1519/jsc.0000000000001826",
+   "finding": "Trained men at 1RM: the hip thrust gave 16% more glute max activation than the hex-bar deadlift; the barbell deadlift gave 28% more biceps femoris than the hex bar and 20% more than the hip thrust; erector spinae activity did not differ.",
+   "kind": "emg"
+  },
+  "andersen2026": {
+   "short": "Andersen et al. · Front Physiol 2026",
+   "cite": "Andersen V, Hermans E, Hansen KG, Solstad TEJ, Saeterbakken AH, Baláš J, Paulsen G, Stien N. Comparison of low load blood flow restriction and high load resistance training of the finger flexors in advanced level climbers: a pilot study. Front Physiol. 2026;17:1807492.",
+   "url": "https://doi.org/10.3389/fphys.2026.1807492",
+   "finding": "Advanced climbers doing five weeks of fingerboard holds to failure, twice a week, gained 0.6 cm of forearm girth (0.8 cm with blood-flow restriction). A pilot with no control group, and girth only.",
+   "kind": "growth"
+  },
+  "andersson2002": {
+   "short": "Andersson, Grundström & Thorstensson · Spine 2002",
+   "cite": "Andersson EA, Grundström H, Thorstensson A. Diverging intramuscular activity patterns in back and abdominal muscles during trunk rotation. Spine (Phila Pa 1976). 2002;27(6):E152-60.",
+   "url": "https://doi.org/10.1097/00007632-200203150-00014",
+   "finding": "Fine-wire EMG during seated and standing trunk rotations: the obliques and deep trunk muscles were strongly involved, while rectus abdominis was little activated in any rotation.",
+   "kind": "emg"
+  },
+  "andrushko2018": {
+   "short": "Andrushko et al. · J Appl Physiol 2018",
+   "cite": "Andrushko JW, Lanovaz JL, Björkman KM, Kontulainen SA, Farthing JP. Unilateral strength training leads to muscle-specific sparing effects during opposite homologous limb immobilization. J Appl Physiol (1985). 2018;124(4):866-876.",
+   "url": "https://doi.org/10.1152/japplphysiol.00971.2017",
+   "finding": "Four weeks of unilateral eccentric wrist-flexion training, 3 times a week, grew the trained (non-immobilized) wrist flexors 7.1% in ultrasound thickness against -3.7% in controls; the effect was specific to the trained flexors.",
+   "kind": "growth"
+  },
+  "arakawa2023": {
+   "short": "Arakawa, Mori & Tanimoto · J Strength Cond Res 2023",
+   "cite": "Arakawa H, Mori M, Tanimoto M. Greater Hip Moments in Rear-Foot-Elevated Split Squats Than in Conventional Back Squats With the Same Relative Intensity of Loads. J Strength Cond Res. 2023;37(5):1009-1016.",
+   "url": "https://doi.org/10.1519/jsc.0000000000004351",
+   "finding": "At matched 10RM loads, the rear-foot-elevated split squat produced a 44% greater hip-extension moment per leg at the bottom (47% greater peak) than the back squat.",
+   "kind": "biomech"
+  },
+  "arntz2022": {
+   "short": "Arntz et al. · Front Physiol 2022",
+   "cite": "Arntz F, Mkaouer B, Markov A, Schoenfeld BJ, Moran J, Ramirez-Campillo R, Behrens M, Baumert P, et al. Effect of Plyometric Jump Training on Skeletal Muscle Hypertrophy in Healthy Individuals: A Systematic Review With Multilevel Meta-Analysis. Front Physiol. 2022;13:888464.",
+   "url": "https://doi.org/10.3389/fphys.2022.888464",
+   "finding": "Meta-analysis of controlled trials: jump training grows muscle with a small-to-moderate effect (SMD 0.47), smaller in athletes (0.33) than in non-athletes (0.55).",
+   "kind": "review"
+  },
+  "attarieh2025": {
+   "short": "Attarieh et al. · Eur J Sport Sci 2025",
+   "cite": "Attarieh P, Nunes JP, Khani S, Negahdar S, Goli A, Nazarirad H, Nazarirad S, Mojtahedi S, et al. Comparison Between Shoulder Flexed and Extended Positions in Elbow Flexion Resistance Training on Regional Hypertrophy and Maximum Strength: Preacher versus Bayesian Cable Curls. Eur J Sport Sci. 2025;25(4):e12279.",
+   "url": "https://doi.org/10.1002/ejsc.12279",
+   "finding": "Within-subject, 10 weeks: cable preacher curls (shoulder flexed) and Bayesian cable curls (shoulder extended) grew biceps (6-9%) and brachialis (8-10%) thickness with no significant difference.",
+   "kind": "growth"
+  },
+  "attarieh2026": {
+   "short": "Attarieh et al. · J Strength Cond Res 2026",
+   "cite": "Attarieh P, Nunes JP, Khani S, Moniri A, Goli A, Negahdar S, Mohammadinia F, Fallah MH, et al. Regional Hypertrophy of the Gluteal Muscles Is Task-Specific: Differential Responses to 10 Weeks of Hip Extension Versus Hip Abduction Training. J Strength Cond Res. 2026.",
+   "url": "https://doi.org/10.1519/jsc.0000000000005701",
+   "finding": "MRI, 10 weeks of unilateral cable hip extension (about 10 sets a week): glute max CSA +9% vs +5% for hip abduction, while glute med + min grew only 2%.",
+   "kind": "growth"
+  },
+  "berglund2017": {
+   "short": "Berglund et al. · Spine 2017",
+   "cite": "Berglund L, Aasa B, Michaelson P, Aasa U. Effects of Low-Load Motor Control Exercises and a High-Load Lifting Exercise on Lumbar Multifidus Thickness: A Randomized Controlled Trial. Spine (Phila Pa 1976). 2017;42(15):E876-E882.",
+   "url": "https://doi.org/10.1097/brs.0000000000001989",
+   "finding": "Low-back-pain patients, 2 months of deadlift training vs low-load motor-control exercise: lumbar multifidus thickness changed no differently between the two.",
+   "kind": "growth"
+  },
+  "blazevich2003": {
+   "short": "Blazevich et al. · Med Sci Sports Exerc 2003",
+   "cite": "Blazevich AJ, Gill ND, Bronks R, Newton RU. Training-specific muscle architecture adaptation after 5-wk training in athletes. Med Sci Sports Exerc. 2003;35(12):2013-22.",
+   "url": "https://doi.org/10.1249/01.mss.0000099092.83611.20",
+   "finding": "In athletes, 5 weeks of sprint/jump training alone increased vastus lateralis and rectus femoris thickness, but only at proximal sites, as did the squat groups.",
+   "kind": "growth"
+  },
+  "bloomquist2013": {
+   "short": "Bloomquist et al. · Eur J Appl Physiol 2013",
+   "cite": "Bloomquist K, Langberg H, Karlsen S, Madsgaard S, Boesen M, Raastad T. Effect of range of motion in heavy load squatting on muscle and tendon adaptations. Eur J Appl Physiol. 2013;113(8):2133-42.",
+   "url": "https://doi.org/10.1007/s00421-013-2642-7",
+   "finding": "12 weeks of deep squats (0-120 degrees knee flexion) grew the front thigh more than shallow squats (0-60 degrees): front-thigh CSA gains were 4-7% greater.",
+   "kind": "growth"
+  },
+  "bolgla2005": {
+   "short": "Bolgla & Uhl · J Orthop Sports Phys Ther 2005",
+   "cite": "Bolgla LA, Uhl TL. Electromyographic analysis of hip rehabilitation exercises in a group of healthy subjects. J Orthop Sports Phys Ther. 2005;35(8):487-94.",
+   "url": "https://doi.org/10.2519/jospt.2005.35.8.487",
+   "finding": "Unloaded standing hip abduction drew the least gluteus medius activity of six exercises; side-lying abduction was as high as the weight-bearing ones.",
+   "kind": "emg"
+  },
+  "bourne2017b": {
+   "short": "Bourne et al. · Br J Sports Med 2017",
+   "cite": "Bourne MN, Williams MD, Opar DA, Al Najjar A, Kerr GK, Shield AJ. Impact of exercise selection on hamstring muscle activation. Br J Sports Med. 2017;51(13):1021-1028.",
+   "url": "https://doi.org/10.1136/bjsports-2015-095739",
+   "finding": "EMG + fMRI: the 45° hip extension selectively activates the long hamstrings (highest lateral-to-medial ratio); the Nordic preferentially recruits the semitendinosus.",
+   "kind": "emg"
+  },
+  "boyes2017": {
+   "short": "Boyes et al. · Muscle Nerve 2017",
+   "cite": "Boyes NG, Yee P, Lanovaz JL, Farthing JP. Cross-education after high-frequency versus low-frequency volume-matched handgrip training. Muscle Nerve. 2017;56(4):689-695.",
+   "url": "https://doi.org/10.1002/mus.25637",
+   "finding": "Four weeks of isometric handgrip training (120 repetitions a week, high or low frequency) increased muscle thickness of the trained forearm in both groups.",
+   "kind": "growth"
+  },
+  "breed2026": {
+   "short": "Breed et al. · Br J Sports Med 2026",
+   "cite": "Breed R, Hulm S, Hickey JT, Timmins RG, Opar D, Banyard HG, Maniar N. Hamstring force and stretch during progressively increasing running speeds and the eccentric phase of resistance training exercises commonly used for injury prevention and rehabilitation. Br J Sports Med. 2026;60(6):420-428.",
+   "url": "https://doi.org/10.1136/bjsports-2025-110847",
+   "finding": "EMG-informed modelling: the bilateral RDL produced the highest peak biceps femoris long head (1.6 BW) and semimembranosus (1.9 BW) force of any exercise or running speed tested; the hip thrust loaded the hamstrings less than walking.",
+   "kind": "biomech"
+  },
+  "burden2013": {
+   "short": "Burden & Redmond · J Strength Cond Res 2013",
+   "cite": "Burden AM, Redmond CG. Abdominal and hip flexor muscle activity during 2 minutes of sit-ups and curl-ups. J Strength Cond Res. 2013;27(8):2119-28.",
+   "url": "https://doi.org/10.1519/jsc.0b013e318278f0ac",
+   "finding": "In 23 soldiers, curl-ups with arms crossed and feet restrained gave the highest abdominal EMG. Feet-restrained sit-ups and curl-ups raised rectus femoris activity over unrestrained curl-ups.",
+   "kind": "emg"
+  },
+  "cadeo2023": {
+   "short": "Cadeo et al. · Eur J Sport Sci 2023",
+   "cite": "Cadeo GM, Fujita RA, Villalba MM, Silva NRS, Júnior CI, Pearcey GEP, Gomes MM. Myoelectric activity and improvements in strength and hypertrophy are unaffected by the ankle position during prone leg curl exercise - a within person randomized trial. Eur J Sport Sci. 2023;23(11):2200-2209.",
+   "url": "https://doi.org/10.1080/17461391.2023.2214794",
+   "finding": "Trained adults, 10 weeks of prone leg curls: biceps femoris long head thickness increased, regardless of ankle position.",
+   "kind": "growth"
+  },
+  "calatayud2015": {
+   "short": "Calatayud et al. · J Strength Cond Res 2015",
+   "cite": "Calatayud J, Martin F, Colado JC, Benítez JC, Jakobsen MD, Andersen LL. Muscle Activity During Unilateral vs. Bilateral Battle Rope Exercises. J Strength Cond Res. 2015;29(10):2854-9.",
+   "url": "https://doi.org/10.1519/jsc.0000000000000963",
+   "finding": "Battle-rope waves drove anterior deltoid, external oblique and lumbar erector EMG to 51%-73% MVIC, but gluteus medius only 14-18% MVIC.",
+   "kind": "emg"
+  },
+  "calatayud2017": {
+   "short": "Calatayud et al. · Am J Phys Med Rehabil 2017",
+   "cite": "Calatayud J, Casaña J, Martín F, Jakobsen MD, Colado JC, Andersen LL. Progression of Core Stability Exercises Based on the Extent of Muscle Activity. Am J Phys Med Rehabil. 2017;96(10):694-699.",
+   "url": "https://doi.org/10.1097/phm.0000000000000713",
+   "finding": "Across eight plank variants, the suspended prone plank and suspended roll-out plank gave the most upper rectus abdominis activity, the suspended roll-out plank the most lower rectus activity, and the lateral planks the most lumbar erector activity.",
+   "kind": "emg"
+  },
+  "cao2026": {
+   "short": "Cao et al. · BMC Sports Sci Med Rehabil 2026",
+   "cite": "Cao Y, Luo Y, Nazarudin MN, Koh D, Li S, Chen P. Effects of battle rope training on sporting performance: a systematic review and meta-analysis. BMC Sports Sci Med Rehabil. 2026;18(1).",
+   "url": "https://doi.org/10.1186/s13102-026-01970-9",
+   "finding": "Meta-analysis of 21 battle-rope training studies: improved upper-limb power, grip strength and muscular endurance; muscle size was not among the outcomes pooled.",
+   "kind": "review"
+  },
+  "caterisano2002": {
+   "short": "Caterisano et al. · J Strength Cond Res 2002",
+   "cite": "Caterisano A, Moss RF, Pellinger TK, Woodruff K, Lewis VC, Booth W, Khadra T. The effect of back squat depth on the EMG activity of 4 superficial hip and thigh muscles. J Strength Cond Res. 2002;16(3):428-32.",
+   "url": "https://doi.org/10.1519/1533-4287(2002)016<0428:teobsd>2.0.co;2",
+   "finding": "Going deeper in the back squat raised the gluteus maximus share of concentric activity from 16.9% (partial) to 28.0% (parallel) to 35.4% (full); vasti and biceps femoris shares did not change with depth.",
+   "kind": "emg"
+  },
+  "chen2018": {
+   "short": "Chen et al. · Exp Gerontol 2018",
+   "cite": "Chen HT, Wu HJ, Chen YJ, Ho SY, Chung YC. Effects of 8-week kettlebell training on body composition, muscle strength, pulmonary function, and chronic low-grade inflammation in elderly women with sarcopenia. Exp Gerontol. 2018;112:112-118.",
+   "url": "https://doi.org/10.1016/j.exger.2018.09.015",
+   "finding": "In sarcopenic women aged 65-75, 8 weeks of twice-weekly kettlebell training raised appendicular skeletal muscle mass, while controls lost muscle mass. Whole-limb mass only; no specific muscle measured.",
+   "kind": "growth"
+  },
+  "chen2026": {
+   "short": "Chen et al. · Front Physiol 2026",
+   "cite": "Chen Y, Shen P, Dong G, Zou M, Huang S, Zhang Z, Liu C, Shi Z. Effects of elbow angle and forearm rotation on elbow flexion torque and elbow-flexor surface electromyographic amplitudes. Front Physiol. 2026;17:1741384.",
+   "url": "https://doi.org/10.3389/fphys.2026.1741384",
+   "finding": "Maximal isometric elbow flexion in 40 adults: torque was highest with a neutral (hammer) forearm and lowest pronated; biceps EMG was lower pronated than neutral or supinated, and the brachioradialis-to-biceps ratio rose in pronation at most elbow angles.",
+   "kind": "emg"
+  },
+  "christian2023": {
+   "short": "Christian et al. · J Strength Cond Res 2023",
+   "cite": "Christian JR, Gothart SE, Graham HK, Barganier KD, Whitehead PN. Analysis of the Activation of Upper-Extremity Muscles During Various Chest Press Modalities. J Strength Cond Res. 2023;37(2):265-269.",
+   "url": "https://doi.org/10.1519/jsc.0000000000004250",
+   "finding": "Trained lifters: anterior deltoid activity was higher on incline barbell than on decline barbell or dumbbell; medial deltoid stayed below anterior deltoid in every bench variation.",
+   "kind": "emg"
+  },
+  "clark2003": {
+   "short": "Clark, Holt & Sinyard · J Strength Cond Res 2003",
+   "cite": "Clark KM, Holt LE, Sinyard J. Electromyographic comparison of the upper and lower rectus abdominis during abdominal exercises. J Strength Cond Res. 2003;17(3):475-83.",
+   "url": "https://doi.org/10.1519/1533-4287(2003)017<0475:ecotua>2.0.co;2",
+   "finding": "Curl-up variants produced higher upper and lower rectus abdominis EMG than the reverse curl-up, leg lowering and ball roll-out. No exercise isolated the 'lower abs'.",
+   "kind": "emg"
+  },
+  "cogley2005": {
+   "short": "Cogley et al. · J Strength Cond Res 2005",
+   "cite": "Cogley RM, Archambault TA, Fibeger JF, Koverman MM, Youdas JW, Hollman JH. Comparison of muscle activation using various hand positions during the push-up exercise. J Strength Cond Res. 2005;19(3):628-33.",
+   "url": "https://doi.org/10.1519/15094.1",
+   "finding": "Narrow-hand push-ups produced more pec major and triceps EMG than wide-hand push-ups.",
+   "kind": "emg"
+  },
+  "collings2023": {
+   "short": "Collings et al. · Med Sci Sports Exerc 2023",
+   "cite": "Collings TJ, Bourne MN, Barrett RS, Meinders E, GONçALVES BAM, Shield AJ, Diamond LE. Gluteal Muscle Forces during Hip-Focused Injury Prevention and Rehabilitation Exercises. Med Sci Sports Exerc. 2023;55(4):650-660.",
+   "url": "https://doi.org/10.1249/mss.0000000000003091",
+   "finding": "EMG-informed modelling: the loaded single-leg RDL was a tier 1 glute max exercise (500-655 N), alongside the split squat and single-leg hip thrust.",
+   "kind": "biomech"
+  },
+  "collings2026": {
+   "short": "Collings et al. · Med Sci Sports Exerc 2026",
+   "cite": "Collings TJ, Horsman A, Hams AH, McGill A, Watts D, Hambly MJ, Barrett RS, Diamond LE, et al. Hip Adductor Muscle Forces during Strength Training and Rehabilitation Exercises. Med Sci Sports Exerc. 2026;58(8):1751-1763.",
+   "url": "https://doi.org/10.1249/mss.0000000000004002",
+   "finding": "EMG-assisted modelling: conventional and sumo deadlifts were tier 1 for adductor magnus (ischiocondylar) and gracilis force; hip-extension exercises load the adductor magnus heavily.",
+   "kind": "biomech"
+  },
+  "conley1997": {
+   "short": "Conley et al. · Eur J Appl Physiol Occup Physiol 1997",
+   "cite": "Conley MS, Stone MH, Nimmons M, Dudley GA. Specificity of resistance training responses in neck muscle size and strength. Eur J Appl Physiol Occup Physiol. 1997;75(5):443-8.",
+   "url": "https://doi.org/10.1007/s004210050186",
+   "finding": "12 weeks of 3 x 10 RM head-extension exercise grew total neck muscle CSA (MRI) from 19.5 to 22.0 cm2, mainly splenius capitis and semispinalis (23.9-24.9%). The same whole-body programme without neck work grew no neck muscle, although it grew the quadriceps 7%.",
+   "kind": "growth"
+  },
+  "contreras2016": {
+   "short": "Contreras et al. · J Appl Biomech 2016",
+   "cite": "Contreras B, Vigotsky AD, Schoenfeld BJ, Beardsley C, Cronin J. A Comparison of Gluteus Maximus, Biceps Femoris, and Vastus Lateralis Electromyography Amplitude in the Parallel, Full, and Front Squat Variations in Resistance-Trained Females. J Appl Biomech. 2016;32(1):16-22.",
+   "url": "https://doi.org/10.1123/jab.2015-0113",
+   "finding": "In trained women at a 10RM, front, full and parallel squats produced statistically similar upper and lower gluteus maximus, biceps femoris and vastus lateralis EMG.",
+   "kind": "emg"
+  },
+  "coratella2018": {
+   "short": "Coratella et al. · J Strength Cond Res 2018",
+   "cite": "Coratella G, Beato M, Milanese C, Longo S, Limonta E, Rampichini S, Cè E, Bisconti AV, et al. Specific Adaptations in Performance and Muscle Architecture After Weighted Jump-Squat vs. Body Mass Squat Jump Training in Recreational Soccer Players. J Strength Cond Res. 2018;32(4):921-929.",
+   "url": "https://doi.org/10.1519/jsc.0000000000002463",
+   "finding": "8 weeks of weighted jump squats or bodyweight squat jumps produced similar increases in vastus lateralis thickness; the weighted version added more lower-limb lean mass.",
+   "kind": "growth"
+  },
+  "coratella2020": {
+   "short": "Coratella et al. · Int J Environ Res Public Health 2020",
+   "cite": "Coratella G, Tornatore G, Longo S, Esposito F, Cè E. An Electromyographic Analysis of Lateral Raise Variations and Frontal Raise in Competitive Bodybuilders. Int J Environ Res Public Health. 2020;17(17).",
+   "url": "https://doi.org/10.3390/ijerph17176015",
+   "finding": "Ten competitive bodybuilders: the neutral lateral raise drove the medial deltoid hardest; internally rotating the humerus raised posterior deltoid and upper trapezius activity; the frontal raise mainly worked the anterior deltoid and clavicular pec.",
+   "kind": "emg"
+  },
+  "coratella2021": {
+   "short": "Coratella et al. · Int J Environ Res Public Health 2021",
+   "cite": "Coratella G, Tornatore G, Caccavale F, Longo S, Esposito F, Cè E. The Activation of Gluteal, Thigh, and Lower Back Muscles in Different Squat Variations Performed by Competitive Bodybuilders: Implications for Resistance Training. Int J Environ Res Public Health. 2021;18(2).",
+   "url": "https://doi.org/10.3390/ijerph18020772",
+   "finding": "In competitive bodybuilders at 80% 1RM, the front squat drew more gluteus maximus/medius (descent) and iliocostalis than back-squat variants; wide (sumo) stances drew more vastus lateralis and adductor longus on the way up.",
+   "kind": "emg"
+  },
+  "coratella2022b": {
+   "short": "Coratella et al. · Int J Environ Res Public Health 2022",
+   "cite": "Coratella G, Tornatore G, Longo S, Esposito F, Cè E. An Electromyographic Analysis of Romanian, Step-Romanian, and Stiff-Leg Deadlift: Implication for Resistance Training. Int J Environ Res Public Health. 2022;19(3).",
+   "url": "https://doi.org/10.3390/ijerph19031903",
+   "finding": "Competitive bodybuilders at 80% 1-RM: the Romanian deadlift excited the semitendinosus more than the stiff-leg deadlift, which excited the glute max more; standing on a step raised posterior-chain excitation overall.",
+   "kind": "emg"
+  },
+  "coratella2023": {
+   "short": "Coratella et al. · Sports 2023",
+   "cite": "Coratella G, Tornatore G, Longo S, Toninelli N, Padovan R, Esposito F, Cè E. Biceps Brachii and Brachioradialis Excitation in Biceps Curl Exercise: Different Handgrips, Different Synergy. Sports (Basel). 2023;11(3).",
+   "url": "https://doi.org/10.3390/sports11030064",
+   "finding": "Competitive bodybuilders curling on a cable at each grip's own 8-RM (straight bar for palms-up and palms-down, rope for neutral): the supinated grip gave the highest biceps (+19% vs pronated, +12% vs neutral) AND the highest brachioradialis excitation (+5% vs pronated, +6% vs neutral). Neither the hammer nor the reverse grip raised brachioradialis activity.",
+   "kind": "emg"
+  },
+  "crawford2025": {
+   "short": "Crawford et al. · Med Sci Sports Exerc 2025",
+   "cite": "Crawford SK, Sandberg C, Vlisides J, Thompson Q, Mosiman SJ, Heiderscheit BC, Hickey JT. Hamstrings Muscle Architecture and Morphology Following 6 wk of an Eccentrically Biased Romanian Deadlift or Nordic Hamstring Exercise Intervention. Med Sci Sports Exerc. 2025;57(8):1799-1809.",
+   "url": "https://doi.org/10.1249/mss.0000000000003701",
+   "finding": "6 weeks of eccentrically biased Romanian deadlifts or Nordics, twice a week: hamstring cross-sectional area rose 0.78 cm2 (10%) with no difference between the two exercises.",
+   "kind": "growth"
+  },
+  "croskery2026": {
+   "short": "Croskery, Chan & Graham · J Electromyogr Kinesiol 2026",
+   "cite": "Croskery M, Chan V, Graham RB. Inter-day ranking of biceps brachii sEMG amplitude during four arm curl exercises. J Electromyogr Kinesiol. 2026;91:103220.",
+   "url": "https://doi.org/10.1016/j.jelekin.2026.103220",
+   "finding": "Across four curl variants, biceps EMG ranked concentration curl first, dumbbell and incline curls tied, and hammer curl lowest, stably across sessions.",
+   "kind": "emg"
+  },
+  "cugliari2017": {
+   "short": "Cugliari & Boccia · J Hum Kinet 2017",
+   "cite": "Cugliari G, Boccia G. Core Muscle Activation in Suspension Training Exercises. J Hum Kinet. 2017;56:61-71.",
+   "url": "https://doi.org/10.1515/hukin-2017-0023",
+   "finding": "Of four suspension exercises (roll-out, bodysaw, pike, knee-tuck), the roll-out gave the highest rectus abdominis and oblique activity. Roll-out and bodysaw reached about 55-60% MVC; the pike and knee-tuck were lower.",
+   "kind": "emg"
+  },
+  "cuthbert2021": {
+   "short": "Cuthbert et al. · J Strength Cond Res 2021",
+   "cite": "Cuthbert M, Ripley NJ, Suchomel TJ, Alejo R, McMahon JJ, Comfort P. Electromyographical Differences Between the Hyperextension and Reverse-Hyperextension. J Strength Cond Res. 2021;35(6):1477-1483.",
+   "url": "https://doi.org/10.1519/jsc.0000000000004049",
+   "finding": "The reverse hyperextension produced 34.1-70.7% higher peak EMG than the hyperextension (back extension) in erector spinae, glute max and biceps femoris.",
+   "kind": "emg"
+  },
+  "dasilva2025": {
+   "short": "da Silva et al. · J Strength Cond Res 2025",
+   "cite": "da Silva LSL, Gonçalves LDS, Alves Campos PH, Benjamim CJR, Tasinafo Júnior MF, de Lima LCR, Bueno Júnior CR, Alves CPL. Comparison Between Eccentric vs. Concentric Muscle Actions On Hypertrophy: A Systematic Review and Meta-analysis. J Strength Cond Res. 2025;39(1):115-134.",
+   "url": "https://doi.org/10.1519/jsc.0000000000004981",
+   "finding": "Meta-analysis of 26 imaging studies (682 subjects): no significant difference in hypertrophy between eccentric and concentric training overall.",
+   "kind": "review"
+  },
+  "davidson2010": {
+   "short": "Davidson & Rice · Muscle Nerve 2010",
+   "cite": "Davidson AW, Rice CL. Effect of shoulder angle on the activation pattern of the elbow extensors during a submaximal isometric fatiguing contraction. Muscle Nerve. 2010;42(4):514-21.",
+   "url": "https://doi.org/10.1002/mus.21717",
+   "finding": "Fine-wire EMG of all three triceps heads: in a fatiguing elbow-extension hold, long-head activity was greater with the shoulder flexed to 90° than at 0°, while the other heads did not change with shoulder angle.",
+   "kind": "emg"
+  },
+  "dealmeidapaz2022": {
+   "short": "de Almeida Paz et al. · J Bodyw Mov Ther 2022",
+   "cite": "de Almeida Paz I, Frigotto MF, Cardoso CA, Rabello R, Rodrigues R. Hip abduction machine is better than free weights to target the gluteus medius while minimizing tensor fascia latae activation. J Bodyw Mov Ther. 2022;30:160-167.",
+   "url": "https://doi.org/10.1016/j.jbmt.2022.01.001",
+   "finding": "Gluteus medius activity was greater than TFL in side-lying abduction, clams and the hip-abductor machine, with no difference in glute med between them; side-lying abduction drew the most TFL.",
+   "kind": "emg"
+  },
+  "delgado2019": {
+   "short": "Delgado et al. · J Strength Cond Res 2019",
+   "cite": "Delgado J, Drinkwater EJ, Banyard HG, Haff GG, Nosaka K. Comparison Between Back Squat, Romanian Deadlift, and Barbell Hip Thrust for Leg and Hip Muscle Activities During Hip Extension. J Strength Cond Res. 2019;33(10):2595-2601.",
+   "url": "https://doi.org/10.1519/jsc.0000000000003290",
+   "finding": "Trained men, %MVIC at 1RM: hip-thrust glute max activity beat the squat but was not different from the Romanian deadlift; the squat drew far more vastus lateralis than either hinge.",
+   "kind": "emg"
+  },
+  "delmonte2020": {
+   "short": "Del Monte et al. · J Strength Cond Res 2020",
+   "cite": "Del Monte MJ, Opar DA, Timmins RG, Ross JA, Keogh JWL, Lorenzen C. Hamstring Myoelectrical Activity During Three Different Kettlebell Swing Exercises. J Strength Cond Res. 2020;34(7):1953-1958.",
+   "url": "https://doi.org/10.1519/jsc.0000000000002254",
+   "finding": "A hip-hinge kettlebell swing produced more medial-hamstring and biceps femoris EMG than squat-style or double-knee-extension swings.",
+   "kind": "emg"
+  },
+  "dickie2017": {
+   "short": "Dickie et al. · J Electromyogr Kinesiol 2017",
+   "cite": "Dickie JA, Faulkner JA, Barnes MJ, Lark SD. Electromyographic analysis of muscle activation during pull-up variations. J Electromyogr Kinesiol. 2017;32:30-36.",
+   "url": "https://doi.org/10.1016/j.jelekin.2016.11.004",
+   "finding": "Supinated (chin-up), pronated, neutral and rope pull-ups activated the shoulder-arm-forearm muscles about equally. The one exception was the middle trapezius: the pronated grip averaged 48.0 %MVIC against 27.4 for the neutral grip.",
+   "kind": "emg"
+  },
+  "difonza2026": {
+   "short": "Di Fonza et al. · J Funct Morphol Kinesiol 2026",
+   "cite": "Di Fonza D, Di Claudio G, Colantuono G, Persichini L, Cerulo N, Sangregorio B, Buonsenso A, Fiorilli G, et al. Electromyographic Analysis of Latissimus Dorsi Activation During Common Resistance Training Exercises: A Narrative Review. J Funct Morphol Kinesiol. 2026;11(3).",
+   "url": "https://doi.org/10.3390/jfmk11030315",
+   "finding": "Narrative review of 23 latissimus EMG studies. Pull-up grips give broadly similar lat activity, a front bar path is best in the pull-down, and the inverted row topped the rows in one small study. All of this is acute EMG, not growth.",
+   "kind": "review"
+  },
+  "dinunzio2019": {
+   "short": "Dinunzio et al. · Sports Biomech 2019",
+   "cite": "Dinunzio C, Porter N, Van Scoy J, Cordice D, McCulloch RS. Alterations in kinematics and muscle activation patterns with the addition of a kipping action during a pull-up activity. Sports Biomech. 2019;18(6):622-635.",
+   "url": "https://doi.org/10.1080/14763141.2018.1452971",
+   "finding": "Adding a kip to a pull-up raised rectus abdominis activity by 28.7 %MVIC and lowered biceps activity by 26.7 %MVIC compared with a strict pull-up.",
+   "kind": "emg"
+  },
+  "distefano2009": {
+   "short": "Distefano et al. · J Orthop Sports Phys Ther 2009",
+   "cite": "Distefano LJ, Blackburn JT, Marshall SW, Padua DA. Gluteal muscle activation during common therapeutic exercises. J Orthop Sports Phys Ther. 2009;39(7):532-40.",
+   "url": "https://doi.org/10.2519/jospt.2009.2796",
+   "finding": "Side-lying hip abduction gave the highest gluteus medius EMG of 12 exercises (81% MVIC), above clams (38-40%) and lunges (48%); clams drew gluteus maximus at 34% MVIC.",
+   "kind": "emg"
+  },
+  "doma2013": {
+   "short": "Doma, Deakin & Ness · Sports Biomech 2013",
+   "cite": "Doma K, Deakin GB, Ness KF. Kinematic and electromyographic comparisons between chin-ups and lat-pull down exercises. Sports Biomech. 2013;12(3):302-13.",
+   "url": "https://doi.org/10.1080/14763141.2012.760204",
+   "finding": "During the concentric phase, chin-ups produced more biceps and erector spinae activity than lat pull-downs. Within the chin-up, biceps, lats and erectors all exceeded pectoralis major.",
+   "kind": "emg"
+  },
+  "earp2015": {
+   "short": "Earp et al. · Med Sci Sports Exerc 2015",
+   "cite": "Earp JE, Newton RU, Cormie P, Blazevich AJ. Inhomogeneous Quadriceps Femoris Hypertrophy in Response to Strength and Power Training. Med Sci Sports Exerc. 2015;47(11):2389-97.",
+   "url": "https://doi.org/10.1249/mss.0000000000000669",
+   "finding": "Untrained men, 8 weeks: parallel-depth jump squats grew the quadriceps (vasti) as much as heavy squats overall, with different regional patterns; the rectus femoris did not grow in any group.",
+   "kind": "growth"
+  },
+  "earp2016": {
+   "short": "Earp et al. · J Strength Cond Res 2016",
+   "cite": "Earp JE, Stucchi DT, DeMartini JK, Roti MW. Regional Surface Electromyography of the Vastus Lateralis During Strength and Power Exercises. J Strength Cond Res. 2016;30(6):1585-91.",
+   "url": "https://doi.org/10.1519/jsc.0000000000001405",
+   "finding": "Vastus lateralis EMG in unloaded jump squats vs heavy (80%) squats did not track the regional hypertrophy the same exercises produced — EMG is a poor predictor of growth for jumps.",
+   "kind": "emg"
+  },
+  "ebben2008": {
+   "short": "Ebben, Simenz & Jensen · J Strength Cond Res 2008",
+   "cite": "Ebben WP, Simenz C, Jensen RL. Evaluation of plyometric intensity using electromyography. J Strength Cond Res. 2008;22(3):861-8.",
+   "url": "https://doi.org/10.1519/jsc.0b013e31816a834b",
+   "finding": "Quadriceps, hamstring and gastrocnemius EMG across ankle hops, cone hops, tuck/pike/box jumps, vertical jumps, loaded squat jumps and depth jumps: quadriceps and gastrocnemius activity differed between jumps, hamstring activity did not; depth jumps recruited relatively little.",
+   "kind": "emg"
+  },
+  "ebben2009": {
+   "short": "Ebben · Int J Sports Physiol Perform 2009",
+   "cite": "Ebben WP. Hamstring activation during lower body resistance training exercises. Int J Sports Physiol Perform. 2009;4(1):84-96.",
+   "url": "https://doi.org/10.1123/ijspp.4.1.84",
+   "finding": "Compared hamstring and quadriceps activity across the squat, seated leg curl, stiff-leg deadlift, single-leg stiff-leg deadlift, good morning and Russian curl: the exercises differ in how much they load each.",
+   "kind": "emg"
+  },
+  "ekstrom2003": {
+   "short": "Ekstrom, Donatelli & Soderberg · J Orthop Sports Phys Ther 2003",
+   "cite": "Ekstrom RA, Donatelli RA, Soderberg GL. Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles. J Orthop Sports Phys Ther. 2003;33(5):247-58.",
+   "url": "https://doi.org/10.2519/jospt.2003.33.5.247",
+   "finding": "Of 10 exercises, the shrug gave the most upper-trapezius EMG; the prone overhead arm raise gave the most lower-trapezius EMG and, with prone horizontal extension, the most middle-trapezius EMG.",
+   "kind": "emg"
+  },
+  "ellestad2024": {
+   "short": "Ellestad et al. · Int J Exerc Sci 2024",
+   "cite": "Ellestad SH, Holcomb TP, Swiergol AM, Holmstrup ME, Dicus JR. The Quantification of Muscle Activation During the Loaded Carry Movement Pattern. Int J Exerc Sci. 2024;17(1):480-490.",
+   "url": "https://doi.org/10.70252/nwue9985",
+   "finding": "Farmer's carry with about 50.7 kg total raised rectus abdominis, external oblique, longissimus and multifidus activity above a stationary farmer's hold; only trunk muscles were measured.",
+   "kind": "emg"
+  },
+  "escamilla2006b": {
+   "short": "Escamilla et al. · Phys Ther 2006",
+   "cite": "Escamilla RF, Babb E, DeWitt R, Jew P, Kelleher P, Burnham T, Busch J, D'Anna K, et al. Electromyographic analysis of traditional and nontraditional abdominal exercises: implications for rehabilitation and training. Phys Ther. 2006;86(5):656-71.",
+   "url": "https://doi.org/10.1093/ptj/86.5.656",
+   "finding": "The highest rectus abdominis, internal oblique and latissimus activity came from the Power Wheel roll-out, pike and knee-up, the hanging knee-up with straps and the reverse crunch inclined 30 degrees. The Power Wheel pike/knee-up, the inclined reverse crunch and the bent-knee sit-up also drew the most rectus femoris (hip-flexor) activity.",
+   "kind": "emg"
+  },
+  "escamilla2010": {
+   "short": "Escamilla et al. · J Orthop Sports Phys Ther 2010",
+   "cite": "Escamilla RF, Lewis C, Bell D, Bramblet G, Daffron J, Lambert S, Pecson A, Imamura R, et al. Core muscle activation during Swiss ball and traditional abdominal exercises. J Orthop Sports Phys Ther. 2010;40(5):265-76.",
+   "url": "https://doi.org/10.2519/jospt.2010.3073",
+   "finding": "The Swiss-ball roll-out and pike gave the highest abdominal EMG (roll-out: upper rectus 63%, lower rectus 53% MVIC; pike: external oblique 84%). Latissimus reached 17-25% MVIC in the pike and knee-up but only 7-8% in the crunch and sit-up. Rectus femoris stayed low (6-10%) in the crunch and roll-out.",
+   "kind": "emg"
+  },
+  "escamilla2025": {
+   "short": "Escamilla et al. · J Funct Morphol Kinesiol 2025",
+   "cite": "Escamilla RF, Thompson IS, Asuncion R, Bravo J, Chang T, Fournier T, Garcia H, Hockenbery E, et al. Effects of Step Length and Stride Variation During Forward Lunges on Lower-Extremity Muscle Activity. J Funct Morphol Kinesiol. 2025;10(1).",
+   "url": "https://doi.org/10.3390/jfmk10010042",
+   "finding": "In forward lunges at a 12RM, a long step raised quadriceps, hamstring, gastrocnemius, adductor and gluteus maximus EMG versus a short step, and stepping (stride) raised gluteus maximus and medius EMG versus a stationary lunge.",
+   "kind": "emg"
+  },
+  "exel2023": {
+   "short": "Exel et al. · Front Sports Act Living 2023",
+   "cite": "Exel J, Deimel D, Koller W, Werle C, Baca A, Maffiodo D, Sesana R, Colombo A, et al. Neuromechanics of finger hangs with arm lock-offs: analyzing joint moments and muscle activations to improve practice guidelines for climbing. Front Sports Act Living. 2023;5:1251089.",
+   "url": "https://doi.org/10.3389/fspor.2023.1251089",
+   "finding": "In finger dead hangs with arms straight or locked off at 90° or 135°, biceps, trapezius and latissimus activity changed with arm position but finger-flexor activity did not; the straight-arm hang loads the forearm with the least elbow and shoulder stress.",
+   "kind": "emg"
+  },
+  "farthing2005": {
+   "short": "Farthing, Chilibeck & Binsted · Med Sci Sports Exerc 2005",
+   "cite": "Farthing JP, Chilibeck PD, Binsted G. Cross-education of arm muscular strength is unidirectional in right-handed individuals. Med Sci Sports Exerc. 2005;37(9):1594-600.",
+   "url": "https://doi.org/10.1249/01.mss.0000177588.74448.75",
+   "finding": "Six weeks of maximal isometric ulnar-deviation training, 4 times a week, increased trained-forearm muscle thickness 4.1% against -4.0% in controls.",
+   "kind": "growth"
+  },
+  "fenwick2009": {
+   "short": "Fenwick, Brown & McGill · J Strength Cond Res 2009",
+   "cite": "Fenwick CM, Brown SH, McGill SM. Comparison of different rowing exercises: trunk muscle activation and lumbar spine motion, load, and stiffness. J Strength Cond Res. 2009;23(2):350-8.",
+   "url": "https://doi.org/10.1519/jsc.0b013e3181942019",
+   "finding": "Of the inverted row, standing bent-over row and standing one-arm cable row, the inverted row produced the most latissimus, upper-back and hip-extensor activity with the least lumbar-erector activity. The bent-over row activated the whole back heavily and put the largest load on the lumbar spine.",
+   "kind": "emg"
+  },
+  "ferreruris2023": {
+   "short": "Ferrer-Uris et al. · PeerJ 2023",
+   "cite": "Ferrer-Uris B, Arias D, Torrado P, Marina M, Busquets A. Exploring forearm muscle coordination and training applications of various grip positions during maximal isometric finger dead-hangs in rock climbers. PeerJ. 2023;11:e15464.",
+   "url": "https://doi.org/10.7717/peerj.15464",
+   "finding": "Maximal finger dead hangs in 25 climbers: grip shape changed which forearm muscles worked — the open-hand sloper grip drew more flexor digitorum superficialis and flexor carpi radialis, the crimp more superficialis than the slope.",
+   "kind": "emg"
+  },
+  "ferricaruana2022": {
+   "short": "Ferri-Caruana et al. · Phys Ther Sport 2022",
+   "cite": "Ferri-Caruana A, Mollà-Casanova S, Baquedano-Moreno M, Serra-Añó P. Electromyographic activity of posterior kinetic chain muscles during hamstring strengthening exercises. Phys Ther Sport. 2022;55:205-210.",
+   "url": "https://doi.org/10.1016/j.ptsp.2022.04.008",
+   "finding": "Normalised to sprinting: the slider (glider) leg curl drew low hamstring activity (26.34-31.23%), below the Nordic (up to 66.81%).",
+   "kind": "emg"
+  },
+  "fischer2025": {
+   "short": "Fischer et al. · J Electromyogr Kinesiol 2025",
+   "cite": "Fischer J, Burger C, Seguel JM, Rodoplu C, Paternoster FK, Tilp M, Konrad A. Impact of different ranges of motion in the prone barbell row on muscle excitation. J Electromyogr Kinesiol. 2025;83:103025.",
+   "url": "https://doi.org/10.1016/j.jelekin.2025.103025",
+   "finding": "In the chest-supported prone barbell row, sEMG of middle trapezius, rear deltoid, lats and biceps changed little with range of motion. Only the lats were higher in the upper-half range.",
+   "kind": "emg"
+  },
+  "foure2011": {
+   "short": "Fouré et al. · Eur J Appl Physiol 2011",
+   "cite": "Fouré A, Nordez A, McNair P, Cornu C. Effects of plyometric training on both active and passive parts of the plantarflexors series elastic component stiffness of muscle-tendon complex. Eur J Appl Physiol. 2011;111(3):539-48.",
+   "url": "https://doi.org/10.1007/s00421-010-1667-4",
+   "finding": "Randomised trial: plyometric training changed plantar-flexor tendon/muscle stiffness but did not change triceps surae cross-sectional area (ultrasound).",
+   "kind": "growth"
+  },
+  "foure2012": {
+   "short": "Fouré, Nordez & Cornu · Eur J Appl Physiol 2012",
+   "cite": "Fouré A, Nordez A, Cornu C. Effects of plyometric training on passive stiffness of gastrocnemii muscles and Achilles tendon. Eur J Appl Physiol. 2012;112(8):2849-57.",
+   "url": "https://doi.org/10.1007/s00421-011-2256-x",
+   "finding": "14 weeks of plyometric training stiffened the gastrocnemii but did not change gastrocnemius muscle geometry.",
+   "kind": "growth"
+  },
+  "freeman2006": {
+   "short": "Freeman et al. · Med Sci Sports Exerc 2006",
+   "cite": "Freeman S, Karpowicz A, Gray J, McGill S. Quantifying muscle patterns and spine load during various forms of the push-up. Med Sci Sports Exerc. 2006;38(3):570-7.",
+   "url": "https://doi.org/10.1249/01.mss.0000189317.08635.1b",
+   "finding": "Across many push-up styles, the more dynamic (ballistic) push-ups required more muscle activation; the one-arm push-up loaded the spine most.",
+   "kind": "emg"
+  },
+  "fukunaga2023": {
+   "short": "Fukunaga et al. · Int J Sports Phys Ther 2023",
+   "cite": "Fukunaga T, Fedge C, Tyler T, Mullaney M, Schmitt B, Orishimo K, McHugh M, Nicholas S. Flexor-Pronator Mass Training Exercises Selectively Activate Forearm Musculature. Int J Sports Phys Ther. 2023;18(1):208-214.",
+   "url": "https://doi.org/10.26603/001c.68073",
+   "finding": "Band exercises at moderate effort: ulnar deviation activated flexor carpi ulnaris to 40.3% MVC; forearm pronation activated pronator teres to 73.0% and flexor digitorum superficialis to 63.8% MVC.",
+   "kind": "emg"
+  },
+  "garciacarrillo2023": {
+   "short": "Garcia-Carrillo et al. · Sports Med Open 2023",
+   "cite": "Garcia-Carrillo E, Ramirez-Campillo R, Thapa RK, Afonso J, Granacher U, Izquierdo M. Effects of Upper-Body Plyometric Training on Physical Fitness in Healthy Youth and Young Adult Participants: A Systematic Review with Meta-Analysis. Sports Med Open. 2023;9(1):93.",
+   "url": "https://doi.org/10.1186/s40798-023-00631-2",
+   "finding": "Meta-analysis of upper-body plyometric training (4 to 16 weeks): a moderate effect on upper-limb muscle volume, but GRADE certainty was low or very low.",
+   "kind": "review"
+  },
+  "garciajaen2026": {
+   "short": "García-Jaén et al. · J Strength Cond Res 2026",
+   "cite": "García-Jaén M, Cortell-Tormo JM, García-Luna MA, Gómez-Carmona CD. Core Muscle Activation and Perceived Exertion Across Side Plank and Copenhagen Plank Variations. J Strength Cond Res. 2026.",
+   "url": "https://doi.org/10.1519/jsc.0000000000005684",
+   "finding": "Across ten side-plank and Copenhagen-plank variations, internal oblique activity (38.3-76.8% MVIC) was the highest of the muscles recorded, followed by external oblique (24.4-46.6% MVIC).",
+   "kind": "emg"
+  },
+  "garciamasso2011": {
+   "short": "García-Massó et al. · J Strength Cond Res 2011",
+   "cite": "García-Massó X, Colado JC, González LM, Salvá P, Alves J, Tella V, Triplett NT. Myoelectric activation and kinetics of different plyometric push-up exercises. J Strength Cond Res. 2011;25(7):2040-7.",
+   "url": "https://doi.org/10.1519/jsc.0b013e3181e4f7ce",
+   "finding": "Three plyometric push-ups compared: the fall (drop) push-up produced the highest pec, triceps and anterior deltoid activation and the highest impact forces.",
+   "kind": "emg"
+  },
+  "geisler2023": {
+   "short": "Geisler et al. · J Sports Sci Med 2023",
+   "cite": "Geisler S, Havers T, Isenmann E, Schulze J, Lourens LK, Nowak J, Held S, Haff GG. Effects of Expertise on Muscle Activity during the Hang Power Clean and Hang Power Snatch Compared to Snatch and Clean Pulls - An Explorative Analysis. J Sports Sci Med. 2023;22(4):778-789.",
+   "url": "https://doi.org/10.52082/jssm.2023.778",
+   "finding": "Vastus lateralis, glute max, erector, rectus abdominis and trapezius EMG (%MVIC) during hang power cleans/snatches were similar to their pull-only versions above 70% 1RM; only the stabilisers (abdominals, erectors) differed.",
+   "kind": "emg"
+  },
+  "gentil2020": {
+   "short": "Gentil et al. · Int J Environ Res Public Health 2020",
+   "cite": "Gentil P, Souza D, Santana M, Alves RR, Campos MH, Pinto R, Bottaro M. Multi- and Single-Joint Resistance Exercises Promote Similar Plantar Flexor Activation in Resistance Trained Men. Int J Environ Res Public Health. 2020;17(24).",
+   "url": "https://doi.org/10.3390/ijerph17249487",
+   "finding": "At a 10RM, calf raises activated soleus, medial and lateral gastrocnemius at about 51-52% of peak, all three heads similarly.",
+   "kind": "emg"
+  },
+  "gottschall2018": {
+   "short": "Gottschall, Hastings & Becker · J Appl Biomech 2018",
+   "cite": "Gottschall JS, Hastings B, Becker Z. Muscle Activity Patterns do not Differ Between Push-Up and Bench Press Exercises. J Appl Biomech. 2018;34(6):442-447.",
+   "url": "https://doi.org/10.1123/jab.2017-0063",
+   "finding": "Load-normalised push-ups and bench presses showed few differences in prime-mover activity except more core activation on the push-up; narrow hands generally raised activation.",
+   "kind": "emg"
+  },
+  "gu2025": {
+   "short": "Gu et al. · Front Sports Act Living 2025",
+   "cite": "Gu Y, Su W, Malik N, Nguyen T, Jordan A, Herda T, Song Y. Lower limb muscle activation and biomechanics during single-leg hopping in different directions. Front Sports Act Living. 2025;7:1733669.",
+   "url": "https://doi.org/10.3389/fspor.2025.1733669",
+   "finding": "Single-leg hopping: forward hops used more hamstring and less quadriceps activity than vertical or backward hops; vertical hops loaded the knee most through range.",
+   "kind": "emg"
+  },
+  "gullett2009": {
+   "short": "Gullett et al. · J Strength Cond Res 2009",
+   "cite": "Gullett JC, Tillman MD, Gutierrez GM, Chow JW. A biomechanical comparison of back and front squats in healthy trained individuals. J Strength Cond Res. 2009;23(1):284-92.",
+   "url": "https://doi.org/10.1519/jsc.0b013e31818546bb",
+   "finding": "Bar position (front vs back squat) did not change muscle activity; the front squat recruited the muscles as well as the back squat with lower knee compressive forces.",
+   "kind": "emg"
+  },
+  "gundersen2025": {
+   "short": "Gundersen et al. · J Strength Cond Res 2025",
+   "cite": "Gundersen AH, van den Tillaar R, Falch HN, Fredriksen AB, Larsen S. A Biomechanical Comparison Between Conventional, Sumo, and Hex-Bar Deadlifts Among Resistance Trained Women. J Strength Cond Res. 2025;39(3):281-288.",
+   "url": "https://doi.org/10.1519/jsc.0000000000005011",
+   "finding": "Strength-trained women, maximal sets: conventional and sumo deadlifts produced larger hip moments near lockout; the hex-bar deadlift produced larger knee moments and more hip and knee flexion.",
+   "kind": "biomech"
+  },
+  "hagerupsen2024": {
+   "short": "Hagerupsen et al. · BMC Sports Sci Med Rehabil 2024",
+   "cite": "Hagerupsen K, Pedersen S, Giller NB, Thomassen NK, Heitmann KA, Sagelv EH, Osborne JO, Johansen KR. Comparison of resistance training using barbell half squats and trap bar deadlifts on maximal strength, power performance, and lean mass in recreationally active females: an eight-week randomised trial. BMC Sports Sci Med Rehabil. 2024;16(1):124.",
+   "url": "https://doi.org/10.1186/s13102-024-00911-8",
+   "finding": "Recreationally active women, eight weeks twice weekly: trap-bar deadlifts and half squats produced the same DXA lean-mass gains (legs +0.27 kg for the groups combined).",
+   "kind": "growth"
+  },
+  "hanen2025": {
+   "short": "Hanen et al. · Front Bioeng Biotechnol 2025",
+   "cite": "Hanen NC, Ben Mansour K, Ertel GN, Duchene Y, Gauchard GC. Biomechanical analysis of conventional and sumo deadlift. Front Bioeng Biotechnol. 2025;13:1597209.",
+   "url": "https://doi.org/10.3389/fbioe.2025.1597209",
+   "finding": "Experienced men at 85% 1-RM: the conventional deadlift produced higher hip-extension moments and biceps femoris peak EMG; the sumo deadlift produced higher vastus lateralis EMG early in the pull.",
+   "kind": "emg"
+  },
+  "hebertlosier2012": {
+   "short": "Hébert-Losier et al. · J Strength Cond Res 2012",
+   "cite": "Hébert-Losier K, Schneiders AG, García JA, Sullivan SJ, Simoneau GG. Influence of knee flexion angle and age on triceps surae muscle activity during heel raises. J Strength Cond Res. 2012;26(11):3124-33.",
+   "url": "https://doi.org/10.1519/jsc.0b013e31824435cf",
+   "finding": "Heel raises at 45 degrees knee flexion vs straight knee: soleus activity 4% higher and gastrocnemius 5% lower — a real but small shift.",
+   "kind": "emg"
+  },
+  "heick2020": {
+   "short": "Heick, Talkington & Jain · Int J Sports Phys Ther 2020",
+   "cite": "Heick JD, Talkington M, Jain T. ELECTROMYOGRAPHIC ANALYSIS OF GLUTEAL RECRUITMENT: AN EXPLORATION OF ACTIVATION DURING JUMPING TASKS. Int J Sports Phys Ther. 2020;15(6):1019-1028.",
+   "url": "https://doi.org/10.26603/ijspt20201019",
+   "finding": "Peak gluteal EMG during jumps: gluteus medius 103% MVIC in crossover jumps, 93.2% in hurdle jumps, 84.7% in V2 lateral jumps; gluteus maximus 76.8% in hurdle jumps and 73.1% in split jumps.",
+   "kind": "emg"
+  },
+  "helland2017": {
+   "short": "Helland et al. · Med Sci Sports Exerc 2017",
+   "cite": "Helland C, Hole E, Iversen E, Olsson MC, Seynnes O, Solberg PA, Paulsen G. Training Strategies to Improve Muscle Power: Is Olympic-style Weightlifting Relevant?. Med Sci Sports Exerc. 2017;49(4):736-745.",
+   "url": "https://doi.org/10.1249/mss.0000000000001145",
+   "finding": "Young athletes trained 8 wk with clean and snatch exercises, volume-matched against squat-based groups. The squat groups thickened vastus lateralis and rectus femoris 4%-7%; the Olympic-lift group did not.",
+   "kind": "growth"
+  },
+  "herrington2015": {
+   "short": "Herrington, Waterman & Smith · J Electromyogr Kinesiol 2015",
+   "cite": "Herrington L, Waterman R, Smith L. Electromyographic analysis of shoulder muscles during press-up variations and progressions. J Electromyogr Kinesiol. 2015;25(1):100-6.",
+   "url": "https://doi.org/10.1016/j.jelekin.2014.10.002",
+   "finding": "Across press-up positions, EMG of pec major, anterior deltoid and the other shoulder muscles rose with the weight borne through the arms.",
+   "kind": "emg"
+  },
+  "hoshikawa2013": {
+   "short": "Hoshikawa et al. · J Strength Cond Res 2013",
+   "cite": "Hoshikawa Y, Iida T, Muramatsu M, Ii N, Nakajima Y, Chumank K, Kanehisa H. Effects of stabilization training on trunk muscularity and physical performances in youth soccer players. J Strength Cond Res. 2013;27(11):3142-9.",
+   "url": "https://doi.org/10.1519/jsc.0b013e31828bed36",
+   "finding": "Youth soccer players added 6 months of plank-type stabilisation work (elbow-toe, elbow-heel, side bridge) to soccer. Their rectus abdominis and oblique CSA (MRI) grew no more than in soccer-only controls (TG 4.4-13.4% vs control 5.5-10.9% across muscles).",
+   "kind": "growth"
+  },
+  "intelangelo2022": {
+   "short": "Intelangelo et al. · Clin Biomech 2022",
+   "cite": "Intelangelo L, Ignacio L, Mendoza C, Bordachar D, Jerez-Mayorga D, Barbosa AC. Supine scapular punch: An exercise for early phases of shoulder rehabilitation?. Clin Biomech (Bristol). 2022;92:105583.",
+   "url": "https://doi.org/10.1016/j.clinbiomech.2022.105583",
+   "finding": "The supine scapular punch (protracting the shoulder blades with straight arms) gave moderate-to-high serratus anterior activity (28.94% to 44.3%) with very low upper trapezius (< 6%) and infraspinatus activity.",
+   "kind": "emg"
+  },
+  "intziegianni2026": {
+   "short": "Intziegianni et al. · Muscles 2026",
+   "cite": "Intziegianni K, Katsamis E, Michaelides M, Parpa K. Electromyographic Activation of the Pectoralis Major and Triceps Brachii Muscles During Standard, Diamond, and Wide Hand Position Push-Ups. Muscles. 2026;5(1).",
+   "url": "https://doi.org/10.3390/muscles5010018",
+   "finding": "Diamond push-ups gave the highest relative pec major and triceps activation, then standard, then wide.",
+   "kind": "emg"
+  },
+  "isaacs2022": {
+   "short": "Isaacs, Myburgh & Macaluso · Healthcare 2022",
+   "cite": "Isaacs AW, Myburgh KH, Macaluso F. Low-Volume Squat Jump Training Improves Functional Performance Independent of Myofibre Changes in Inactive Young Male Individuals. Healthcare (Basel). 2022;10(7).",
+   "url": "https://doi.org/10.3390/healthcare10071217",
+   "finding": "Inactive young men did 1644 squat jumps over 8 weeks (24 sessions): jump height rose 25% but vastus lateralis fibre cross-sectional area did not change.",
+   "kind": "growth"
+  },
+  "jo2022": {
+   "short": "Jo et al. · Int J Exerc Sci 2022",
+   "cite": "Jo E, Valenzuela KA, Leyva W, Rivera J, Tomlinson K, Zeitz E. Electromyographic Examination of Hip and Knee Extension Hex Bar Exercises Varied by Starting Knee and Torso Angles. Int J Exerc Sci. 2022;15(1):541-551.",
+   "url": "https://doi.org/10.70252/voiz8043",
+   "finding": "Hex-bar deadlift: starting with more knee bend raised rectus femoris activity (24.7 to 62.1% MVIC) and cut biceps femoris (40.6 to 28.1) and erector spinae (73.0 to 54.9) activity.",
+   "kind": "emg"
+  },
+  "juker1998": {
+   "short": "Juker et al. · Med Sci Sports Exerc 1998",
+   "cite": "Juker D, McGill S, Kropf P, Steffen T. Quantitative intramuscular myoelectric activity of lumbar portions of psoas and the abdominal wall during a wide variety of tasks. Med Sci Sports Exerc. 1998;30(2):301-10.",
+   "url": "https://doi.org/10.1097/00005768-199802000-00020",
+   "finding": "Intramuscular EMG showed every sit-up form activating psoas at 15-35% MVC, against <10% in the curl-up. Among the isometric options, the side bridge was the best abdominal-wall exercise.",
+   "kind": "emg"
+  },
+  "kara2021": {
+   "short": "Kara, Harput & Duzgun · J Athl Train 2021",
+   "cite": "Kara D, Harput G, Duzgun I. Shoulder-Abduction Angle and Trapezius Muscle Activity During Scapular-Retraction Exercise. J Athl Train. 2021;56(12):1327-1333.",
+   "url": "https://doi.org/10.4085/1062-6050-0053.21",
+   "finding": "In resisted scapular retraction, middle trapezius reached 30.5-51.6% MVIC, upper trapezius 15.8-54.7% (rising with arm abduction) and lower trapezius 21.4-25.5%. The middle trapezius led with the arm low.",
+   "kind": "emg"
+  },
+  "kassiano2025": {
+   "short": "Kassiano et al. · Res Q Exerc Sport 2025",
+   "cite": "Kassiano W, Costa B, Kunevaliki G, Nunes JP, Castro-E-Souza P, de Paula Felipe J, Tricoli I, Luiz A, et al. Muscle Hypertrophy and Strength Adaptations to Systematically Varying Resistance Exercises. Res Q Exerc Sport. 2025;96(2):371-381.",
+   "url": "https://doi.org/10.1080/02701367.2024.2409961",
+   "finding": "10 weeks in young women: a program of only 45° leg press + stiff-leg deadlift grew anterior, lateral and posterior thigh thickness as much (+7.8-17.7%) as a rotation that also used prone and seated leg curls (+7.5-19.3%).",
+   "kind": "growth"
+  },
+  "kennedy2024": {
+   "short": "Kennedy et al. · Sports Biomech 2024",
+   "cite": "Kennedy D, Casebolt JB, Farren GL, Fiaud V, Bartlett M, Strong L. Electromyographic differences of the gluteus maximus, gluteus medius, biceps femoris, and vastus lateralis between the barbell hip thrust and barbell glute bridge. Sports Biomech. 2024;23(12):2935-2949.",
+   "url": "https://doi.org/10.1080/14763141.2022.2074875",
+   "finding": "The barbell glute bridge produced more upper and lower glute max activity than the barbell hip thrust, which drew more vastus lateralis.",
+   "kind": "emg"
+  },
+  "kholinne2018": {
+   "short": "Kholinne et al. · Acta Orthop Traumatol Turc 2018",
+   "cite": "Kholinne E, Zulkarnain RF, Sun YC, Lim S, Chun JM, Jeon IH. The different role of each head of the triceps brachii muscle in elbow extension. Acta Orthop Traumatol Turc. 2018;52(3):201-205.",
+   "url": "https://doi.org/10.1016/j.aott.2018.02.005",
+   "finding": "Surface EMG plus musculoskeletal modelling of elbow extension at five shoulder elevation angles: the three triceps heads work differently by arm position; the long head contributes more as the shoulder elevates, the medial head dominates at 90° and above.",
+   "kind": "emg"
+  },
+  "kikuchi2017": {
+   "short": "Kikuchi & Nakazato · J Exerc Sci Fit 2017",
+   "cite": "Kikuchi N, Nakazato K. Low-load bench press and push-up induce similar muscle hypertrophy and strength gain. J Exerc Sci Fit. 2017;15(1):37-42.",
+   "url": "https://doi.org/10.1016/j.jesf.2017.06.003",
+   "finding": "Load-matched push-ups grew pectoralis major and triceps thickness just like light bench press (17.0 to 20.8 mm pec in both groups); biceps grew only in the bench group.",
+   "kind": "growth"
+  },
+  "kim2016": {
+   "short": "Kim & Lee · J Phys Ther Sci 2016",
+   "cite": "Kim K, Lee T. Comparison of muscular activities in the abdomen and lower limbs while performing sit-up and leg-raise. J Phys Ther Sci. 2016;28(2):491-4.",
+   "url": "https://doi.org/10.1589/jpts.28.491",
+   "finding": "Supine leg raises and eccentric sit-ups both raised hip-flexor (rectus femoris/iliopsoas) EMG. The eccentric sit-up activated the abdominals most.",
+   "kind": "emg"
+  },
+  "kinney2020": {
+   "short": "Kinney et al. · J Sport Rehabil 2020",
+   "cite": "Kinney AL, Giel M, Harre B, Heffner K, McCullough T, Savino M, Scott A, Barrios JA. Surface Electromyography of the Internal and External Oblique Muscles During Isometric Tasks Targeting the Lateral Trunk. J Sport Rehabil. 2020;30(2):255-260.",
+   "url": "https://doi.org/10.1123/jsr.2018-0442",
+   "finding": "The lateral plank activated the internal (107%) and external (72%) obliques. A side-lying trunk raise (trunk-elevated side-unsupported) went higher: internal 199%, external 103% MVC.",
+   "kind": "emg"
+  },
+  "kinoshita2026": {
+   "short": "Kinoshita et al. · Med Sci Sports Exerc 2026",
+   "cite": "Kinoshita M, Maeo S, Kobayashi Y, Eihara Y, Nishizawa N, Kusagawa Y, Sugiyama T, Wakahara T, et al. Hypertrophic Effects of Single- versus Multi-Joint Exercise: A Direct Comparison between Knee Extension and Leg Press. Med Sci Sports Exerc. 2026;58(7):1566-1580.",
+   "url": "https://doi.org/10.1249/mss.0000000000003957",
+   "finding": "MRI, 12 weeks: leg press grew the vasti and whole quadriceps about as much as knee extensions, plus the gluteus maximus (+15.4%) and adductor magnus (+6.2%), but not the rectus femoris (+1.1% vs +13.2% with knee extensions).",
+   "kind": "growth"
+  },
+  "kobayashi2026": {
+   "short": "Kobayashi et al. · J Sports Sci 2026",
+   "cite": "Kobayashi Y, Maeo S, Eihara Y, Ono M, Sato M, Sugiyama T, Kanehisa H, Isaka T. Exercise-specific preferential hypertrophy of individual elbow flexor muscles after incline versus preacher dumbbell curl training. J Sports Sci. 2026;44(23):3288-3301.",
+   "url": "https://doi.org/10.1080/02640414.2026.2741751",
+   "finding": "MRI, 12 weeks of incline or preacher dumbbell curls (5 x 10 at 70% 1RM, twice a week) grew the brachioradialis 13.5% and 17.6% alongside biceps brachii (+22.1%/+18.9%) and brachialis (+17.1%/+21.1%): curls grow the brachioradialis nearly as much as the other elbow flexors.",
+   "kind": "growth"
+  },
+  "kohiruimaki2019": {
+   "short": "Kohiruimaki, Maeo & Kanehisa · Int J Sports Med 2019",
+   "cite": "Kohiruimaki R, Maeo S, Kanehisa H. Suspended Push-up Training Augments Size of not only Upper Limb but also Abdominal Muscles. Int J Sports Med. 2019;40(12):789-795.",
+   "url": "https://doi.org/10.1055/a-0989-2482",
+   "finding": "Suspended (sling) push-ups to failure grew the elbow extensors 16%, elbow flexors 3%, rectus abdominis 27% and external oblique 14%; rectus abdominis EMG reached 46-88% of max during sets.",
+   "kind": "both"
+  },
+  "kong2015": {
+   "short": "Kong et al. · J Phys Ther Sci 2015",
+   "cite": "Kong YS, Lee WJ, Park S, Jang GU. The effects of prone bridge exercise on trunk muscle thickness in chronic low back pain patients. J Phys Ther Sci. 2015;27(7):2073-6.",
+   "url": "https://doi.org/10.1589/jpts.27.2073",
+   "finding": "In chronic low-back-pain patients, eight weeks of prone bridge (plank) training increased transversus abdominis, internal oblique and external oblique thickness on ultrasound. Rectus abdominis was not measured.",
+   "kind": "growth"
+  },
+  "kotarsky2018": {
+   "short": "Kotarsky et al. · J Strength Cond Res 2018",
+   "cite": "Kotarsky CJ, Christensen BK, Miller JS, Hackney KJ. Effect of Progressive Calisthenic Push-up Training on Muscle Strength and Thickness. J Strength Cond Res. 2018;32(3):651-659.",
+   "url": "https://doi.org/10.1519/jsc.0000000000002345",
+   "finding": "Only 4 weeks: neither progressive push-up training nor bench press changed muscle thickness, though both raised 1RM — too short to show growth.",
+   "kind": "growth"
+  },
+  "koukoubis1995": {
+   "short": "Koukoubis et al. · Knee Surg Sports Traumatol Arthrosc 1995",
+   "cite": "Koukoubis TD, Cooper LW, Glisson RR, Seaber AV, Feagin JA Jr. An electromyographic study of arm muscles during climbing. Knee Surg Sports Traumatol Arthrosc. 1995;3(2):121-4.",
+   "url": "https://doi.org/10.1007/bf01552388",
+   "finding": "Climbers hanging from four fingers then doing a pull-up: flexor digitorum superficialis ran at 0.64 of MVC while simply hanging and 0.69 during the pull-up, when brachioradialis reached 0.67 and biceps only 0.33.",
+   "kind": "emg"
+  },
+  "kovacs2024": {
+   "short": "Kovács et al. · Biol Open 2024",
+   "cite": "Kovács B, Csala D, Yang S, Tihanyi J, Gu Y, Hortobágyi T. Knee position affects medial gastrocnemius and soleus activation during dynamic plantarflexion: no evidence for an inter-muscle compensation in healthy young adults. Biol Open. 2024;13(12).",
+   "url": "https://doi.org/10.1242/bio.061810",
+   "finding": "With the knee at 90 degrees, plantarflexion torque was 31% lower and medial gastrocnemius EMG 35% lower than with the knee straight; the soleus did not make up the difference.",
+   "kind": "emg"
+  },
+  "kramer2013": {
+   "short": "Kramer et al. · J Back Musculoskelet Rehabil 2013",
+   "cite": "Kramer M, Hohl K, Bockholt U, Schneider F, Dehner C. Training effects of combined resistance and proprioceptive neck muscle exercising. J Back Musculoskelet Rehabil. 2013;26(2):189-97.",
+   "url": "https://doi.org/10.3233/bmr-130368",
+   "finding": "Healthy women did ten weeks of twice-weekly neck resistance training. CSA of the sternocleidomastoid and neck-extensor groups rose 1.5-12.9% with resistance training alone, and 18.9-32.3% when proprioceptive work was added.",
+   "kind": "growth"
+  },
+  "kubo2007": {
+   "short": "Kubo et al. · Med Sci Sports Exerc 2007",
+   "cite": "Kubo K, Morimoto M, Komuro T, Yata H, Tsunoda N, Kanehisa H, Fukunaga T. Effects of plyometric and weight training on muscle-tendon complex and jump performance. Med Sci Sports Exerc. 2007;39(10):1801-10.",
+   "url": "https://doi.org/10.1249/mss.0b013e31813e630a",
+   "finding": "Within-subject, 12 weeks, 4 days a week: one leg did hopping and drop jumps, the other heavy calf raises, comparing tendon stiffness and jump performance. Its calf-size result is one of the trials pooled in Arntz 2022.",
+   "kind": "growth"
+  },
+  "kumar2002": {
+   "short": "Kumar et al. · Eur Spine J 2002",
+   "cite": "Kumar S, Narayan Y, Amell T, Ferrari R. Electromyography of superficial cervical muscles with exertion in the sagittal, coronal and oblique planes. Eur Spine J. 2002;11(1):27-37.",
+   "url": "https://doi.org/10.1007/s005860100318",
+   "finding": "Isometric neck exertions in flexion, extension and lateral directions recruited the sternocleidomastoid, splenius and trapezius in direction-specific patterns. EMG was about 66% higher in flexion than in extension, while force was about 30% lower.",
+   "kind": "emg"
+  },
+  "kumar2018": {
+   "short": "Kumar, Srivastava & Das · J Back Musculoskelet Rehabil 2018",
+   "cite": "Kumar M, Srivastava S, Das VS. Electromyographic analysis of selected shoulder muscles during rehabilitation exercises. J Back Musculoskelet Rehabil. 2018;31(5):947-954.",
+   "url": "https://doi.org/10.3233/bmr-171020",
+   "finding": "In six rehab exercises, prone horizontal abduction at 90 degrees with external rotation gave the highest posterior deltoid, middle trapezius and lower trapezius activity.",
+   "kind": "emg"
+  },
+  "lanza2024": {
+   "short": "Lanza et al. · J Bodyw Mov Ther 2024",
+   "cite": "Lanza MB, Prado GC, Lacerda LT, Dinardi RR, Carvalho Junior LH, Diniz RC, Lima FV, Chagas MH, et al. Muscle hypertrophy response across four muscles involved in the bench press exercise: Randomized 10 weeks training intervention. J Bodyw Mov Ther. 2024;40:1417-1422.",
+   "url": "https://doi.org/10.1016/j.jbmt.2024.07.054",
+   "finding": "Bench press only (MRI, vs controls): pec major, pec minor, anterior deltoid and triceps all grew more than controls; the medial deltoid grew less than every other muscle and was not among those that beat controls.",
+   "kind": "growth"
+  },
+  "lariviere2011": {
+   "short": "Larivière et al. · Med Sci Sports Exerc 2011",
+   "cite": "Larivière C, Da Silva RA, Arsenault AB, Nadeau S, Plamondon A, Vadeboncoeur R. Specificity of a back muscle roman chair exercise in healthy and back pain subjects. Med Sci Sports Exerc. 2011;43(1):157-64.",
+   "url": "https://doi.org/10.1249/mss.0b013e3181e96388",
+   "finding": "Roman-chair back extensions to exhaustion (hips at 40°): the glute max showed the clearest EMG fatigue, the lower back muscles less, and the biceps femoris was recruited without fatiguing.",
+   "kind": "emg"
+  },
+  "larsen2020": {
+   "short": "Larsen, Gomo & van den Tillaar · Front Sports Act Living 2020",
+   "cite": "Larsen S, Gomo O, van den Tillaar R. A Biomechanical Analysis of Wide, Medium, and Narrow Grip Width Effects on Kinematics, Horizontal Kinetics, and Muscle Activity on the Sticking Region in Recreationally Trained Males During 1-RM Bench Pressing. Front Sports Act Living. 2020;2:637066.",
+   "url": "https://doi.org/10.3389/fspor.2020.637066",
+   "finding": "At 1RM bench press, triceps (medial) activity around the sticking region was greater with medium and narrow grips than with a wide grip.",
+   "kind": "emg"
+  },
+  "larsen2021": {
+   "short": "Larsen et al. · Front Sports Act Living 2021",
+   "cite": "Larsen S, Kristiansen E, Helms E, van den Tillaar R. Effects of Stance Width and Barbell Placement on Kinematics, Kinetics, and Myoelectric Activity in Back Squats. Front Sports Act Living. 2021;3:719013.",
+   "url": "https://doi.org/10.3389/fspor.2021.719013",
+   "finding": "A high-bar narrow-stance squat shifted the work toward the knee (more vastus lateralis, less gluteus maximus), while low-bar wide stance shifted it to the hip.",
+   "kind": "emg"
+  },
+  "larsen2025b": {
+   "short": "Larsen et al. · J Sports Sci 2025",
+   "cite": "Larsen S, Sandvik Kristiansen B, Swinton PA, Wolf M, Bao Fredriksen A, Nygaard Falch H, van den Tillaar R, Østerås Sandberg N. The effects of hip flexion angle on quadriceps femoris muscle hypertrophy in the leg extension exercise. J Sports Sci. 2025;43(2):210-221.",
+   "url": "https://doi.org/10.1080/02640414.2024.2444713",
+   "finding": "10 weeks of leg extensions with the hip less flexed (40 vs 90 degrees) grew the rectus femoris more, with no difference for the vastus lateralis.",
+   "kind": "growth"
+  },
+  "larsen2026": {
+   "short": "Larsen et al. · Front Physiol 2026",
+   "cite": "Larsen S, Sandvik Kristiansen B, Østerås Sandberg N, Bao Fredriksen A, van den Tillaar R, Wolf M, Swinton PA, Nygaard Falch H. The effects of shoulder extension angle on elbow flexor hypertrophy in the cable curl exercise. Front Physiol. 2026;17:1750722.",
+   "url": "https://doi.org/10.3389/fphys.2026.1750722",
+   "finding": "Within-participant, 10 weeks of cable curls with the shoulder neutral vs maximally extended: both grew elbow flexor thickness about 7%-9%, with no meaningful difference.",
+   "kind": "growth"
+  },
+  "lauver2016": {
+   "short": "Lauver, Cayot & Scheuermann · Eur J Sport Sci 2016",
+   "cite": "Lauver JD, Cayot TE, Scheuermann BW. Influence of bench angle on upper extremity muscular activation during bench press exercise. Eur J Sport Sci. 2016;16(3):309-16.",
+   "url": "https://doi.org/10.1080/17461391.2015.1022605",
+   "finding": "Barbell bench flat vs inclined vs declined: the -15° decline gave lower-pec activity (100.4% MVIC) equal to flat (100.1%), while upper-pec activity in mid-concentric was higher at 30° (122.5%) and 45° (124%) than flat (98.2%) or decline (96.1%).",
+   "kind": "emg"
+  },
+  "lee2018": {
+   "short": "Lee et al. · J Exerc Sci Fit 2018",
+   "cite": "Lee S, Schultz J, Timgren J, Staelgraeve K, Miller M, Liu Y. An electromyographic and kinetic comparison of conventional and Romanian deadlifts. J Exerc Sci Fit. 2018;16(3):87-93.",
+   "url": "https://doi.org/10.1016/j.jesf.2018.08.001",
+   "finding": "Same load: the conventional deadlift drew more rectus femoris (58.57 vs 25.26 %peak) and glute max (51.52 vs 46.88 %peak) activity than the Romanian deadlift.",
+   "kind": "emg"
+  },
+  "lee2026": {
+   "short": "Lee, Crossman & Kedgley · PLoS One 2026",
+   "cite": "Lee CXY, Crossman AJ, Kedgley AE. The effects of bar positioning, stance width, repetition, and load on muscle activity during the barbell back squat. PLoS One. 2026;21(8):e0354893.",
+   "url": "https://doi.org/10.1371/journal.pone.0354893",
+   "finding": "A wide stance raised vastus medialis activation, but overall no combination of bar position, stance width and load consistently favoured any muscle.",
+   "kind": "emg"
+  },
+  "li2025": {
+   "short": "Li et al. · Life 2025",
+   "cite": "Li Q, Yan J, Dai H, Qiao M, Gong M, Niu W, Yang Y, Wang L. Effect of Eight-Week Transcranial Direct-Current Stimulation Combined with Lat Pull-Down Resistance Training on Improving Pull-Up Performance for Male College Students. Life (Basel). 2025;15(1).",
+   "url": "https://doi.org/10.3390/life15010128",
+   "finding": "8 weeks of lat pull-down-only training did not change flexed arm circumference (training-alone group 27.59 to 27.29 cm; no main effect of time). This is a girth measure only, but it is a null result for elbow-flexor size from a vertical pull.",
+   "kind": "growth"
+  },
+  "lin2026": {
+   "short": "Lin et al. · BMC Sports Sci Med Rehabil 2026",
+   "cite": "Lin YC, Chiang TL, Chan SH, Lin KF, Hsu CH. Angle-specific upper body muscle activation in suspension push-ups: an electromyographic analysis across different body angles. BMC Sports Sci Med Rehabil. 2026;18(1).",
+   "url": "https://doi.org/10.1186/s13102-026-01582-3",
+   "finding": "Push-ups at five body angles: with hands lower than feet (-30°) both suspended and floor push-ups drew more anterior deltoid, triceps and upper trapezius; higher angles favoured the pec.",
+   "kind": "emg"
+  },
+  "lopezdecelis2024": {
+   "short": "López-de-Celis et al. · J Orthop Res 2024",
+   "cite": "López-de-Celis C, Sánchez-Alfonso N, Rodríguez-Sanz J, Romaní-Sánchez S, Labata-Lezaun N, Canet-Vintró M, Aiguadé R, Pérez-Bellmunt A. Quadriceps and gluteus medius activity during stable and unstable loading exercises in athletes. A cross-sectional study. J Orthop Res. 2024;42(2):317-325.",
+   "url": "https://doi.org/10.1002/jor.25680",
+   "finding": "Of four loaded single-leg exercises, the lateral lunge drew the most vastus medialis activity.",
+   "kind": "emg"
+  },
+  "luczak2013": {
+   "short": "Luczak, Bosak & Riemann · J Sports Med 2013",
+   "cite": "Luczak J, Bosak A, Riemann BL. Shoulder Muscle Activation of Novice and Resistance Trained Women during Variations of Dumbbell Press Exercises. J Sports Med (Hindawi Publ Corp). 2013;2013:612650.",
+   "url": "https://doi.org/10.1155/2013/612650",
+   "finding": "Dumbbell bench, incline and shoulder press in women: anterior deltoid and upper trapezius activity ranked shoulder press > incline > bench; bench and incline gave more sternal pec activity than the shoulder press.",
+   "kind": "emg"
+  },
+  "lusk2010": {
+   "short": "Lusk, Hale & Russell · J Strength Cond Res 2010",
+   "cite": "Lusk SJ, Hale BD, Russell DM. Grip width and forearm orientation effects on muscle activity during the lat pull-down. J Strength Cond Res. 2010;24(7):1895-900.",
+   "url": "https://doi.org/10.1519/jsc.0b013e3181ddb0ab",
+   "finding": "In the lat pull-down a pronated grip produced more latissimus activity than a supinated grip, whatever the width. Grip type did not change middle-trapezius or biceps activity.",
+   "kind": "emg"
+  },
+  "lyons2017": {
+   "short": "Lyons et al. · J Strength Cond Res 2017",
+   "cite": "Lyons BC, Mayo JJ, Tucker WS, Wax B, Hendrix RC. Electromyographical Comparison of Muscle Activation Patterns Across Three Commonly Performed Kettlebell Exercises. J Strength Cond Res. 2017;31(9):2363-2370.",
+   "url": "https://doi.org/10.1519/jsc.0000000000001771",
+   "finding": "Comparing one-arm kettlebell swing, snatch and clean, the swing drew more erector spinae EMG than the snatch and more vastus lateralis EMG than the clean.",
+   "kind": "emg"
+  },
+  "macchi2025": {
+   "short": "Macchi et al. · Med Sci Sports Exerc 2025",
+   "cite": "Macchi R, Hegyi A, Giroux C, Rabita G, Nordez A, Hollville E, Couturier A, Fornasier-Santos C, et al. Effects of Resistance and Speed on Electromyographic Activity of Thigh and Gluteal Muscles in Elite Athletes Throughout Resisted Sprint Running. Med Sci Sports Exerc. 2025;57(7):1530-1545.",
+   "url": "https://doi.org/10.1249/mss.0000000000003689",
+   "finding": "Thirty-seven elite athletes sprinted against sled-like resistance up to 75% of body mass: as resistance rose, hamstring EMG fell and quadriceps EMG rose.",
+   "kind": "emg"
+  },
+  "maddigan2014": {
+   "short": "Maddigan, Button & Behm · J Strength Cond Res 2014",
+   "cite": "Maddigan ME, Button DC, Behm DG. Lower-limb and trunk muscle activation with back squats and weighted sled apparatus. J Strength Cond Res. 2014;28(12):3346-53.",
+   "url": "https://doi.org/10.1519/jsc.0000000000000697",
+   "finding": "A 20-step maximal sled push matched a 10-repetition-maximum back squat for rectus femoris, biceps femoris and deep-abdominal EMG; the sled drew 61.2% more gastrocnemius EMG and the squat 74.5% more lower-erector EMG.",
+   "kind": "emg"
+  },
+  "maeda1994": {
+   "short": "Maeda, Nakashima & Shibayama · Ann Physiol Anthropol 1994",
+   "cite": "Maeda A, Nakashima T, Shibayama H. [Effect of training on the strength of cervical muscle]. Ann Physiol Anthropol. 1994;13(2):59-67.",
+   "url": "https://doi.org/10.2114/ahs1983.13.59",
+   "finding": "8 weeks of maximal concentric or eccentric neck training (extension, flexion, left and right bending; 3 sets of 10, 3 times a week) raised neck girth 4.9% and 5.5%, against 1.3% in controls.",
+   "kind": "growth"
+  },
+  "matsuse2011": {
+   "short": "Matsuse et al. · Kurume Med J 2011",
+   "cite": "Matsuse H, Iwasa C, Imaishi K, Nago T, Tagawa Y, Kakuma T, Shiba N. Hybrid-training method increases muscle strength and mass in the forearm without adverse effect of hand function in healthy male subjects. Kurume Med J. 2011;57(4):125-32.",
+   "url": "https://doi.org/10.2739/kurumemedj.57.125",
+   "finding": "Six weeks of reciprocal wrist flexion/extension against electrically stimulated antagonists (10 sets of 10, 3 times a week) grew forearm flexor CSA 9.6% and extensor CSA 5.1%; plain isometric electrical stimulation did not.",
+   "kind": "growth"
+  },
+  "mausehund2019": {
+   "short": "Mausehund, Skard & Krosshaug · J Strength Cond Res 2019",
+   "cite": "Mausehund L, Skard AE, Krosshaug T. Muscle Activation in Unilateral Barbell Exercises: Implications for Strength Training and Rehabilitation. J Strength Cond Res. 2019;33 Suppl 1:S85-S94.",
+   "url": "https://doi.org/10.1519/jsc.0000000000002617",
+   "finding": "At a 6-8RM to failure, split squat, rear-foot-elevated split squat and single-leg squat gave similar gluteus maximus and vastus lateralis EMG; the RFESS drew more biceps femoris (76.1% vs 62.3% MVIC) than the split squat.",
+   "kind": "emg"
+  },
+  "mcbeth2012": {
+   "short": "McBeth et al. · J Athl Train 2012",
+   "cite": "McBeth JM, Earl-Boehm JE, Cobb SC, Huddleston WE. Hip muscle activity during 3 side-lying hip-strengthening exercises in distance runners. J Athl Train. 2012;47(1):15-23.",
+   "url": "https://doi.org/10.4085/1062-6050-47.1.15",
+   "finding": "Side-lying hip abduction with a 5% body-mass ankle weight: gluteus medius 70.1%, TFL 54.3%, gluteus maximus 25.3% MVIC.",
+   "kind": "emg"
+  },
+  "mccaw1999": {
+   "short": "McCaw & Melrose · Med Sci Sports Exerc 1999",
+   "cite": "McCaw ST, Melrose DR. Stance width and bar load effects on leg muscle activity during the parallel squat. Med Sci Sports Exerc. 1999;31(3):428-36.",
+   "url": "https://doi.org/10.1097/00005768-199903000-00012",
+   "finding": "Squat stance width (75%, 100%, 140% of shoulder width) did not shift activity within the quadriceps but did change adductor longus and gluteus maximus activity.",
+   "kind": "emg"
+  },
+  "mccurdy2018": {
+   "short": "McCurdy, Walker & Yuen · J Strength Cond Res 2018",
+   "cite": "McCurdy K, Walker J, Yuen D. Gluteus Maximus and Hamstring Activation During Selected Weight-Bearing Resistance Exercises. J Strength Cond Res. 2018;32(3):594-601.",
+   "url": "https://doi.org/10.1519/jsc.0000000000001893",
+   "finding": "Stiff-leg deadlift: glute max 40.5% vs hamstrings 29.9% MVIC; SLDL hamstring EMG exceeded the back squat's, and its glute max EMG matched the squat's.",
+   "kind": "emg"
+  },
+  "mccurdy2021": {
+   "short": "McCurdy et al. · J Strength Cond Res 2021",
+   "cite": "McCurdy K, Walker J, Kelly C, Polinski M. Hip and Knee Extensor Activation During the Hip Thrust and Rear-Foot-Elevated Split Squat in Trained Females. J Strength Cond Res. 2021;35(5):1201-1207.",
+   "url": "https://doi.org/10.1519/jsc.0000000000004035",
+   "finding": "The rear-foot-elevated split squat peaked gluteus maximus and hamstring activity at the bottom (stretched) position, and over the whole rep gave more vastus lateralis activity than the hip thrust (59.4 vs 43.6%).",
+   "kind": "emg"
+  },
+  "mcgill1991": {
+   "short": "McGill · J Orthop Res 1991",
+   "cite": "McGill SM. Electromyographic activity of the abdominal and low back musculature during the generation of isometric and dynamic axial trunk torque: implications for lumbar mechanics. J Orthop Res. 1991;9(1):91-103.",
+   "url": "https://doi.org/10.1002/jor.1100090112",
+   "finding": "Maximal axial twisting efforts activated rectus abdominis to only 22% MVC, against external oblique 52%, internal oblique 55% and latissimus dorsi 74%.",
+   "kind": "emg"
+  },
+  "mcgill2009": {
+   "short": "McGill, McDermott & Fenwick · J Strength Cond Res 2009",
+   "cite": "McGill SM, McDermott A, Fenwick CM. Comparison of different strongman events: trunk muscle activation and lumbar spine motion, load, and stiffness. J Strength Cond Res. 2009;23(4):1148-61.",
+   "url": "https://doi.org/10.1519/jsc.0b013e318198f8f7",
+   "finding": "EMG-driven spine model of strongman events including the farmer's walk and super yoke: carries demand large torso co-contraction, the yoke walk drove quadratus lumborum to buttress hip-abduction weakness and produced the highest spine loads. Only torso and hip muscles were recorded.",
+   "kind": "emg"
+  },
+  "mcgill2012": {
+   "short": "McGill & Marshall · J Strength Cond Res 2012",
+   "cite": "McGill SM, Marshall LW. Kettlebell swing, snatch, and bottoms-up carry: back and hip muscle activation, motion, and low back loads. J Strength Cond Res. 2012;26(1):16-27.",
+   "url": "https://doi.org/10.1519/jsc.0b013e31823a4063",
+   "finding": "Kettlebell swings with a 16-kg bell produced rapid activation-relaxation bursts of about 80% MVC in the gluteal muscles and about 50% MVC in the low-back extensors.",
+   "kind": "emg"
+  },
+  "mckenzie2022": {
+   "short": "McKenzie et al. · Int J Environ Res Public Health 2022",
+   "cite": "McKenzie A, Crowley-McHattan Z, Meir R, Whitting J, Volschenk W. Bench, Bar, and Ring Dips: Do Kinematics and Muscle Activity Differ?. Int J Environ Res Public Health. 2022;19(20).",
+   "url": "https://doi.org/10.3390/ijerph192013211",
+   "finding": "Bench dips are triceps-dominant with relatively low pectoral and anterior-deltoid activity; bar dips raised pec, anterior delt and triceps activity, and ring dips raised the pec further (peak triceps 0.83, 1.04, 1.05 mV for bench, bar, ring).",
+   "kind": "emg"
+  },
+  "monti2020": {
+   "short": "Monti et al. · Front Physiol 2020",
+   "cite": "Monti E, Franchi MV, Badiali F, Quinlan JI, Longo S, Narici MV. The Time-Course of Changes in Muscle Mass, Architecture and Power During 6 Weeks of Plyometric Training. Front Physiol. 2020;11:946.",
+   "url": "https://doi.org/10.3389/fphys.2020.00946",
+   "finding": "Six weeks of seated sledge-trampoline jumping, three times per week, between 120 and 150 bounces per session,, increased quadriceps volume 5.8% (MRI-type volume measure) by week 6.",
+   "kind": "growth"
+  },
+  "moore2020": {
+   "short": "Moore, Semciw & Pizzari · Int J Sports Phys Ther 2020",
+   "cite": "Moore D, Semciw AI, Pizzari T. A SYSTEMATIC REVIEW AND META-ANALYSIS OF COMMON THERAPEUTIC EXERCISES THAT GENERATE HIGHEST MUSCLE ACTIVITY IN THE GLUTEUS MEDIUS AND GLUTEUS MINIMUS SEGMENTS. Int J Sports Phys Ther. 2020;15(6):856-881.",
+   "url": "https://doi.org/10.26603/ijspt20200856",
+   "finding": "Meta-analysis of glute med / min EMG: side-lying abduction can target the posterior gluteus minimus; standing abduction reaches high middle-glute-med activity only with added resistance.",
+   "kind": "review"
+  },
+  "morin2025": {
+   "short": "Morin et al. · J Strength Cond Res 2025",
+   "cite": "Morin T, Doguet V, Nordez A, Caillet A, Lacourpaille L. Minimal Role of Hamstring Hypertrophy in Strength Transfer Between Nordic Hamstring and Stiff-Leg Deadlift: A Blinded Randomized Controlled Trial. J Strength Cond Res. 2025;39(9):924-932.",
+   "url": "https://doi.org/10.1519/jsc.0000000000005159",
+   "finding": "9 weeks, 3 sessions a week (3D ultrasound volume): stiff-leg deadlifts grew the whole hamstrings 7.0% vs 11.4% for Nordics (both significant, called similar); the SLDL growth concentrated in the semimembranosus (11.2%), Nordics in the semitendinosus (24.3%).",
+   "kind": "growth"
+  },
+  "mullaney2011": {
+   "short": "Mullaney et al. · Sports Health 2011",
+   "cite": "Mullaney M, Tyler TF, McHugh M, Orishimo K, Kremenic I, Caggiano J, Ramsey A. Electromyographic analysis of the triceps surae muscle complex during achilles tendon rehabilitation program exercises. Sports Health. 2011;3(6):543-6.",
+   "url": "https://doi.org/10.1177/1941738111416911",
+   "finding": "Single-leg balance on a wobble board drew only 25% MVIC from the triceps surae, against 112% for single-leg heel raises.",
+   "kind": "emg"
+  },
+  "muyor2020": {
+   "short": "Muyor et al. · PLoS One 2020",
+   "cite": "Muyor JM, Martín-Fuentes I, Rodríguez-Ridao D, Antequera-Vique JA. Electromyographic activity in the gluteus medius, gluteus maximus, biceps femoris, vastus lateralis, vastus medialis and rectus femoris during the Monopodal Squat, Forward Lunge and Lateral Step-Up exercises. PLoS One. 2020;15(4):e0230841.",
+   "url": "https://doi.org/10.1371/journal.pone.0230841",
+   "finding": "In the forward lunge and lateral step-up (and monopodal squat), the vasti were the most active muscles, followed by gluteus medius and gluteus maximus.",
+   "kind": "emg"
+  },
+  "nagao2021": {
+   "short": "Nagao & Ishii · J Strength Cond Res 2021",
+   "cite": "Nagao H, Ishii Y. Characteristics of the Shrug Motion and Trapezius Muscle Activity During the Power Clean. J Strength Cond Res. 2021;35(12):3288-3295.",
+   "url": "https://doi.org/10.1519/jsc.0000000000003355",
+   "finding": "Twenty trained men power-cleaned at 50, 70 and 90% 1RM: the upper trapezius contracted hard in the second pull, most at 50% 1RM and less as load rose; otherwise it mainly held the scapula in place.",
+   "kind": "emg"
+  },
+  "narouei2018": {
+   "short": "Narouei et al. · J Exerc Rehabil 2018",
+   "cite": "Narouei S, Imai A, Akuzawa H, Hasebe K, Kaneoka K. Hip and trunk muscles activity during nordic hamstring exercise. J Exerc Rehabil. 2018;14(2):231-238.",
+   "url": "https://doi.org/10.12965//jer.1835200.600",
+   "finding": "During the Nordic, semitendinosus and biceps femoris were the most active of the trunk and hip muscles recorded, with back extensors next.",
+   "kind": "emg"
+  },
+  "nunes2020": {
+   "short": "Nunes et al. · J Strength Cond Res 2020",
+   "cite": "Nunes JP, Costa BDV, Kassiano W, Kunevaliki G, Castro-E-Souza P, Rodacki ALF, Fortes LS, Cyrino ES. Different Foot Positioning During Calf Training to Induce Portion-Specific Gastrocnemius Muscle Hypertrophy. J Strength Cond Res. 2020;34(8):2347-2351.",
+   "url": "https://doi.org/10.1519/jsc.0000000000003674",
+   "finding": "9 weeks of straight-knee calf raises grew both gastrocnemius heads; toes-out favoured the medial head (8.4%) and toes-in the lateral head (9.1%).",
+   "kind": "growth"
+  },
+  "nunes2020b": {
+   "short": "Nunes et al. · Int J Environ Res Public Health 2020",
+   "cite": "Nunes JP, Jacinto JL, Ribeiro AS, Mayhew JL, Nakamura M, Capel DMG, Santos LR, Santos L, et al. Placing Greater Torque at Shorter or Longer Muscle Lengths? Effects of Cable vs. Barbell Preacher Curl Training on Muscular Strength and Hypertrophy in Young Adults. Int J Environ Res Public Health. 2020;17(16).",
+   "url": "https://doi.org/10.3390/ijerph17165859",
+   "finding": "10 weeks of cable vs barbell preacher curls (torque emphasis at short vs long muscle length) grew biceps thickness alike, 7% vs 8%.",
+   "kind": "growth"
+  },
+  "nunez2018": {
+   "short": "Núñez et al. · PLoS One 2018",
+   "cite": "Núñez FJ, Santalla A, Carrasquila I, Asian JA, Reina JI, Suarez-Arrones LJ. The effects of unilateral and bilateral eccentric overload training on hypertrophy, muscle power and COD performance, and its determinants, in team sport players. PLoS One. 2018;13(3):e0193841.",
+   "url": "https://doi.org/10.1371/journal.pone.0193841",
+   "finding": "MRI, 6 weeks of flywheel lateral lunges grew the adductor magnus (+11.1%) and vastus medialis (+12.6%) more than flywheel half squats, which grew vastus lateralis (+9.9%) and lateral gastrocnemius (+9.1%) more. Glutes were not measured.",
+   "kind": "growth"
+  },
+  "padovan2026": {
+   "short": "Padovan et al. · J Hum Kinet 2026",
+   "cite": "Padovan R, Toninelli N, Longo S, Tornatore G, Esposito F, Cè E, Coratella G. High-Density Surface Electromyography Excitation in Front vs. Back Overhead Press Prime Movers. J Hum Kinet. 2026;103:81-96.",
+   "url": "https://doi.org/10.5114/jhk/205466",
+   "finding": "High-density EMG: the front overhead press excited the anterior deltoid and pec more; the behind-the-neck press excited the posterior deltoid, upper trapezius and triceps more during the lowering phase.",
+   "kind": "emg"
+  },
+  "padovan2026b": {
+   "short": "Padovan et al. · J Hum Kinet 2026",
+   "cite": "Padovan R, Cè E, Longo S, Tornatore G, Trentin C, Esposito F, Coratella G. High-Density Surface Electromyography Excitation of Prime Movers in the Narrow vs. Wide Grip Seated Row Exercise. J Hum Kinet. 2026;104:71-86.",
+   "url": "https://doi.org/10.5114/jhk/209550",
+   "finding": "In the seated row (HD-sEMG), a narrow grip produced more latissimus activity. A wide grip produced more upper, middle and lower trapezius and lateral-deltoid activity.",
+   "kind": "emg"
+  },
+  "paoli2016": {
+   "short": "Paoli et al. · Nutrients 2016",
+   "cite": "Paoli A, Pacelli QF, Cancellara P, Toniolo L, Moro T, Canato M, Miotti D, Neri M, et al. Protein Supplementation Does Not Further Increase Latissimus Dorsi Muscle Fiber Hypertrophy after Eight Weeks of Resistance Training in Novice Subjects, but Partially Counteracts the Fast-to-Slow Muscle Fiber Transition. Nutrients. 2016;8(6).",
+   "url": "https://doi.org/10.3390/nu8060331",
+   "finding": "Untrained men on a six-exercise programme that included lat pulldowns and seated rows: latissimus dorsi cross-section grew. The closest thing to back-growth data for pulls, but it cannot be credited to any one exercise.",
+   "kind": "growth"
+  },
+  "parfrey2008": {
+   "short": "Parfrey et al. · Appl Physiol Nutr Metab 2008",
+   "cite": "Parfrey KC, Docherty D, Workman RC, Behm DG. The effects of different sit- and curl-up positions on activation of abdominal and hip flexor musculature. Appl Physiol Nutr Metab. 2008;33(5):888-95.",
+   "url": "https://doi.org/10.1139/h08-061",
+   "finding": "In isometric sit-up and curl-up positions, fixing the feet lowered activation at every abdominal site and raised rectus femoris activity.",
+   "kind": "emg"
+  },
+  "park2013": {
+   "short": "Park & Yoo · J Electromyogr Kinesiol 2013",
+   "cite": "Park SY, Yoo WG. Selective activation of the latissimus dorsi and the inferior fibers of trapezius at various shoulder angles during isometric pull-down exertion. J Electromyogr Kinesiol. 2013;23(6):1350-5.",
+   "url": "https://doi.org/10.1016/j.jelekin.2013.08.006",
+   "finding": "In isometric pull-downs, latissimus activity fell and lower-trapezius activity rose as the arm was raised from 60° to 120°. Pulling down from a high (overhead) arm position favours the lower trapezius.",
+   "kind": "emg"
+  },
+  "park2019": {
+   "short": "Park & Park · J Back Musculoskelet Rehabil 2019",
+   "cite": "Park DJ, Park SY. Which trunk exercise most effectively activates abdominal muscles? A comparative study of plank and isometric bilateral leg raise exercises. J Back Musculoskelet Rehabil. 2019;32(5):797-802.",
+   "url": "https://doi.org/10.3233/bmr-181122",
+   "finding": "In 18 active women, an isometric bilateral leg raise drew significantly more rectus abdominis EMG than a plank.",
+   "kind": "emg"
+  },
+  "pereira2017": {
+   "short": "Pereira et al. · J Manipulative Physiol Ther 2017",
+   "cite": "Pereira ILR, Queiroz B, Loss J, Amorim C, Sacco ICN. Trunk Muscle EMG During Intermediate Pilates Mat Exercises in Beginner Healthy and Chronic Low Back Pain Individuals. J Manipulative Physiol Ther. 2017;40(5):350-357.",
+   "url": "https://doi.org/10.1016/j.jmpt.2017.02.010",
+   "finding": "Of three Pilates mat exercises, the criss-cross (a bicycle crunch) gave the highest rectus abdominis and oblique EMG. The single-leg stretch and the dead bug were lower and similar to each other.",
+   "kind": "emg"
+  },
+  "phillips2025": {
+   "short": "Phillips, Paletta & Perlet · Int Biomech 2025",
+   "cite": "Phillips DA, Paletta S, Perlet M. Voluntary contractions underestimate peak muscle activity in drop jumps. Int Biomech. 2025;12(1):1-6.",
+   "url": "https://doi.org/10.1080/23335432.2025.2518343",
+   "finding": "Drop-jump EMG routinely exceeds the isometric maximum: MVIC underestimated peak activation by 71-140% for quadriceps, gastrocnemii and gluteus maximus, so %MVIC from jumps overstates the hypertrophic stimulus.",
+   "kind": "emg"
+  },
+  "pouly2026": {
+   "short": "Pouly et al. · Sports Biomech 2026",
+   "cite": "Pouly T, Garcia A, Valgalier A, Herbaut A, Vigouroux L. Effects of grip width and angle on sEMG, joint kinematics and moments during pull-ups. Sports Biomech. 2026;:1-19.",
+   "url": "https://doi.org/10.1080/14763141.2026.2743113",
+   "finding": "In pull-ups, a wide and angled hand position raised pectoralis major and rectus abdominis activity (+14 and +15 %MVIC). A straight (0°) grip raised latissimus, lower trapezius and infraspinatus activity, up to 60% MVIC.",
+   "kind": "emg"
+  },
+  "pratt2020": {
+   "short": "Pratt et al. · J Electromyogr Kinesiol 2020",
+   "cite": "Pratt J, Hoffman A, Grainger A, Ditroilo M. Forearm electromyographic activity during the deadlift exercise is affected by grip type and sex. J Electromyogr Kinesiol. 2020;53:102428.",
+   "url": "https://doi.org/10.1016/j.jelekin.2020.102428",
+   "finding": "In 29 trained lifters deadlifting 50-90% 1RM, the mixed grip produced the least brachioradialis and flexor carpi ulnaris activity; double-overhand and hook grips worked the forearm more.",
+   "kind": "emg"
+  },
+  "rabello2024": {
+   "short": "Rabello et al. · J Bodyw Mov Ther 2024",
+   "cite": "Rabello R, Bertozzi F, Hauschild de Freitas IL, Molinari T, Roncada C, Sforza C, Rodrigues R, Tiggemann CL. Activation of the three deltoid muscle portions during common strengthening exercises: A systematic review. J Bodyw Mov Ther. 2024;40:1309-1325.",
+   "url": "https://doi.org/10.1016/j.jbmt.2022.12.002",
+   "finding": "Systematic review of 33 deltoid EMG studies: for the middle deltoid, abductions AND horizontal abductions (rear-delt raises / reverse flyes) produced the greatest activation.",
+   "kind": "review"
+  },
+  "ramirezcampillo2022": {
+   "short": "Ramirez-Campillo et al. · Biol Sport 2022",
+   "cite": "Ramirez-Campillo R, García-Pinillos F, Nikolaidis PT, Clemente FM, Gentil P, García-Hermoso A. Body composition adaptations to lower-body plyometric training: a systematic review and meta-analysis. Biol Sport. 2022;39(2):273-287.",
+   "url": "https://doi.org/10.5114/biolsport.2022.104916",
+   "finding": "Meta-analysis of 21 RCTs: explosive plyometric jump training increased leg muscle volume (small effect, ES = 0.55) but not muscle cross-sectional area, so explosive work can grow muscle, modestly.",
+   "kind": "review"
+  },
+  "reinold2004": {
+   "short": "Reinold et al. · J Orthop Sports Phys Ther 2004",
+   "cite": "Reinold MM, Wilk KE, Fleisig GS, Zheng N, Barrentine SW, Chmielewski T, Cody RC, Jameson GG, et al. Electromyographic analysis of the rotator cuff and deltoid musculature during common shoulder external rotation exercises. J Orthop Sports Phys Ther. 2004;34(7):385-94.",
+   "url": "https://doi.org/10.2519/jospt.2004.34.7.385",
+   "finding": "Fine-wire EMG in 10 healthy subjects: prone horizontal abduction at 100 degrees with full external rotation produced the highest middle deltoid (87% MVIC) and posterior deltoid (88% MVIC) activity of the seven exercises tested; the side delt worked as hard as the rear delt.",
+   "kind": "emg"
+  },
+  "riemann2011": {
+   "short": "Riemann et al. · J Strength Cond Res 2011",
+   "cite": "Riemann BL, Limbaugh GK, Eitner JD, LeFavi RG. Medial and lateral gastrocnemius activation differences during heel-raise exercise with three different foot positions. J Strength Cond Res. 2011;25(3):634-9.",
+   "url": "https://doi.org/10.1519/jsc.0b013e3181cc22b8",
+   "finding": "In loaded standing heel raises, toes-out shifted activity to the medial gastrocnemius and toes-in to the lateral gastrocnemius.",
+   "kind": "emg"
+  },
+  "rivard2017": {
+   "short": "Rivard et al. · Musculoskelet Sci Pract 2017",
+   "cite": "Rivard J, Unsleber C, Schomacher J, Erlenwein J, Petzke F, Falla D. Activation of the semispinalis cervicis and splenius capitis with cervical pulley exercises. Musculoskelet Sci Pract. 2017;30:56-63.",
+   "url": "https://doi.org/10.1016/j.msksp.2017.05.007",
+   "finding": "Fine-wire EMG during isometric neck extension: vertical resistance activated semispinalis cervicis and splenius capitis more than angled pulleys. A forehead free weight activated semispinalis cervicis more than splenius in every condition.",
+   "kind": "emg"
+  },
+  "rutkowskakucharska2018": {
+   "short": "Rutkowska-Kucharska & Szpala · J Back Musculoskelet Rehabil 2018",
+   "cite": "Rutkowska-Kucharska A, Szpala A. The use of electromyography and magnetic resonance imaging to evaluate a core strengthening exercise programme. J Back Musculoskelet Rehabil. 2018;31(2):355-362.",
+   "url": "https://doi.org/10.3233/bmr-169780",
+   "finding": "Four weeks of slow body-weight curl-up (crunch) training increased MRI cross-sectional area and thickness in most of the trunk muscles measured, including the rectus abdominis. There was no control group.",
+   "kind": "growth"
+  },
+  "saeterbakken2013": {
+   "short": "Saeterbakken & Fimland · J Strength Cond Res 2013",
+   "cite": "Saeterbakken AH, Fimland MS. Effects of body position and loading modality on muscle activity and strength in shoulder presses. J Strength Cond Res. 2013;27(7):1824-31.",
+   "url": "https://doi.org/10.1519/jsc.0b013e318276b873",
+   "finding": "Heavy shoulder presses: standing dumbbell pressing gave the highest deltoid activity; seated cut posterior deltoid ~25% and medial deltoid up to 15%; triceps was ~39% higher on standing barbell than dumbbell.",
+   "kind": "emg"
+  },
+  "saeterbakken2015": {
+   "short": "Saeterbakken et al. · Int J Sports Med 2015",
+   "cite": "Saeterbakken A, Andersen V, Brudeseth A, Lund H, Fimland MS. The Effect of Performing Bi- and Unilateral Row Exercises on Core Muscle Activation. Int J Sports Med. 2015;36(11):900-5.",
+   "url": "https://doi.org/10.1055/s-0034-1398646",
+   "finding": "A bilateral free-weight bent-over row drew 34% more erector spinae EMG than a machine row and 12% more than a one-arm free-weight row. One-arm rows shifted work to the external oblique.",
+   "kind": "emg"
+  },
+  "saeterbakken2017": {
+   "short": "Saeterbakken et al. · J Hum Kinet 2017",
+   "cite": "Saeterbakken AH, Mo DA, Scott S, Andersen V. The Effects of Bench Press Variations in Competitive Athletes on Muscle Activity and Performance. J Hum Kinet. 2017;57:61-71.",
+   "url": "https://doi.org/10.1515/hukin-2017-0047",
+   "finding": "In competitive bench pressers at 6RM, narrow, medium and wide grips did not differ in pectoralis, deltoid or triceps activation; only biceps was lower with a narrow grip, and 6RM loads were 5.8-11.1% higher with medium/wide grips.",
+   "kind": "emg"
+  },
+  "saeterbakken2021": {
+   "short": "Saeterbakken et al. · Int J Environ Res Public Health 2021",
+   "cite": "Saeterbakken AH, Stien N, Pedersen H, Solstad TEJ, Cumming KT, Andersen V. The Effect of Grip Width on Muscle Strength and Electromyographic Activity in Bench Press among Novice- and Resistance-Trained Men. Int J Environ Res Public Health. 2021;18(12).",
+   "url": "https://doi.org/10.3390/ijerph18126444",
+   "finding": "At 6RM, a wide grip gave lower triceps activation than medium or narrow grips, a medium grip gave more anterior-deltoid activity than narrow, and other muscles (incl. pectoralis) were similar across widths.",
+   "kind": "emg"
+  },
+  "sahinis2025": {
+   "short": "Sahinis et al. · J Sports Sci 2025",
+   "cite": "Sahinis C, Amiridis IG, Enoka RM, Kellis E. Differences in activation amplitude between semitendinosus and biceps femoris during hamstring exercises: A systematic and critical review with meta-analysis. J Sports Sci. 2025;43(11):1054-1069.",
+   "url": "https://doi.org/10.1080/02640414.2025.2486879",
+   "finding": "Meta-analysis of %MVC EMG: semitendinosus out-activates biceps femoris in the Nordic, while biceps femoris leads in prone curls and back extensions.",
+   "kind": "review"
+  },
+  "schoenfeld2013": {
+   "short": "Schoenfeld et al. · J Strength Cond Res 2013",
+   "cite": "Schoenfeld B, Sonmez RG, Kolber MJ, Contreras B, Harris R, Ozen S. Effect of hand position on EMG activity of the posterior shoulder musculature during a horizontal abduction exercise. J Strength Cond Res. 2013;27(10):2644-9.",
+   "url": "https://doi.org/10.1519/jsc.0b013e318281e1e9",
+   "finding": "Nineteen trained men on the reverse fly machine: a neutral grip produced more posterior deltoid and infraspinatus activity than a pronated grip; the middle deltoid was also recorded.",
+   "kind": "emg"
+  },
+  "schoenfeld2017b": {
+   "short": "Schoenfeld et al. · J Strength Cond Res 2017",
+   "cite": "Schoenfeld BJ, Ogborn DI, Vigotsky AD, Franchi MV, Krieger JW. Hypertrophic Effects of Concentric vs. Eccentric Muscle Actions: A Systematic Review and Meta-analysis. J Strength Cond Res. 2017;31(9):2599-2608.",
+   "url": "https://doi.org/10.1519/jsc.0000000000001983",
+   "finding": "Across 15 studies, eccentric training grew muscle 10.0% vs 6.8% for concentric training, a difference that was not statistically significant (p = 0.076); both actions grow muscle, so concentric-only work such as sled pushing is not ruled out as a stimulus.",
+   "kind": "review"
+  },
+  "selkowitz2013": {
+   "short": "Selkowitz, Beneck & Powers · J Orthop Sports Phys Ther 2013",
+   "cite": "Selkowitz DM, Beneck GJ, Powers CM. Which exercises target the gluteal muscles while minimizing activation of the tensor fascia lata? Electromyographic assessment using fine-wire electrodes. J Orthop Sports Phys Ther. 2013;43(2):54-64.",
+   "url": "https://doi.org/10.2519/jospt.2013.4116",
+   "finding": "Fine-wire EMG: bridging and quadruped hip extension (knee bent or extending) activated glute med and upper glute max significantly more than the TFL.",
+   "kind": "emg"
+  },
+  "serbest2026": {
+   "short": "Serbest, Eroglu & Dereshgi · Phys Eng Sci Med 2026",
+   "cite": "Serbest K, Eroglu K, Dereshgi HA. Effects of dumbbell weight on the rest-pause triceps kickback exercise in women: kinetic, finite element and EMG analyses. Phys Eng Sci Med. 2026;49(1):353-370.",
+   "url": "https://doi.org/10.1007/s13246-025-01672-5",
+   "finding": "Triceps EMG during rest-pause dumbbell kickbacks in 14 women did not rise linearly with dumbbell weight; it does not compare the kickback with other triceps exercises.",
+   "kind": "emg"
+  },
+  "serner2014": {
+   "short": "Serner et al. · Br J Sports Med 2014",
+   "cite": "Serner A, Jakobsen MD, Andersen LL, Hölmich P, Sundstrup E, Thorborg K. EMG evaluation of hip adduction exercises for soccer players: implications for exercise selection in prevention and treatment of groin injuries. Br J Sports Med. 2014;48(14):1108-14.",
+   "url": "https://doi.org/10.1136/bjsports-2012-091746",
+   "finding": "Adductor longus EMG across eight adduction exercises ranged 14-108% of MVC; the Copenhagen adduction was among the high-intensity ones, while gluteal and abdominal activity stayed relatively low (5-48%).",
+   "kind": "emg"
+  },
+  "signorile2002": {
+   "short": "Signorile, Zink & Szwed · J Strength Cond Res 2002",
+   "cite": "Signorile JF, Zink AJ, Szwed SP. A comparative electromyographical investigation of muscle utilization patterns using various hand positions during the lat pull-down. J Strength Cond Res. 2002;16(4):539-46.",
+   "url": "https://doi.org/10.1519/1533-4287(2002)016<0539:aceiom>2.0.co;2",
+   "finding": "Of four lat pull-down grips (close, supinated, wide in front, wide behind the neck), the wide grip pulled in front produced the most latissimus activity in both phases.",
+   "kind": "emg"
+  },
+  "snarr2017": {
+   "short": "Snarr et al. · J Hum Kinet 2017",
+   "cite": "Snarr RL, Hallmark AV, Casey JC, Esco MR. Electromyographical Comparison of a Traditional, Suspension Device, and Towel Pull-Up. J Hum Kinet. 2017;58:5-13.",
+   "url": "https://doi.org/10.1515/hukin-2017-0068",
+   "finding": "Traditional, suspension-strap and towel pull-ups produced the same latissimus, biceps and posterior-deltoid activity. Towel pull-ups produced less middle-trapezius activity than the bar.",
+   "kind": "emg"
+  },
+  "sperandei2009": {
+   "short": "Sperandei et al. · J Strength Cond Res 2009",
+   "cite": "Sperandei S, Barros MA, Silveira-Júnior PC, Oliveira CG. Electromyographic analysis of three different types of lat pull-down. J Strength Cond Res. 2009;23(7):2033-8.",
+   "url": "https://doi.org/10.1519/jsc.0b013e3181b8d30a",
+   "finding": "Latissimus EMG did not differ between behind-the-neck, front and V-bar pull-downs. Behind-the-neck raised posterior-deltoid and biceps activity.",
+   "kind": "emg"
+  },
+  "stevens2022": {
+   "short": "Stevens et al. · Int J Exerc Sci 2022",
+   "cite": "Stevens BM, Nichols BR, Doty HI, Korak JA. Muscle Activation Patterns of the Proximal Medial and Distal Biceps Femoris and Gluteus Maximus Among 6 Hip Extension and Knee Flexion Exercises in Trained Women. Int J Exerc Sci. 2022;15(1):1179-1189.",
+   "url": "https://doi.org/10.70252/dwmb8342",
+   "finding": "Trained women at 75% e1RM: kickbacks, Nordics and leg curls produced more biceps femoris activity than the RDL, step-up and hip extension; the leg curl produced the least glute max; Nordics were highest overall.",
+   "kind": "emg"
+  },
+  "stien2021": {
+   "short": "Stien, Saeterbakken & Andersen · J Sports Sci Med 2021",
+   "cite": "Stien N, Saeterbakken AH, Andersen V. Electromyographic Comparison of Five Lower-Limb Muscles between Single- and Multi-Joint Exercises among Trained Men. J Sports Sci Med. 2021;20(1):56-61.",
+   "url": "https://doi.org/10.52082/jssm.2021.56",
+   "finding": "Trained men: the single-joint kickback drew much more biceps femoris than the leg press, with no difference in glute max.",
+   "kind": "emg"
+  },
+  "struminger2013": {
+   "short": "Struminger et al. · Clin Biomech 2013",
+   "cite": "Struminger AH, Lewek MD, Goto S, Hibberd E, Blackburn JT. Comparison of gluteal and hamstring activation during five commonly used plyometric exercises. Clin Biomech (Bristol). 2013;28(7):783-9.",
+   "url": "https://doi.org/10.1016/j.clinbiomech.2013.06.010",
+   "finding": "Of the common plyometric exercises tested, single-leg sagittal-plane hurdle hops produced the greatest gluteal and hamstring EMG during landing; 180° jumps were no higher than the others.",
+   "kind": "emg"
+  },
+  "suchomel2022": {
+   "short": "Suchomel et al. · J Sports Sci Med 2022",
+   "cite": "Suchomel TJ, McKeever SM, Nolen JD, Comfort P. Muscle Architectural and Force-Velocity Curve Adaptations following 10 Weeks of Training with Weightlifting Catching and Pulling Derivatives. J Sports Sci Med. 2022;21(4):504-516.",
+   "url": "https://doi.org/10.52082/jssm.2022.504",
+   "finding": "27 resistance-trained men did 10 weeks of weightlifting catching derivatives or pulling derivatives; ultrasound showed no meaningful change in vastus lateralis or biceps femoris thickness in any group.",
+   "kind": "growth"
+  },
+  "sullivan2015": {
+   "short": "Sullivan et al. · J Strength Cond Res 2015",
+   "cite": "Sullivan W, Gardin FA, Bellon CR, Leigh S. Effect of Traditional vs. Modified Bent-Knee Sit-Up on Abdominal and Hip Flexor Muscle Electromyographic Activity. J Strength Cond Res. 2015;29(12):3472-9.",
+   "url": "https://doi.org/10.1519/jsc.0000000000001006",
+   "finding": "The traditional Army sit-up drew more rectus femoris EMG and more hip flexion. A modified sit-up focused on trunk flexion drew more mean rectus abdominis and external oblique activity.",
+   "kind": "emg"
+  },
+  "takai2017": {
+   "short": "Takai et al. · Sports Med Int Open 2017",
+   "cite": "Takai Y, Nakatani M, Akamine T, Shiokawa K, Komori D, Kanehisa H. Effect of Core Training on Trunk Flexor Musculature in Male Soccer Players. Sports Med Int Open. 2017;1(4):E147-E154.",
+   "url": "https://doi.org/10.1055/s-0043-115377",
+   "finding": "Collegiate soccer players trained twice a week for 10 weeks. A wheeled-platform programme built from roll-outs grew both rectus abdominis and internal oblique thickness. Prone, supine and lateral planks plus push-ups, done to failure, grew the internal oblique but not the rectus abdominis.",
+   "kind": "growth"
+  },
+  "tanimoto2023": {
+   "short": "Tanimoto et al. · Sports 2023",
+   "cite": "Tanimoto M, Arakawa H, Sato M, Nagano A. Lateral Force and EMG Activity in Wide- and Narrow-Grip Bench Press in Various Conditions. Sports (Basel). 2023;11(8).",
+   "url": "https://doi.org/10.3390/sports11080154",
+   "finding": "At 10RM, the pectoralis-to-triceps EMG ratio was almost unchanged between a narrow (40 cm) and wide (81 cm) bench grip in trained and untrained men.",
+   "kind": "emg"
+  },
+  "teixeira2022": {
+   "short": "Teixeira et al. · Int J Exerc Sci 2022",
+   "cite": "Teixeira LFM, Gomes WA, DA Silva JJ, Magalhaes RA, Marchetti PH. Differences Between Pullover and Pulldown Exercises on Maximal Isometric Force and Myoelectric Activity in Recreationally-Trained Men. Int J Exerc Sci. 2022;15(4):797-807.",
+   "url": "https://doi.org/10.70252/syal7537",
+   "finding": "Isometric pullover vs pulldown at five shoulder angles: pec major activity depended on the exercise-angle interaction, while lat and posterior deltoid activity changed with angle but not with exercise.",
+   "kind": "emg"
+  },
+  "thurlow2025": {
+   "short": "Thurlow et al. · J Strength Cond Res 2025",
+   "cite": "Thurlow F, Timmins R, McLaren SJ, Lawton B, Cowley N, Townshend A, Weakley J. The Effects of Repeated-Sprint Training vs. Short-Bout High-Intensity Interval Training on Hamstring Architecture and Physical Fitness. J Strength Cond Res. 2025;39(5):e620-e627.",
+   "url": "https://doi.org/10.1519/jsc.0000000000005064",
+   "finding": "Rugby players, 6 weeks of repeated-sprint training added to usual training: small increase in biceps femoris long-head thickness (0.12 cm) with a larger fascicle-length gain; no non-sprint control.",
+   "kind": "growth"
+  },
+  "trowell2022": {
+   "short": "Trowell et al. · J Sci Med Sport 2022",
+   "cite": "Trowell D, Fox A, Saunders N, Vicenzino B, Bonacci J. A comparison of plantarflexor musculotendon unit output between plyometric exercises and running. J Sci Med Sport. 2022;25(4):334-339.",
+   "url": "https://doi.org/10.1016/j.jsams.2021.11.037",
+   "finding": "Simulation from motion capture: A-skips and ankle bounces produced lower plantar-flexor peak force and power than running, while bounding (gastrocnemius, 63.8% more negative work) and hurdle jumps (soleus, 16.5% more) exceeded running.",
+   "kind": "biomech"
+  },
+  "vigotsky2015": {
+   "short": "Vigotsky et al. · PeerJ 2015",
+   "cite": "Vigotsky AD, Harper EN, Ryan DR, Contreras B. Effects of load on good morning kinematics and EMG activity. PeerJ. 2015;3:e708.",
+   "url": "https://doi.org/10.7717/peerj.708",
+   "finding": "Good mornings from 50 to 90% 1RM: hamstring and spinal-erector EMG tended to rise with load, while knee bend increased and estimated hamstring length fell.",
+   "kind": "emg"
+  },
+  "vinstrup2017": {
+   "short": "Vinstrup et al. · Eur J Appl Physiol 2017",
+   "cite": "Vinstrup J, Skals S, Calatayud J, Jakobsen MD, Sundstrup E, Pinto MD, Izquierdo M, Wang Y, et al. Electromyographic evaluation of high-intensity elastic resistance exercises for lower extremity muscles during bed rest. Eur J Appl Physiol. 2017;117(7):1329-1338.",
+   "url": "https://doi.org/10.1007/s00421-017-3620-2",
+   "finding": "Prone knee flexion against elastic resistance reached 72-77% of maximal EMG in biceps femoris and semitendinosus.",
+   "kind": "emg"
+  },
+  "vissing2008": {
+   "short": "Vissing et al. · J Strength Cond Res 2008",
+   "cite": "Vissing K, Brink M, Lønbro S, Sørensen H, Overgaard K, Danborg K, Mortensen J, Elstrøm O, et al. Muscle adaptations to plyometric vs. resistance training in untrained young men. J Strength Cond Res. 2008;22(6):1799-810.",
+   "url": "https://doi.org/10.1519/jsc.0b013e318185f673",
+   "finding": "Untrained men, 12 weeks of plyometric vs conventional resistance training matched for time and effort: MRI whole-muscle CSA of the quadriceps, hamstrings and adductors grew equally (7-10%) in both; only the resistance group grew type I and IIa fibres.",
+   "kind": "growth"
+  },
+  "walker2023": {
+   "short": "Walker et al. · Int J Exerc Sci 2023",
+   "cite": "Walker CW, Bruenger AJ, Tucker WS, Lee HR. Comparison of Muscle Activity During a Ring Muscle Up and a Bar Muscle Up. Int J Exerc Sci. 2023;16(1):1451-1460.",
+   "url": "https://doi.org/10.70252/fjql7859",
+   "finding": "Muscle-up EMG covered a pull phase and a push phase, recording lats, biceps, triceps, pectoralis major, trapezius, serratus and forearm flexors. Ring muscle-ups drew more biceps, forearm and upper-trapezius activity in the pull and more triceps in the push than bar muscle-ups.",
+   "kind": "emg"
+  },
+  "welsch2005": {
+   "short": "Welsch, Bird & Mayhew · J Strength Cond Res 2005",
+   "cite": "Welsch EA, Bird M, Mayhew JL. Electromyographic activity of the pectoralis major and anterior deltoid muscles during three upper-body lifts. J Strength Cond Res. 2005;19(2):449-52.",
+   "url": "https://doi.org/10.1519/14513.1",
+   "finding": "With heavy sets, pec major and anterior deltoid activation did not differ between barbell bench, dumbbell bench and dumbbell fly; the fly had less relative time of activation.",
+   "kind": "emg"
+  },
+  "wilson2019": {
+   "short": "Wilson et al. · Front Physiol 2019",
+   "cite": "Wilson MT, Ryan AMF, Vallance SR, Dias-Dougan A, Dugdale JH, Hunter AM, Hamilton DL, Macgregor LJ. Tensiomyography Derived Parameters Reflect Skeletal Muscle Architectural Adaptations Following 6-Weeks of Lower Body Resistance Training. Front Physiol. 2019;10:1493.",
+   "url": "https://doi.org/10.3389/fphys.2019.01493",
+   "finding": "Untrained men, 6 weeks twice weekly with the deadlift (or squat, or hip thrust) as the only lower-body exercise: rectus femoris and vastus lateralis thickness rose over time with no difference between the three exercise groups.",
+   "kind": "growth"
+  },
+  "winwood2015": {
+   "short": "Winwood et al. · J Strength Cond Res 2015",
+   "cite": "Winwood PW, Cronin JB, Posthumus LR, Finlayson SJ, Gill ND, Keogh JW. Strongman vs. traditional resistance training effects on muscular function and performance. J Strength Cond Res. 2015;29(2):429-39.",
+   "url": "https://doi.org/10.1519/jsc.0000000000000629",
+   "finding": "Trained rugby players did 7 weeks of strongman-implement training or biomechanically matched traditional lifting. Both improved; strongman showed only a small positive between-group effect on whole-body muscle mass (no individual muscle measured).",
+   "kind": "growth"
+  },
+  "wong2024": {
+   "short": "Wong et al. · Eur J Appl Physiol 2024",
+   "cite": "Wong V, Spitz RW, Song JS, Yamada Y, Kataoka R, Hammert WB, Kang A, Seffrin A, et al. Blood flow restriction augments the cross-education effect of isometric handgrip training. Eur J Appl Physiol. 2024;124(5):1575-1585.",
+   "url": "https://doi.org/10.1007/s00421-023-05386-y",
+   "finding": "In 179 people, 6 weeks of isometric handgrip training: only low-intensity gripping with blood-flow restriction increased forearm (ulna) muscle thickness; maximal 4 x 5 s squeezes and 4 x 2 min at 30% without restriction did not.",
+   "kind": "growth"
+  },
+  "wong2025": {
+   "short": "Wong et al. · Med Sci Sports Exerc 2025",
+   "cite": "Wong V, Spitz RW, Bentley JP, Song JS, Yamada Y, Kataoka R, Hammert WB, Seffrin A, et al. Investigating the Influence of Limb Blood Flow on Contraction-Induced Muscle Growth and the Impact of That Growth on Changes in Maximal Strength. Med Sci Sports Exerc. 2025;57(4):867-875.",
+   "url": "https://doi.org/10.1249/mss.0000000000003613",
+   "finding": "Re-analysis of the same 179-person handgrip trial: only the blood-flow-restricted group showed a significant muscle-thickness effect, and the authors conclude growth may not have occurred to any meaningful extent; maximal training raised strength without being driven by growth.",
+   "kind": "growth"
+  },
+  "workman2008": {
+   "short": "Workman et al. · J Strength Cond Res 2008",
+   "cite": "Workman JC, Docherty D, Parfrey KC, Behm DG. Influence of pelvis position on the activation of abdominal and hip flexor muscles. J Strength Cond Res. 2008;22(5):1563-9.",
+   "url": "https://doi.org/10.1519/jsc.0b013e3181739981",
+   "finding": "Compared with a double straight-leg lift, the Janda sit-up (hamstrings co-contracted) gave the highest upper and lower rectus abdominis activation and the lowest rectus femoris activation.",
+   "kind": "emg"
+  },
+  "yavuz2015": {
+   "short": "Yavuz et al. · J Sports Sci 2015",
+   "cite": "Yavuz HU, Erdağ D, Amca AM, Aritan S. Kinematic and EMG activities during front and back squat variations in maximum loads. J Sports Sci. 2015;33(10):1058-66.",
+   "url": "https://doi.org/10.1080/02640414.2014.984240",
+   "finding": "At maximal loads the front squat drew more vastus medialis activity than the back squat, while the back squat drew more semitendinosus activity on the way up and more trunk lean.",
+   "kind": "emg"
+  },
+  "youdas2008": {
+   "short": "Youdas et al. · J Strength Cond Res 2008",
+   "cite": "Youdas JW, Guck BR, Hebrink RC, Rugotzke JD, Madson TJ, Hollman JH. An electromyographic analysis of the Ab-Slide exercise, abdominal crunch, supine double leg thrust, and side bridge in healthy young adults: implications for rehabilitation professionals. J Strength Cond Res. 2008;22(6):1939-46.",
+   "url": "https://doi.org/10.1519/jsc.0b013e31818745bf",
+   "finding": "Compared with the crunch, the supine double leg thrust and the side bridge, the Ab-Slide (a wheeled roll-out) gave the most abdominal EMG and the least rectus femoris. The supine double leg thrust drew high rectus femoris activity.",
+   "kind": "emg"
+  },
+  "youdas2010b": {
+   "short": "Youdas et al. · J Strength Cond Res 2010",
+   "cite": "Youdas JW, Budach BD, Ellerbusch JV, Stucky CM, Wait KR, Hollman JH. Comparison of muscle-activation patterns during the conventional push-up and perfect· pushup™ exercises. J Strength Cond Res. 2010;24(12):3352-62.",
+   "url": "https://doi.org/10.1519/jsc.0b013e3181cc23b0",
+   "finding": "Push-ups drew triceps 73-109% MVIC and pec major 95-105% MVIC; the narrow hand position most favoured the triceps.",
+   "kind": "emg"
+  },
+  "youdas2016": {
+   "short": "Youdas et al. · J Strength Cond Res 2016",
+   "cite": "Youdas JW, Keith JM, Nonn DE, Squires AC, Hollman JH. Activation of Spinal Stabilizers and Shoulder Complex Muscles During an Inverted Row Using a Portable Pull-up Device and Body Weight Resistance. J Strength Cond Res. 2016;30(7):1933-41.",
+   "url": "https://doi.org/10.1519/jsc.0000000000001210",
+   "finding": "In bodyweight inverted rows, biceps, lats, lower trapezius and posterior deltoid all exceeded 61% MVIC. Upper and middle trapezius and multifidus reached 41-60%, and the lumbar erector (longissimus) and rectus abdominis 21-40%.",
+   "kind": "emg"
+  },
+  "youdas2020": {
+   "short": "Youdas JW PT, et al. · Physiother Theory Pract 2020",
+   "cite": "Youdas JW PT, MS, Hubble JW PT, DPT, Johnson PG PT, DPT, McCarthy MM PT, DPT, Saenz MM PT, DPT, Hollman JH PT, PhD. Scapular muscle balance and spinal stabilizer recruitment during an inverted row. Physiother Theory Pract. 2020;36(3):432-443.",
+   "url": "https://doi.org/10.1080/09593985.2018.1486491",
+   "finding": "During an inverted row, longissimus thoracis and multifidus reached 54-66% MVIC and rectus abdominis/external oblique 34-40% MVIC: the trunk works as a stabiliser.",
+   "kind": "emg"
+  },
+  "zabaletakorta2023": {
+   "short": "Zabaleta-Korta et al. · J Hum Kinet 2023",
+   "cite": "Zabaleta-Korta A, Fernández-Peña E, Torres-Unda J, Francés M, Zubillaga A, Santos-Concejero J. Regional Hypertrophy: The Effect of Exercises at Long and Short Muscle Lengths in Recreationally Trained Women. J Hum Kinet. 2023;87:259-270.",
+   "url": "https://doi.org/10.5114/jhk/163561",
+   "finding": "Recreationally trained women, 9 weeks: preacher curls grew the distal (70%) biceps site; incline curls grew no region significantly, but group differences were not significant.",
+   "kind": "growth"
+  },
+  "zebis2013": {
+   "short": "Zebis et al. · Br J Sports Med 2013",
+   "cite": "Zebis MK, Skotte J, Andersen CH, Mortensen P, Petersen HH, Viskaer TC, Jensen TL, Bencke J, et al. Kettlebell swing targets semitendinosus and supine leg curl targets biceps femoris: an EMG study with rehabilitation implications. Br J Sports Med. 2013;47(18):1192-8.",
+   "url": "https://doi.org/10.1136/bjsports-2011-090281",
+   "finding": "The kettlebell swing, like the Romanian deadlift, drove hamstring EMG to 73-115% of MVC and favoured the semitendinosus over the biceps femoris by 17-22%.",
+   "kind": "emg"
+  },
+  "zhu2025": {
+   "short": "Zhu, Chen & Feng · Acta Bioeng Biomech 2025",
+   "cite": "Zhu Q, Chen Z, Feng L. Biomechanical evaluation of posterior deltoid exercises and kinematic trajectory modeling. Acta Bioeng Biomech. 2025;27(4):135-147.",
+   "url": "https://doi.org/10.37190/abb/217836",
+   "finding": "OpenSim model: the bent-over dumbbell row produced 47.911 N of posterior-deltoid force, against 58.591 N for a bent-over lateral raise and 58.183 N for a face pull. That is about four-fifths of a dedicated rear-delt exercise.",
+   "kind": "biomech"
+  }
+ },
+ "old_kinds": {
+  "acsm2026": "review",
+  "schoenfeld2017": "review",
+  "bazvalle2022": "review",
+  "pelland2025": "review",
+  "krauseneto2025": "review",
+  "heaselgrave2019": "growth",
+  "schoenfeld2019": "growth",
+  "kassiano2024": "growth",
+  "larsen2025": "growth",
+  "chaves2020": "growth",
+  "pinto2025": "growth",
+  "brandao2020": "growth",
+  "ogasawara2012": "growth",
+  "ogasawara2013": "growth",
+  "kubo2019": "growth",
+  "plotkin2023": "both",
+  "mannarino2021": "growth",
+  "gentil2015": "growth",
+  "bourne2017": "growth",
+  "maeo2021": "growth",
+  "maeo2023": "growth",
+  "kinoshita2023": "growth",
+  "pedrosa2023": "growth",
+  "campos2020": "emg",
+  "coratella2022": "emg",
+  "youdas2010": "emg",
+  "lehman2004": "emg",
+  "marchetti2011": "emg",
+  "rodriguezridao2020": "emg",
+  "mcallister2013": "emg",
+  "mcallister2014": "emg",
+  "contreras2015": "emg",
+  "escamilla2002": "emg",
+  "kleiber2015": "emg",
+  "escamilla2006": "emg"
+ }
+}

@@ -1,0 +1,56 @@
+Assignment: core-gymnastics. Every entry below is a NEW profile — use exactly "NEW:<id>" as the profile, and put exactly these names in applies_to.
+
+## NEW:anti-rotation
+- Band Overhead Pallof Press — dataset tags: primary abs, obliques; secondary front-delts, triceps. How: Stand sideways to a chest-height band anchor, clasp the band with both hands against your sternum, and step out until the band feels taut. Press your hands straight out in front of your chest with locked elbows while resisting the sideways pull.
+- Band Pallof Press — dataset tags: primary abs, obliques; secondary front-delts. How: Stand sideways to a chest-height band anchor with your feet shoulder-width apart, clasping the band against your sternum until it holds firm tension. Brace your abs and glutes tightly with your knees slightly soft.
+- Pallof Press — dataset tags: primary abdominals; secondary chest, shoulders, triceps. How: Connect a standard handle to a tower, and—if possible—position the cable to shoulder height. If not, a low pulley will suffice. With your side to the cable, grab the handle with both hands and step away from the tower. You should be approximately arm's length 
+- Pallof Press With Rotation — dataset tags: primary abdominals; secondary chest, shoulders, triceps. How: Connect a standard handle to a tower, and position the cable to shoulder height. With your side to the cable, grab the handle with one hand and step away from the tower. You should be approximately arm's length away from the pulley, with the tension of the wei
+
+## NEW:v-up
+- Band Alternating V-Up — dataset tags: primary abs; secondary hip-flexors, obliques. How: Lie flat on your back with your legs extended straight and hold a resistance band anchored low behind your head in both hands. Press your lower back into the floor and brace your abs tightly.
+- Band V-Up — dataset tags: primary abs; secondary hip-flexors. How: Lie on your back with your legs extended, the band around your arches and an end in each hand overhead. Press your lower back toward the floor and brace your abs tightly.
+- Medicine Ball V-Up — dataset tags: primary abs; secondary hip-flexors. How: Lie flat on your back with your legs straight together and hold a medicine ball extended overhead with straight arms. Brace your abs and simultaneously lift your straight legs and torso off the floor into a V shape.
+
+## NEW:hollow-hold
+- Hollow Body Hold — dataset tags: primary abs; secondary hip-flexors, obliques, quads. How: Lie flat on your back on the floor with your legs straight together and your arms extended straight overhead alongside your ears. Press your lower back firmly flat against the floor by bracing your abs tightly.
+- Hollow Body Rock — dataset tags: primary abs; secondary hip-flexors, obliques, quads. How: Lie on your back, press your lower back flat into the floor, and extend your arms overhead and legs straight slightly off the ground. Lift your shoulder blades slightly off the floor to lock your torso into a tight, shallow curved banana shape.
+
+## NEW:l-sit
+- L-Sit — dataset tags: primary abs, hip-flexors; secondary front-delts, quads, triceps. How: Sit tall with your legs extended together and plant your palms flat beside your hips. Lock your elbows straight, depress your shoulders firmly away from your ears, and brace your abs and hip flexors tightly.
+- Ring L-Sit — dataset tags: primary abs, hip-flexors; secondary front-delts, quads, triceps. How: Press into a straight-arm support hold on gymnastic rings with locked elbows and depressed shoulder blades. Keep the rings tucked close to your hips, brace your abs tightly, and lock both knees straight.
+- V-Sit — dataset tags: primary abs, hip-flexors; secondary front-delts, quads, triceps. How: Sit on the floor with your knees bent, lean your torso back slightly to balance squarely on your sit bones, and brace your abs tightly. Lift and extend your legs straight upward at roughly a 45-degree angle so your torso and legs form a sharp V shape.
+
+## NEW:superman
+- Bird Dog — dataset tags: primary abs; secondary glutes. How: Start on all fours on the floor with your wrists directly beneath your shoulders, knees beneath your hips, and spine neutral. Brace your abs gently to lock your lower back and pelvis steady.
+- Prone Flutter Kick — dataset tags: primary glutes, lower-back; secondary hamstrings. How: Lie face down on the floor with your legs extended straight behind you and rest your forehead comfortably on your stacked hands. Brace your abs lightly, squeeze your glutes, and lift both straight legs a few inches off the floor.
+- Superman — dataset tags: primary glutes, lower-back; secondary hamstrings, upper-back. How: Lie flat face down on the floor with your arms extended straight overhead and your legs extended straight behind you. Keep your neck neutral looking down at the floor and brace your abs lightly.
+- Superman Hold — dataset tags: primary glutes, lower-back; secondary hamstrings, upper-back. How: Lie face down on the floor with your arms extended straight overhead and your legs straight together behind you. Squeeze your glutes and engage your back muscles to lift your chest, straight arms, and straight legs simultaneously off the floor.
+
+## NEW:flexed-arm-hang
+- Flexed-Arm Hang — dataset tags: primary biceps, lats; secondary forearms, upper-back. How: Take a shoulder-width overhand or underhand grip on a pull-up bar and step or jump up until your chin sits clearly above the bar. Pull your shoulder blades down and back, keep your elbows tight, and brace your core with your legs steady.
+
+## NEW:front-lever
+- Front Lever — dataset tags: primary abs, lats; secondary glutes, upper-back. How: Grip a pull-up bar with a shoulder-width overhand grip and start in an active hang with straight arms and depressed shoulder blades. Brace your abdomen and press the bar toward your hips to lift your shoulders, hips and feet together into a horizontal line.
+- Skin the Cat — dataset tags: primary abs, lats; secondary biceps, chest, upper-back. How: Hang from a pull-up bar with a shoulder-width overhand grip and straight arms. Tuck your knees toward your chest, curl your pelvis upward, and smoothly feed your legs between your arms and beneath the bar.
+- Front Lever Raise — dataset tags: primary abs, lats; secondary glutes, upper-back. How: Hang from a pull-up bar with a shoulder-width overhand grip, straight arms, and your entire body locked in a tight hollow line. Depress your shoulder blades and pull downward through your straight arms using your lats and core to sweep your rigid body upward t
+
+## NEW:back-lever
+- Back Lever — dataset tags: primary chest, front-delts; secondary abs, biceps, glutes. How: Hang from a pull-up bar with a shoulder-width overhand grip, tuck your knees, and roll smoothly backward into an inverted hang. With straight elbows, extend your legs together as you lower your hips behind you.
+
+## NEW:planche
+- Frog Stand — dataset tags: primary abs, front-delts; secondary chest, forearms, triceps. How: Squat low on the floor with your knees spread wide and plant your hands flat on the ground shoulder-width apart with your fingers spread wide. Bend your elbows slightly and wedge the insides of your knees firmly against the backs of your upper arms near your e
+- Planche — dataset tags: primary abs, front-delts; secondary chest, serratus, triceps. How: Plant your hands flat on the floor shoulder-width apart with fingers spread wide and turned slightly outward, locking your elbows completely straight. Protract and depress your shoulder blades strongly, brace your core and glutes, and lean your shoulders far f
+- Planche Lean — dataset tags: primary abs, front-delts; secondary chest, serratus, triceps. How: Assume a high-plank position on the floor with your hands shoulder-width apart, fingers turned slightly outward, elbows locked straight, and toes pointed back. Protract your shoulder blades firmly to round your upper back slightly and squeeze your abs and glut
+- Ring Maltese Hold — dataset tags: primary chest, front-delts; secondary abs, biceps, serratus. How: Set the rings low enough to step down and take a straight-arm support with your hands beside your hips. Lean forward over the rings as you spread your arms wide and bring your joined legs up behind you.
+- Ring Straddle Maltese Hold — dataset tags: primary chest, front-delts; secondary abs, biceps, serratus. How: Take a straight-arm support on low rings with your hands beside your hips. Lean forward and open your arms wide as you raise and spread your straight legs behind you.
+- Straddle Planche — dataset tags: primary abs, front-delts; secondary chest, serratus, triceps. How: Plant your hands flat on the floor shoulder-width apart with fingers spread wide and turned slightly outward, locking your elbows completely straight. Protract your shoulder blades strongly, brace your core and glutes, and lean your shoulders far forward past 
+
+## NEW:handstand
+- Stalder Press — dataset tags: primary front-delts; secondary hip-flexors, traps, triceps. How: Sit in a wide straddle, lean forward and plant your hands shoulder-width apart just in front of your hips. Press down with straight arms and lean over your wrists until your hips and heels lift together.
+- Handstand — dataset tags: primary front-delts, traps; secondary abs, forearms, serratus, triceps. How: Lunge toward a clear floor space near a wall and plant your hands shoulder-width apart with fingers spread. Kick one leg up smoothly followed by the other to stack your hips, torso, and ankles vertically over your hands.
+
+## NEW:support-hold
+- Ring Support Hold — dataset tags: primary chest, triceps; secondary abs, front-delts, traps. How: Set gymnastic rings at waist height, grasp them firmly, and press up to support your bodyweight with completely locked elbows. Depress your shoulder blades strongly away from your ears and brace your abs and glutes with straight legs.
+
+## NEW:human-flag
+- Human Flag — dataset tags: primary lats, obliques; secondary abs, side-delts, triceps. How: Stand beside a fixed vertical pull-up bar support and grasp it with both hands placed well apart, one above the other. Straighten both arms, push the upright away with your lower hand and pull with your upper hand.

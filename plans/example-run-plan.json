@@ -1,0 +1,2504 @@
+{
+  "format": "gymapp-run-plan/1",
+  "name": "Example: half-marathon tune-up, marathon, then build to a repeating high-mileage cycle",
+  "description": "Weeks 1-8 build to a tune-up half marathon (Saturday of week 8); weeks 9-21 build to a marathon (Sunday of week 21); weeks 22-25 recovery; weeks 26-61 build in 4-week cycles; weeks 62-65 are a maintenance cycle that repeats forever. Sunday is a rest day except the marathon itself, one run per day. Import with --start <a Monday> to date it.",
+  "maintenance_cycle_start": 62,
+  "runs": [
+    {
+      "week": 1,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 1,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 4,
+      "title": "",
+      "description": "Warm up 1 mi easy; middle miles comfortably hard (a few words at a time); cool down 1 mi."
+    },
+    {
+      "week": 1,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 8,
+      "title": "",
+      "description": "Long run at easy pace. Practice fueling on anything over 90 min."
+    },
+    {
+      "week": 2,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 2,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 5,
+      "title": "",
+      "description": "Warm up 1 mi; 800 m hard / 400 m jog repeats to fill the distance; cool down 1 mi."
+    },
+    {
+      "week": 2,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 9,
+      "title": "",
+      "description": "Long run at easy pace. Practice fueling on anything over 90 min."
+    },
+    {
+      "week": 3,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 4,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 3,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 5,
+      "title": "",
+      "description": "Warm up 1 mi easy; middle miles comfortably hard (a few words at a time); cool down 1 mi."
+    },
+    {
+      "week": 3,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 10,
+      "title": "",
+      "description": "Long run at easy pace. Practice fueling on anything over 90 min."
+    },
+    {
+      "week": 4,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 4,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 4,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 6,
+      "title": "",
+      "description": "Warm up 1 mi; 800 m hard / 400 m jog repeats to fill the distance; cool down 1 mi."
+    },
+    {
+      "week": 4,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 8,
+      "title": "",
+      "description": "Long run at easy pace. Practice fueling on anything over 90 min. Step-back week — keep it genuinely easy."
+    },
+    {
+      "week": 5,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 4,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 5,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 6,
+      "title": "",
+      "description": "Warm up 1 mi easy; middle miles comfortably hard (a few words at a time); cool down 1 mi."
+    },
+    {
+      "week": 5,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 11,
+      "title": "",
+      "description": "Long run at easy pace. Practice fueling on anything over 90 min."
+    },
+    {
+      "week": 6,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 6,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 7,
+      "title": "",
+      "description": "Warm up 1 mi; 800 m hard / 400 m jog repeats to fill the distance; cool down 1 mi."
+    },
+    {
+      "week": 6,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 12,
+      "title": "",
+      "description": "Longest pre-half run. Long run at easy pace. Practice fueling on anything over 90 min."
+    },
+    {
+      "week": 7,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 7,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 6,
+      "title": "",
+      "description": "Warm up 1 mi easy; middle miles comfortably hard (a few words at a time); cool down 1 mi."
+    },
+    {
+      "week": 7,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 9,
+      "title": "",
+      "description": "Taper week — easy overall."
+    },
+    {
+      "week": 8,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 4,
+      "title": "",
+      "description": "Very easy. Race week."
+    },
+    {
+      "week": 8,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shakeout: 3 mi very easy, a few 20 s strides."
+    },
+    {
+      "week": 8,
+      "day_of_week": 6,
+      "run_type": "race",
+      "miles": 13.1,
+      "title": "Tune-up half marathon",
+      "description": "RACE: controlled first 3 mi, settle into rhythm, race the back half. This is your marathon fitness checkpoint. 🎉"
+    },
+    {
+      "week": 9,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 2,
+      "title": "",
+      "description": "Recovery week. Legs-check jog — skip it if still sore from the half."
+    },
+    {
+      "week": 9,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Recovery: very easy."
+    },
+    {
+      "week": 9,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 5,
+      "title": "",
+      "description": "Recovery: easy and flat."
+    },
+    {
+      "week": 10,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 10,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 5,
+      "title": "",
+      "description": "Warm up 1 mi easy; middle miles comfortably hard (a few words at a time); cool down 1 mi."
+    },
+    {
+      "week": 10,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 8,
+      "title": "",
+      "description": "Long run at easy pace. Practice fueling on anything over 90 min."
+    },
+    {
+      "week": 11,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 4,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 11,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 6,
+      "title": "",
+      "description": "Warm up 1 mi; 800 m hard / 400 m jog repeats to fill the distance; cool down 1 mi."
+    },
+    {
+      "week": 11,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 10,
+      "title": "",
+      "description": "Long run at easy pace. Practice fueling on anything over 90 min."
+    },
+    {
+      "week": 12,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 4,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 12,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 6,
+      "title": "",
+      "description": "Warm up 1 mi easy; middle miles comfortably hard (a few words at a time); cool down 1 mi."
+    },
+    {
+      "week": 12,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 12,
+      "title": "",
+      "description": "Long run at easy pace. Practice fueling on anything over 90 min."
+    },
+    {
+      "week": 13,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 4,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 13,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 5,
+      "title": "",
+      "description": "Warm up 1 mi; 800 m hard / 400 m jog repeats to fill the distance; cool down 1 mi."
+    },
+    {
+      "week": 13,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 9,
+      "title": "",
+      "description": "Long run at easy pace. Practice fueling on anything over 90 min. Step-back week — keep it genuinely easy."
+    },
+    {
+      "week": 14,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 14,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 7,
+      "title": "",
+      "description": "Warm up 1 mi easy; middle miles comfortably hard (a few words at a time); cool down 1 mi."
+    },
+    {
+      "week": 14,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 14,
+      "title": "",
+      "description": "Long run at easy pace. Practice fueling on anything over 90 min."
+    },
+    {
+      "week": 15,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 15,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 7,
+      "title": "",
+      "description": "Warm up 1 mi; 800 m hard / 400 m jog repeats to fill the distance; cool down 1 mi."
+    },
+    {
+      "week": 15,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 16,
+      "title": "",
+      "description": "Long run at easy pace. Practice fueling on anything over 90 min."
+    },
+    {
+      "week": 16,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 16,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 6,
+      "title": "",
+      "description": "Warm up 1 mi easy; middle miles comfortably hard (a few words at a time); cool down 1 mi."
+    },
+    {
+      "week": 16,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 12,
+      "title": "",
+      "description": "Long run at easy pace. Practice fueling on anything over 90 min. Step-back week — keep it genuinely easy."
+    },
+    {
+      "week": 17,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 17,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 8,
+      "title": "",
+      "description": "Warm up 1 mi; 800 m hard / 400 m jog repeats to fill the distance; cool down 1 mi."
+    },
+    {
+      "week": 17,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 18,
+      "title": "",
+      "description": "Long run at easy pace. Practice fueling on anything over 90 min."
+    },
+    {
+      "week": 18,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 18,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 8,
+      "title": "",
+      "description": "Warm up 1 mi easy; middle miles comfortably hard (a few words at a time); cool down 1 mi."
+    },
+    {
+      "week": 18,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 20,
+      "title": "",
+      "description": "Peak long run. Long run at easy pace. Practice fueling on anything over 90 min."
+    },
+    {
+      "week": 19,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 19,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 6,
+      "title": "",
+      "description": "Warm up 1 mi easy; middle miles comfortably hard (a few words at a time); cool down 1 mi."
+    },
+    {
+      "week": 19,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 12,
+      "title": "",
+      "description": "Taper begins — trust it. Easy pace."
+    },
+    {
+      "week": 20,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 4,
+      "title": "",
+      "description": "Easy conversational pace."
+    },
+    {
+      "week": 20,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Taper: easy with a few strides."
+    },
+    {
+      "week": 20,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 8,
+      "title": "",
+      "description": "Taper: short and easy."
+    },
+    {
+      "week": 21,
+      "day_of_week": 0,
+      "run_type": "race",
+      "miles": 26.2,
+      "title": "Goal marathon",
+      "description": "RACE DAY. Start slower than feels right; fuel early and often. Sunday race — full rest Friday and Saturday. 🎉"
+    },
+    {
+      "week": 21,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Race week. Very easy."
+    },
+    {
+      "week": 21,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 2,
+      "title": "",
+      "description": "Shakeout: 2 mi very easy."
+    },
+    {
+      "week": 22,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 2,
+      "title": "",
+      "description": "First run back. If anything still hurts, walk instead — nothing is lost."
+    },
+    {
+      "week": 22,
+      "day_of_week": 6,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Very easy. Walking and cross-training beat more miles this week."
+    },
+    {
+      "week": 23,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness."
+    },
+    {
+      "week": 23,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness."
+    },
+    {
+      "week": 23,
+      "day_of_week": 6,
+      "run_type": "easy",
+      "miles": 4,
+      "title": "",
+      "description": "Easy — still no pace work. Legs should feel normal by the end of this week."
+    },
+    {
+      "week": 24,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 24,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 24,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 24,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 7,
+      "title": "",
+      "description": "Back to a real long run, all easy. Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 25,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 25,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 6,
+      "title": "",
+      "description": "Still easy — add 4-6 × 20 s strides at the end to wake the legs up."
+    },
+    {
+      "week": 25,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 25,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 8,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 26,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 5.5,
+      "title": "Build begins",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 26,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 5.5,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 26,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 26,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 26,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 8,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 27,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 6,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 27,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 6.5,
+      "title": "",
+      "description": "Warm up 2 mi; 1000 m hard / 400 m jog repeats to fill the distance; cool down 2 mi."
+    },
+    {
+      "week": 27,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 5.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 27,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 27,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 9,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 28,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 7,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 28,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 6.5,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 28,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 6,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 28,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 28,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 9.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 29,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 3.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 29,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "No quality this week — keep it all easy. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 29,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 4.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 29,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 29,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 7,
+      "title": "",
+      "description": "Long run, but cut short on purpose. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 30,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "Now running 6 days/week",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 30,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 4.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 30,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 5,
+      "title": "",
+      "description": "Warm up 2 mi; 1000 m hard / 400 m jog repeats to fill the distance; cool down 2 mi."
+    },
+    {
+      "week": 30,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 30,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 30,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 8,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 31,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 5.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 31,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 31,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 5.5,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 31,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 5.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 31,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 31,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 9,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 32,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 6,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 32,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 5.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 32,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 6,
+      "title": "",
+      "description": "Warm up 2 mi; 1000 m hard / 400 m jog repeats to fill the distance; cool down 2 mi."
+    },
+    {
+      "week": 32,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 6,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 32,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 32,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 9.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 33,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 33,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 4,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 33,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 4.5,
+      "title": "",
+      "description": "No quality this week — keep it all easy. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 33,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 4.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 33,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 33,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 7,
+      "title": "",
+      "description": "Long run, but cut short on purpose. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 34,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 34,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 34,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 6,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 34,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 6,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 34,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 34,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 9,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 35,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 5.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 35,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 5.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 35,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 6.5,
+      "title": "",
+      "description": "Warm up 2 mi; 1000 m hard / 400 m jog repeats to fill the distance; cool down 2 mi."
+    },
+    {
+      "week": 35,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 6.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 35,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 35,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 10,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 36,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 6,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 36,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 6,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 36,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 7,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 36,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 7,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 36,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 36,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 11,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 37,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 3.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 37,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 4.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 37,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "No quality this week — keep it all easy. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 37,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 37,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 37,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 8,
+      "title": "",
+      "description": "Long run, but cut short on purpose. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 38,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 6,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 38,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 6,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 38,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 6.5,
+      "title": "",
+      "description": "Warm up 2 mi; 1000 m hard / 400 m jog repeats to fill the distance; cool down 2 mi."
+    },
+    {
+      "week": 38,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 6.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 38,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 38,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 10.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 39,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 7,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 39,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 6.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 39,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 7,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 39,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 7,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 39,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 39,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 11.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 40,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 8,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 40,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 7,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 40,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 7.5,
+      "title": "",
+      "description": "Warm up 2 mi; 1000 m hard / 400 m jog repeats to fill the distance; cool down 2 mi."
+    },
+    {
+      "week": 40,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 7.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 40,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 40,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 12,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 41,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 4.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 41,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 41,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 5.5,
+      "title": "",
+      "description": "No quality this week — keep it all easy. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 41,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 5.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 41,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 41,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 9,
+      "title": "",
+      "description": "Long run, but cut short on purpose. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 42,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 7.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 42,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 6.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 42,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 7,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 42,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 7,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 42,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 42,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 11.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 43,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 7.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 43,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 7,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 43,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 8,
+      "title": "",
+      "description": "Warm up 2 mi; 1000 m hard / 400 m jog repeats to fill the distance; cool down 2 mi."
+    },
+    {
+      "week": 43,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 8,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 43,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 43,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 12.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 44,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 8.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 44,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 7.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 44,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 8.5,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 44,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 8.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 44,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 44,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 13.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 45,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 6,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 45,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 5.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 45,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 6,
+      "title": "",
+      "description": "No quality this week — keep it all easy. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 45,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 6,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 45,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 45,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 9.5,
+      "title": "",
+      "description": "Long run, but cut short on purpose. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 46,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 8,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 46,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 7,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 46,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 8,
+      "title": "",
+      "description": "Warm up 2 mi; 1000 m hard / 400 m jog repeats to fill the distance; cool down 2 mi."
+    },
+    {
+      "week": 46,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 8,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 46,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 46,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 12.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 47,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 9,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 47,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 7.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 47,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 8.5,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 47,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 8.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 47,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 47,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 14,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 48,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 8.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 48,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 8.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 48,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 9.5,
+      "title": "",
+      "description": "Warm up 2 mi; 1000 m hard / 400 m jog repeats to fill the distance; cool down 2 mi."
+    },
+    {
+      "week": 48,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 9.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 48,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 4,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 48,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 15,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 49,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 7,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 49,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 6,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 49,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 6.5,
+      "title": "",
+      "description": "No quality this week — keep it all easy. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 49,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 6.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 49,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 49,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 10.5,
+      "title": "",
+      "description": "Long run, but cut short on purpose. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 50,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 8.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 50,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 8,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 50,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 9,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 50,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 9,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 50,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 50,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 14,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 51,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 9.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 51,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 8.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 51,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 9.5,
+      "title": "",
+      "description": "Warm up 2 mi; 1000 m hard / 400 m jog repeats to fill the distance; cool down 2 mi."
+    },
+    {
+      "week": 51,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 9.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 51,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 4,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 51,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 15.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 52,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 10,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base."
+    },
+    {
+      "week": 52,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 9,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 52,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 10.5,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 52,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 10.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 52,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 4.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 52,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 16.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 53,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 7.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 53,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 6.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 53,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 7.5,
+      "title": "",
+      "description": "No quality this week — keep it all easy. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 53,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 7.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 53,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 53,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 12,
+      "title": "",
+      "description": "Long run, but cut short on purpose. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 54,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 10,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base."
+    },
+    {
+      "week": 54,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 8.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 54,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 9.5,
+      "title": "",
+      "description": "Warm up 2 mi; 1000 m hard / 400 m jog repeats to fill the distance; cool down 2 mi."
+    },
+    {
+      "week": 54,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 9.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 54,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 4,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 54,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 15.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 55,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 10.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base."
+    },
+    {
+      "week": 55,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 9.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 55,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 10.5,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 55,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 10.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 55,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 4.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 55,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 17,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 56,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 11.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base."
+    },
+    {
+      "week": 56,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 10,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 56,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 11.5,
+      "title": "",
+      "description": "Warm up 2 mi; 1000 m hard / 400 m jog repeats to fill the distance; cool down 2 mi."
+    },
+    {
+      "week": 56,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 11.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 56,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 4.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 56,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 18,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 57,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 8.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 57,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 7,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 57,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 8,
+      "title": "",
+      "description": "No quality this week — keep it all easy. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 57,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 8,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 57,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 57,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 13,
+      "title": "",
+      "description": "Long run, but cut short on purpose. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 58,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 10,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base."
+    },
+    {
+      "week": 58,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 9,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 58,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 10.5,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 58,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 10.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 58,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 4.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 58,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 16.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 59,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 11.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base."
+    },
+    {
+      "week": 59,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 10,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 59,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 11.5,
+      "title": "",
+      "description": "Warm up 2 mi; 1000 m hard / 400 m jog repeats to fill the distance; cool down 2 mi."
+    },
+    {
+      "week": 59,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 11.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 59,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 4.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 59,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 18,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 60,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 12.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base."
+    },
+    {
+      "week": 60,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 11,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 60,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 12,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 60,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 12,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 60,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 60,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 19.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 61,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 8.5,
+      "title": "",
+      "description": "Easy conversational pace — you should be able to talk in full sentences."
+    },
+    {
+      "week": 61,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 8,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 61,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 9,
+      "title": "",
+      "description": "No quality this week — keep it all easy. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 61,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 9,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 61,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 3.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 61,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 14,
+      "title": "",
+      "description": "Long run, but cut short on purpose. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 62,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 11.5,
+      "title": "Maintenance — 75 mi weeks",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base."
+    },
+    {
+      "week": 62,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 11.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 62,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 13,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 62,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 13,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 62,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 5.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 62,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 20.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 63,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 11.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base."
+    },
+    {
+      "week": 63,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 11.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 63,
+      "day_of_week": 3,
+      "run_type": "intervals",
+      "miles": 13,
+      "title": "",
+      "description": "Warm up 2 mi; 1000 m hard / 400 m jog repeats to fill the distance; cool down 2 mi."
+    },
+    {
+      "week": 63,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 13,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 63,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 5.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 63,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 20.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 64,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 11.5,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base."
+    },
+    {
+      "week": 64,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 11.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 64,
+      "day_of_week": 3,
+      "run_type": "tempo",
+      "miles": 13,
+      "title": "",
+      "description": "Warm up 1-2 mi easy; middle miles comfortably hard (a few words at a time); cool down 1-2 mi."
+    },
+    {
+      "week": 64,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 13,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 64,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 5.5,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 64,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 20.5,
+      "title": "",
+      "description": "Long run at easy pace. Fuel every 30-40 min on anything over 90 min. Sunday is full rest after this."
+    },
+    {
+      "week": 65,
+      "day_of_week": 1,
+      "run_type": "easy",
+      "miles": 10,
+      "title": "Down week",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base."
+    },
+    {
+      "week": 65,
+      "day_of_week": 2,
+      "run_type": "easy",
+      "miles": 8.5,
+      "title": "",
+      "description": "Recovery pace. Deliberately slow; this run exists to add easy volume, not fitness. Lower A day. Lift first, then run easy — or put a few hours between them if the day allows."
+    },
+    {
+      "week": 65,
+      "day_of_week": 3,
+      "run_type": "easy",
+      "miles": 10,
+      "title": "",
+      "description": "No quality this week — all easy. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    },
+    {
+      "week": 65,
+      "day_of_week": 4,
+      "run_type": "easy",
+      "miles": 10,
+      "title": "",
+      "description": "Medium-long run, steady and easy. This is the run that quietly builds the aerobic base. Upper A lifts today — running and upper-body work sit together fine."
+    },
+    {
+      "week": 65,
+      "day_of_week": 5,
+      "run_type": "easy",
+      "miles": 4,
+      "title": "",
+      "description": "Shortest run of the week; it sits the day before your long run, so keep it genuinely slow. Upper B lifts today."
+    },
+    {
+      "week": 65,
+      "day_of_week": 6,
+      "run_type": "long",
+      "miles": 15.5,
+      "title": "",
+      "description": "Long run, cut short on purpose. Step-back week — hold the days, shorten the runs. This is where the fitness sticks."
+    }
+  ]
+}

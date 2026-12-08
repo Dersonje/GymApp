@@ -1,0 +1,57 @@
+#!/usr/bin/env bash
+# Run a gymapp command against this machine's install (settings from
+# ~/.config/gymapp/gymapp.env, or $GYM_ENV_FILE).
+#
+#   bin/gym status                       service state, URLs, data location
+#   bin/gym seed [...]                   first-time setup of a profile (see scripts/seed.mjs)
+#   bin/gym library-install [...]        install/update the exercise library
+#   bin/gym program-export [...]         program -> JSON     bin/gym program-import <file>
+#   bin/gym run-plan-export [...]        run plan -> JSON    bin/gym run-plan-import <file> [--start D] [--replace]
+#   bin/gym backup [--tag NAME]          snapshot gym.db into backups/ now
+#   bin/gym restore <backup.db>          replace gym.db with a backup (current one is kept first)
+#   bin/gym tls-init | tls-renew         create the local CA + certificate / renew the certificate
+#   bin/gym restart | logs               systemd shortcuts
+#   bin/gym test                         run the test suite (never touches the install's data)
+#   bin/gym check-pii [--tree|--history] scan the repo for personal information
+set -euo pipefail
+ROOT="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
+cmd="${1:-help}"; [ $# -gt 0 ] && shift
+
+find_node() {
+  for n in "${GYM_NODE:-}" "$(command -v node 2>/dev/null || true)"; do
+    [ -n "$n" ] && [ -x "$n" ] && "$n" -e 'process.exit(+process.versions.node.split(".")[0] >= 24 ? 0 : 1)' 2>/dev/null && { echo "$n"; return; }
+  done
+  echo "bin/gym: Node 24+ not found (set GYM_NODE in the settings file)" >&2; exit 1
+}
+
+# Tests and the PII scan run without the install's settings, on purpose.
+case "$cmd" in
+  test) # only the Node path is taken from the settings file
+    GYM_NODE="$(sed -n 's/^GYM_NODE="\{0,1\}\([^"]*\)"\{0,1\}$/\1/p' "${GYM_ENV_FILE:-$HOME/.config/gymapp/gymapp.env}" 2>/dev/null | tail -1 || true)"
+    NODE="$(find_node)"; unset GYM_NODE; exec "$NODE" "$ROOT/scripts/run-tests.mjs" "$@" ;;
+  check-pii) exec "$ROOT/scripts/check-pii.sh" "$@" ;;
+  help|-h|--help) sed -n '2,17p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+esac
+
+ENV_FILE="${GYM_ENV_FILE:-$HOME/.config/gymapp/gymapp.env}"
+if [ -f "$ENV_FILE" ]; then set -a; . "$ENV_FILE"; set +a
+else echo "bin/gym: no settings file at $ENV_FILE; using in-repo defaults ($ROOT/data, $ROOT/tls)" >&2; fi
+NODE="$(find_node)"
+export PATH="$(dirname "$NODE"):$PATH"
+
+case "$cmd" in
+  seed|library-install|program-export|program-import|backup|restore)
+    exec "$NODE" "$ROOT/scripts/$cmd.mjs" "$@" ;;
+  run-plan-export) exec "$NODE" "$ROOT/scripts/run-plan.mjs" export "$@" ;;
+  run-plan-import) exec "$NODE" "$ROOT/scripts/run-plan.mjs" import "$@" ;;
+  tls-init|tls-renew) exec "$ROOT/scripts/$cmd.sh" "$@" ;;
+  restart) exec systemctl --user restart gymapp ;;
+  logs) exec journalctl --user -u gymapp -n "${1:-100}" --no-pager ;;
+  status)
+    systemctl --user --no-pager status gymapp gymapp-backup.timer gymapp-tls.timer 2>/dev/null | grep -E '●|Active:|Trigger:' || true
+    echo "data:  ${GYM_DATA_DIR:-$ROOT/data}"
+    echo "tls:   ${GYM_TLS_DIR:-$ROOT/tls}"
+    ip="${GYM_TLS_IP:-$(hostname -I 2>/dev/null | awk '{print $1}')}"
+    echo "app:   https://$ip:${HTTPS_PORT:-8443}   (CA for phones: http://$ip:${PORT:-8080}/ca.crt)" ;;
+  *) echo "bin/gym: unknown command '$cmd' (try: bin/gym help)" >&2; exit 2 ;;
+esac

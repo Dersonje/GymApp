@@ -1,0 +1,10 @@
+# Regexes for known-safe matches of scripts/check-pii.sh (matched against "file:line:match").
+# Third-party package metadata in the npm lockfile.
+package-lock\.json:.*@izs\.me
+# Commit attribution trailer.
+noreply@anthropic\.com
+# Placeholder addresses in docs.
+@example\.(com|org)
+# Example values in the install guide and settings template.
+docs/INSTALL\.md:.*192\.168\.1\.(0/24|20)\b
+gymapp\.env\.example:.*/home/you\b

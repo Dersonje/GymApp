@@ -1,0 +1,17 @@
+Cable_Incline_Pushdown	PROFILE	Incline cable pushdown is a triceps extension but sits in the straight-arm-pulldown family, crediting lats 0.6 and triceps only 0.2; tags also list lats primary.	triceps-pushdown profile; tags triceps / none
+Supine_Chest_Throw	TAGS	Chest throw tags triceps as the only primary with chest secondary, though chest is the top credit and sibling chest throws tag chest primary.	tags primary chest / secondary triceps+shoulders
+Return_Push_from_Stance	TAGS	Medicine-ball chest push tagged shoulders primary and chest secondary, unlike the other chest pushes in the same profile.	tags primary chest / secondary shoulders+triceps
+Smith_Machine_Reverse_Calf_Raises	TAGS	Reverse calf raise works tibialis anterior, not calves; calves tagged primary is wrong.	tags primary tibialis (shins) / no calves primary
+Box_Jump_Multiple_Response	TAGS	Box jump tagged hamstrings primary; sibling box jumps and the quad-led vertical-jump profile emphasize quadriceps and glutes.	tags primary quadriceps+glutes+calves / secondary hamstrings
+Front_Box_Jump	TAGS	Hamstrings tagged primary on a box jump, inconsistent with the other box jump entries and the quad-led profile.	tags primary quadriceps+glutes+calves / secondary hamstrings
+Squat_Jerk	TAGS	Overhead squat jerk tagged quadriceps-only primary; shoulders are the profile top credit and the clean-and-press sibling tags shoulders primary.	tags primary shoulders+quadriceps / secondary calves+glutes+hamstrings+triceps
+Power_Stairs	TAGS	Hamstrings tagged primary, but hamstrings are not a top credit; glutes and quads are, and stair climbing is quad and glute dominant.	tags primary quadriceps+glutes / secondary hamstrings+calves+lower back
+OED_dumbbell-pistol-squat	REPS	Single-leg pistol squat given the heavy bilateral-squat rep class with 2-5 strength reps.	unilateral lower: hyp 8-12 / str 5-8
+Kettlebell_Pistol_Squat	REPS	Single-leg kettlebell pistol given the heavy bilateral-squat rep class with 2-5 strength reps.	unilateral lower: hyp 8-12 / str 5-8
+OED_suspension-pistol-squat	REPS	Suspension pistol is a bodyweight single-leg squat, but is given the heavy-squat rep class with 2-5 strength reps.	bodyweight_compound: hyp 8-12 / str 3-6 (as OED_pistol-squat)
+OED_stability-ball-wall-squat	REPS	Ball-supported wall squat is a light bodyweight move, given the heavy-squat rep class of 6-10 / 2-5.	bodyweight_compound: hyp 8-12 / str 3-6
+OED_bosu-ball-squat	REPS	BOSU balance squat is a light balance drill, given the heavy-squat rep class of 6-10 / 2-5.	bodyweight_compound: hyp 8-12 / str 3-6
+Seated_Band_Hamstring_Curl	EQUIPMENT	Name says band but equipment is other.	bands
+Band_Assisted_Pull-Up	EQUIPMENT	Name says band but equipment is other.	bands
+Weighted_Sit-Ups_-_With_Bands	EQUIPMENT	Name says bands but equipment is other.	bands
+Chair_Squat	EQUIPMENT	Chair squat is a bodyweight move; equipment machine does not match the name.	body only

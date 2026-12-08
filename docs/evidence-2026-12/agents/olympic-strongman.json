@@ -1,0 +1,1474 @@
+{
+  "group": "olympic-strongman",
+  "papers": {
+    "helland2017": {
+      "pmid": "27820725",
+      "doi": "10.1249/MSS.0000000000001145",
+      "kind": "growth",
+      "finding": "Young athletes trained 8 wk with clean and snatch exercises, volume-matched against squat-based groups. The squat groups thickened vastus lateralis and rectus femoris 4%-7%; the Olympic-lift group did not.",
+      "quote": "All groups participated in two to three sessions per week for 8 wk. The MSPT and FSPT groups trained using squats (two legs and single leg) with high force and high power, whereas the OWL group trained using clean and snatch exercises. [...] The training volume (sum of repetitions × kg) was similar between all three groups. [...] FSPT and MSPT, but not OWL, demonstrated increased thickness in the vastus lateralis and rectus femoris (4%-7%).",
+      "source_read": "abstract"
+    },
+    "suchomel2022": {
+      "pmid": "36523888",
+      "doi": "10.52082/jssm.2022.504",
+      "kind": "growth",
+      "finding": "27 resistance-trained men did 10 weeks of weightlifting catching derivatives or pulling derivatives; ultrasound showed no meaningful change in vastus lateralis or biceps femoris thickness in any group.",
+      "quote": "The aims of this study were to examine the muscle architectural, rapid force production, and force-velocity curve adaptations following 10 weeks of resistance training with either submaximal weightlifting catching (CATCH) or pulling (PULL) derivatives or pulling derivatives with phase-specific loading (OL). 27 resistance-trained men were randomly assigned [...] Vastus lateralis and biceps femoris muscle thickness, pennation angle, and fascicle length [...] were assessed. There were no significant or meaningful differences in muscle architecture measures for any group (p > 0.05).",
+      "source_read": "abstract"
+    },
+    "geisler2023": {
+      "pmid": "38045750",
+      "doi": "10.52082/jssm.2023.778",
+      "kind": "emg",
+      "finding": "Vastus lateralis, glute max, erector, rectus abdominis and trapezius EMG (%MVIC) during hang power cleans/snatches were similar to their pull-only versions above 70% 1RM; only the stabilisers (abdominals, erectors) differed.",
+      "quote": "The EMG activity of vastus lateralis (VL), gluteus maximus (GM), erector spinae (ES), rectus abdominis (RA) and trapezius (TZ) was recorded and normalized to the maximum voluntary isometric contraction (MVIC) of each muscle. [...] the overall pattern of EMG activity of the predominant muscles involved in HPC/HPS and the corresponding weightlifting pulling derivatives, apart from the stabilizing muscle (RA and ES), is similar at higher intensities (>70% 1RM)",
+      "source_read": "abstract"
+    },
+    "nagao2021": {
+      "pmid": "31453932",
+      "doi": "10.1519/JSC.0000000000003355",
+      "kind": "emg",
+      "finding": "Twenty trained men power-cleaned at 50, 70 and 90% 1RM: the upper trapezius contracted hard in the second pull, most at 50% 1RM and less as load rose; otherwise it mainly held the scapula in place.",
+      "quote": "Twenty trained men performed the PC at 50, 70, and 90% of 1 repetition maximum (1RM). [...] the TZ%RMS was significantly larger (p < 0.01; η2 = 0.30) at 50% 1RM than at 70% 1RM and 90% 1RM, and at 70% 1RM than at 90% 1RM. Trapezius muscle activity appears to work to maintain scapular position, especially in the first pull and transition phases. In the second pull phase, the TZ was aggressively contracted to elevate the scapula and pull the barbell",
+      "source_read": "abstract"
+    },
+    "ramirezcampillo2022": {
+      "pmid": "35309540",
+      "doi": "10.5114/biolsport.2022.104916",
+      "kind": "review",
+      "finding": "Meta-analysis of 21 RCTs: explosive plyometric jump training increased leg muscle volume (small effect, ES = 0.55) but not muscle cross-sectional area, so explosive work can grow muscle, modestly.",
+      "quote": "From database searching 21 RCTs were included [...] Compared to control, PJT produced significant increases in total leg muscle volume (small ES = 0.55, p = 0.009) [...] However, we did not find significant difference between PJT and control for muscle cross-sectional area, body fat, and skinfold thickness.",
+      "source_read": "abstract"
+    },
+    "schoenfeld2017b": {
+      "pmid": "28486337",
+      "doi": "10.1519/JSC.0000000000001983",
+      "kind": "review",
+      "finding": "Across 15 studies, eccentric training grew muscle 10.0% vs 6.8% for concentric training, a difference that was not statistically significant (p = 0.076); both actions grow muscle, so concentric-only work such as sled pushing is not ruled out as a stimulus.",
+      "quote": "A systematic literature search determined that 15 studies met inclusion criteria. Results showed that eccentric muscle actions resulted in a greater effect size (ES) compared with concentric actions, but results did not reach statistical significance (ES difference = 0.25 ± 0.13; 95% confidence interval: -0.03 to 0.52; p = 0.076). The mean percent change in muscle growth across studies favored eccentric compared with concentric actions (10.0% vs. 6.8, respectively).",
+      "source_read": "abstract"
+    },
+    "dasilva2025": {
+      "pmid": "39652733",
+      "doi": "10.1519/JSC.0000000000004981",
+      "kind": "review",
+      "finding": "Meta-analysis of 26 imaging studies (682 subjects): no significant difference in hypertrophy between eccentric and concentric training overall.",
+      "quote": "A total of 15,778 studies were identified, and 26 (682 subjects included in the meta-analysis) met the inclusion criteria. The main findings indicated no statistical difference between ECC vs. CON on hypertrophy measurements (0.285 [95% CI: -0.131 to 0.701]; p = 0.179; I2: 84.4%; GRADE: very low).",
+      "source_read": "abstract"
+    },
+    "mcgill2012": {
+      "pmid": "21997449",
+      "doi": "10.1519/JSC.0b013e31823a4063",
+      "kind": "emg",
+      "finding": "Kettlebell swings with a 16-kg bell produced rapid activation-relaxation bursts of about 80% MVC in the gluteal muscles and about 50% MVC in the low-back extensors.",
+      "quote": "It was found that kettlebell swings create a hip-hinge squat pattern characterized by rapid muscle activation-relaxation cycles of substantial magnitudes (∼50% of a maximal voluntary contraction [MVC] for the low back extensors and 80% MVC for the gluteal muscles with a 16-kg kettlebell)",
+      "source_read": "abstract"
+    },
+    "zebis2013": {
+      "pmid": "22736206",
+      "doi": "10.1136/bjsports-2011-090281",
+      "kind": "emg",
+      "finding": "The kettlebell swing, like the Romanian deadlift, drove hamstring EMG to 73-115% of MVC and favoured the semitendinosus over the biceps femoris by 17-22%.",
+      "quote": "Kettlebell swing and Romanian deadlift targeted specifically ST over BF (Δ17-22%, p<0.05) at very high levels of normalised EMG (73-115% of MVC).",
+      "source_read": "abstract"
+    },
+    "delmonte2020": {
+      "pmid": "28930870",
+      "doi": "10.1519/JSC.0000000000002254",
+      "kind": "emg",
+      "finding": "A hip-hinge kettlebell swing produced more medial-hamstring and biceps femoris EMG than squat-style or double-knee-extension swings.",
+      "quote": "the hip hinge swing elicited a greater overall MH and BF sEMG in comparison with the squat swing [...] and the double knee extension swing [...] The hip hinge kettlebell swing produced the greatest amount of hamstring sEMG for the 3 styles of kettlebell swings assessed.",
+      "source_read": "abstract"
+    },
+    "lyons2017": {
+      "pmid": "28394829",
+      "doi": "10.1519/JSC.0000000000001771",
+      "kind": "emg",
+      "finding": "Comparing one-arm kettlebell swing, snatch and clean, the swing drew more erector spinae EMG than the snatch and more vastus lateralis EMG than the clean.",
+      "quote": "Repeated-measures analysis of variance revealed a significant difference in the muscle activation patterns of the ES (Swing > Snatch), EO (Snatch, Clean > Swing), and VL (Swing > Clean) across the 3 KB exercises.",
+      "source_read": "abstract"
+    },
+    "chen2018": {
+      "pmid": "30243898",
+      "doi": "10.1016/j.exger.2018.09.015",
+      "kind": "growth",
+      "finding": "In sarcopenic women aged 65-75, 8 weeks of twice-weekly kettlebell training raised appendicular skeletal muscle mass, while controls lost muscle mass. Whole-limb mass only; no specific muscle measured.",
+      "quote": "A total of 33 elderly women with sarcopenia (aged 65-75 years) were recruited. [...] The KT group received an 8-week training intervention involving 60-min sessions twice a week [...] In the KT group, appendicular skeletal muscle mass (ASM) and the sarcopenia index measured at W8 and W12 were significantly higher than those at W0",
+      "source_read": "abstract"
+    },
+    "mcgill2009": {
+      "pmid": "19528856",
+      "doi": "10.1519/JSC.0b013e318198f8f7",
+      "kind": "emg",
+      "finding": "Trunk and hip EMG in the farmer's walk, super yoke, Atlas stone lift, suitcase carry, keg walk, tire flip and log lift: the stone lift required the hip extensors to fire before the back extensors, and the stone's shape made a neutral spine impossible, loading the back heavily.",
+      "quote": "Muscle electromyographic data from various torso and hip muscles, together with kinematic measures, were input to an anatomically detailed model of the torso [...] Events included the farmer's walk, super yoke, Atlas stone lift, suitcase carry, keg walk, tire flip, and log lift. [...] Timing of muscle activation patterns in events such as the Atlas stone lift demonstrated the need to integrate the hip extensors before the back extensors. Even so, because of the awkward shape of the stone, the protective neutral spine posture was impossible to achieve, resulting in substantial loading on the back that is placed in a weakened posture.",
+      "source_read": "abstract"
+    },
+    "winwood2015": {
+      "pmid": "25627449",
+      "doi": "10.1519/JSC.0000000000000629",
+      "kind": "growth",
+      "finding": "Trained rugby players did 7 weeks of strongman-implement training or biomechanically matched traditional lifting. Both improved; strongman showed only a small positive between-group effect on whole-body muscle mass (no individual muscle measured).",
+      "quote": "This study compared the effects of 7 weeks of strongman resistance training vs. traditional resistance training on body composition, strength, power, and speed measures. [...] Between-group differences indicated small positive effects in muscle mass and acceleration performance and large improvements in 1 repetition maximum (1RM) bent over row strength associated with strongman compared with traditional training.",
+      "source_read": "abstract"
+    },
+    "maddigan2014": {
+      "pmid": "25226330",
+      "doi": "10.1519/JSC.0000000000000697",
+      "kind": "emg",
+      "finding": "A 20-step maximal sled push matched a 10-repetition-maximum back squat for rectus femoris, biceps femoris and deep-abdominal EMG; the sled drew 61.2% more gastrocnemius EMG and the squat 74.5% more lower-erector EMG.",
+      "quote": "Electromyographic (EMG) activity of the rectus femoris, biceps femoris, gastrocnemius, lower erector spinae, and the transversus abdominis/internal obliques (TrA/IO) were monitored during a 20-step maximum push with the weighted sled apparatus and a 10 repetition maximum with a bilateral back squat. [...] There were main effects for condition with 61.2% greater gastrocnemius EMG with the sled exercise (p = 0.01) and 74.5% greater erector spinae EMG activity with the squat (p = 0.002). [...] the sled and squat exercises provided similar EMG activity for the quadriceps, hamstrings, and TrA/IO.",
+      "source_read": "abstract"
+    },
+    "macchi2025": {
+      "pmid": "40020195",
+      "doi": "10.1249/MSS.0000000000003689",
+      "kind": "emg",
+      "finding": "Thirty-seven elite athletes sprinted against sled-like resistance up to 75% of body mass: as resistance rose, hamstring EMG fell and quadriceps EMG rose.",
+      "quote": "Thirty-seven elite athletes (27 females and 10 males) performed two trials under three conditions: a 40-m maximal sprint without resistance and two resisted sprints applied by a robotic device with resistive forces equivalent to 25% and 75% of body mass in a sled condition. [...] Hamstring EMG activity increased with increasing velocity (+17.9% in stance phase without resistance) and decreased as resistance increased, with opposite effects observed in quadriceps muscles.",
+      "source_read": "abstract"
+    },
+    "calatayud2015": {
+      "pmid": "25853917",
+      "doi": "10.1519/JSC.0000000000000963",
+      "kind": "emg",
+      "finding": "Battle-rope waves drove anterior deltoid, external oblique and lumbar erector EMG to 51%-73% MVIC, but gluteus medius only 14-18% MVIC.",
+      "quote": "Results showed that muscle activity ranged from 51%MVIC to 73%MVIC for AD, OBLIQ, and LUMB, whereas GM muscle activity was only 14-18%MVIC.",
+      "source_read": "abstract"
+    },
+    "cao2026": {
+      "pmid": "42768377",
+      "doi": "10.1186/s13102-026-01970-9",
+      "kind": "review",
+      "finding": "Meta-analysis of 21 battle-rope training studies: improved upper-limb power, grip strength and muscular endurance; muscle size was not among the outcomes pooled.",
+      "quote": "This systematic review and meta-analysis aimed to evaluate the effects of battle rope training (BRT) on upper-limb explosive power, lower-limb explosive power, grip strength, upper-limb muscular endurance, and core endurance. [...] A total of 21 studies involving 590 participants aged 11-25 years were included.",
+      "source_read": "abstract"
+    }
+  },
+  "movements": [
+    {
+      "profile": "NEW:olympic-pull",
+      "applies_to": [
+        "Power Clean",
+        "Dumbbell Clean",
+        "Snatch Pull"
+      ],
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "helland2017",
+          "suchomel2022",
+          "ramirezcampillo2022"
+        ],
+        "measured": [
+          "quadriceps",
+          "hamstrings"
+        ],
+        "summary": "Two training studies found no thigh growth: 8 wk of cleans/snatches did not thicken VL/RF while volume-matched squatting did (Helland 2017), and 10 wk of pulling/catching derivatives left VL and biceps femoris unchanged (Suchomel 2022)."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "geisler2023",
+          "nagao2021"
+        ],
+        "summary": "Hang power clean/snatch and their pulls activate VL, glute max, erectors and trapezius similarly above 70% 1RM; the upper trapezius drives the second pull."
+      },
+      "searches": [
+        "(weightlifting[tiab] OR \"olympic lifting\"[tiab] OR \"power clean\"[tiab] OR \"Olympic weightlifting\"[tiab]) AND training[tiab] AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR ultrasound[tiab])",
+        "(\"weightlifting derivatives\"[tiab] OR \"pulling derivatives\"[tiab] OR \"hang power clean\"[tiab] OR \"clean pull\"[tiab] OR \"jump shrug\"[tiab]) AND (thickness[tiab] OR \"cross-sectional\"[tiab] OR architecture[tiab] OR \"lean mass\"[tiab])",
+        "(\"power clean\"[tiab] OR \"hang clean\"[tiab] OR snatch[tiab] OR \"clean pull\"[tiab] OR \"weightlifting\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])"
+      ],
+      "credits": {
+        "traps": 0.4,
+        "lower back": 0.35,
+        "glutes": 0.3,
+        "forearms": 0.2,
+        "quadriceps": 0.15,
+        "hamstrings": 0.15,
+        "middle back": 0.15,
+        "calves": 0.1,
+        "front delt": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "calves",
+          "from": 0.5,
+          "to": 0.1,
+          "paper": "helland2017",
+          "why": "Olympic-lift training did not grow the measured thigh muscles in two trials (Helland 2017, Suchomel 2022); unmeasured muscles are EMG-ranked and kept low because the lift is explosive and brief."
+        },
+        {
+          "muscle": "forearms",
+          "from": 0.5,
+          "to": 0.2,
+          "paper": "helland2017",
+          "why": "Olympic-lift training did not grow the measured thigh muscles in two trials (Helland 2017, Suchomel 2022); unmeasured muscles are EMG-ranked and kept low because the lift is explosive and brief. (from-value is Power Clean; other exercises here are 0 today)"
+        },
+        {
+          "muscle": "front delt",
+          "from": 0.5,
+          "to": 0.1,
+          "paper": "helland2017",
+          "why": "Olympic-lift training did not grow the measured thigh muscles in two trials (Helland 2017, Suchomel 2022); unmeasured muscles are EMG-ranked and kept low because the lift is explosive and brief. (from-value is Power Clean; other exercises here are 0 today)"
+        },
+        {
+          "muscle": "glutes",
+          "from": 0.5,
+          "to": 0.3,
+          "paper": "geisler2023",
+          "why": "Glute max active in the pull (Geisler 2023) but no growth data; explosive single reps."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": 1.0,
+          "to": 0.15,
+          "paper": "suchomel2022",
+          "why": "Biceps femoris thickness did not change after 10 wk of pulling derivatives (Suchomel 2022): capped at 0.15."
+        },
+        {
+          "muscle": "lower back",
+          "from": 0.5,
+          "to": 0.35,
+          "paper": "geisler2023",
+          "why": "Erectors hold the bar off the floor and in the pull (Geisler 2023); no growth data."
+        },
+        {
+          "muscle": "middle back",
+          "from": 0.5,
+          "to": 0.15,
+          "paper": "helland2017",
+          "why": "Olympic-lift training did not grow the measured thigh muscles in two trials (Helland 2017, Suchomel 2022); unmeasured muscles are EMG-ranked and kept low because the lift is explosive and brief. (from-value is Power Clean; other exercises here are 0 today)"
+        },
+        {
+          "muscle": "quadriceps",
+          "from": 0.5,
+          "to": 0.15,
+          "paper": "helland2017",
+          "why": "Measured and did not grow in Helland 2017 (VL/RF) or Suchomel 2022 (VL): capped at 0.15."
+        },
+        {
+          "muscle": "traps",
+          "from": 0.5,
+          "to": 0.4,
+          "paper": "nagao2021",
+          "why": "Trapezius is the most active prime mover of the second pull (Nagao 2021) but the action is brief and ballistic."
+        },
+        {
+          "muscle": "triceps",
+          "from": 0.5,
+          "to": 0,
+          "paper": "helland2017",
+          "why": "Olympic-lift training did not grow the measured thigh muscles in two trials (Helland 2017, Suchomel 2022); unmeasured muscles are EMG-ranked and kept low because the lift is explosive and brief. (from-value is Power Clean; other exercises here are 0 today)"
+        }
+      ],
+      "note": "Power work. Two training studies found cleans, snatches and their pulls did not grow the thigh muscles, so this counts little toward hypertrophy volume; traps and erectors get the most.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "NEW:kettlebell-swing",
+      "applies_to": [
+        "Vertical Swing"
+      ],
+      "growth": {
+        "status": "analog",
+        "papers": [
+          "chen2018"
+        ],
+        "measured": [],
+        "summary": "Only a whole-body kettlebell programme in sarcopenic older women (appendicular muscle mass rose); no study measured a specific muscle after swing training."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "mcgill2012",
+          "zebis2013",
+          "delmonte2020",
+          "lyons2017"
+        ],
+        "summary": "Kettlebell swings reach ~80% MVC glutes, ~50% MVC erectors (McGill 2012) and 73-115% MVC hamstrings (Zebis 2013), with hip-hinge swings the most hamstring-heavy; vastus lateralis is active but secondary."
+      },
+      "searches": [
+        "(kettlebell[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional\"[tiab] OR \"lean mass\"[tiab] OR ultrasound[tiab] OR \"muscle mass\"[tiab])",
+        "(kettlebell[tiab]) AND (training[tiab]) AND (weeks[tiab]) AND (randomi*[tiab])",
+        "(kettlebell[tiab] OR \"dumbbell swing\"[tiab]) AND swing*[tiab] AND (electromyograph*[tiab] OR EMG[tiab])",
+        "Europe PMC: \"kettlebell swing\" AND (\"muscle thickness\" OR hypertrophy OR \"cross-sectional area\") (timed out)"
+      ],
+      "credits": {
+        "glutes": 0.5,
+        "hamstrings": 0.45,
+        "lower back": 0.3,
+        "quadriceps": 0.15,
+        "front delt": 0.15,
+        "forearms": 0.15,
+        "abdominals": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "abdominals",
+          "from": null,
+          "to": 0.1,
+          "paper": "chen2018",
+          "why": "Swing EMG ranks glutes and hamstrings first and erectors next; no growth study of swings, and a light ballistic hinge is discounted against the deadlift profile."
+        },
+        {
+          "muscle": "forearms",
+          "from": null,
+          "to": 0.15,
+          "paper": "chen2018",
+          "why": "Swing EMG ranks glutes and hamstrings first and erectors next; no growth study of swings, and a light ballistic hinge is discounted against the deadlift profile."
+        },
+        {
+          "muscle": "front delt",
+          "from": 0.5,
+          "to": 0.15,
+          "paper": "chen2018",
+          "why": "Swing EMG ranks glutes and hamstrings first and erectors next; no growth study of swings, and a light ballistic hinge is discounted against the deadlift profile."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": 1.0,
+          "to": 0.45,
+          "paper": "zebis2013",
+          "why": "Hamstrings 73-115% MVC (Zebis 2013) but no growth data; light ballistic load, kept below the deadlift's 0.5."
+        },
+        {
+          "muscle": "lower back",
+          "from": null,
+          "to": 0.3,
+          "paper": "mcgill2012",
+          "why": "Erectors ~50% MVC (McGill 2012)."
+        },
+        {
+          "muscle": "quadriceps",
+          "from": 0.5,
+          "to": 0.15,
+          "paper": "lyons2017",
+          "why": "VL active but secondary (Lyons 2017); hinge swing is hip-dominant (Del Monte 2020)."
+        }
+      ],
+      "note": "A light, fast hip hinge: glutes and hamstrings reach high EMG (McGill 2012, Zebis 2013) but no study has measured growth from swings, so it counts as about half a hinge set.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:strongman-load",
+      "applies_to": [
+        "Atlas Stones",
+        "Atlas Stone Trainer",
+        "Keg Load",
+        "Sandbag Load"
+      ],
+      "growth": {
+        "status": "analog",
+        "papers": [
+          "winwood2015"
+        ],
+        "measured": [],
+        "summary": "Only a mixed strongman-implement programme (small positive effect on whole-body muscle mass vs traditional lifting); no muscle-specific growth data for stone/keg/sandbag loading."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "mcgill2009"
+        ],
+        "summary": "Trunk/hip EMG in the Atlas stone lift: hip extensors fire before back extensors and the back works loaded in a rounded posture (values not in abstract)."
+      },
+      "searches": [
+        "(strongman[tiab] OR \"tire flip\"[tiab] OR \"atlas stone\"[tiab] OR \"stone lift\"[tiab] OR \"keg\"[tiab] OR \"sandbag\"[tiab] OR \"yoke\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR \"muscle activ*\"[tiab])",
+        "(strongman[tiab] OR \"strongman implement*\"[tiab] OR \"tire flip*\"[tiab]) AND (training[tiab])",
+        "(\"Conan\" OR \"power stairs\"[tiab] OR \"stair carry\"[tiab] OR \"sandbag\"[tiab] OR \"keg\"[tiab]) AND (strength[tiab] OR training[tiab] OR exercise[tiab]) AND (muscle[tiab])"
+      ],
+      "credits": {
+        "lower back": 0.5,
+        "glutes": 0.5,
+        "quadriceps": 0.35,
+        "hamstrings": 0.3,
+        "adductors": 0.25,
+        "middle back": 0.25,
+        "biceps": 0.25,
+        "forearms": 0.25,
+        "traps": 0.2,
+        "abdominals": 0.15
+      },
+      "changes": [
+        {
+          "muscle": "abdominals",
+          "from": 0.5,
+          "to": 0.15,
+          "paper": "winwood2015",
+          "why": "Scaled down from the deadlift profile (estimate): McGill 2009 shows hip extensors then back extensors drive the lift; the hug/lap adds biceps and upper back. No muscle-specific growth study. (from-value is Atlas Stones; other exercises here are 0 today)"
+        },
+        {
+          "muscle": "adductors",
+          "from": 0.5,
+          "to": 0.25,
+          "paper": "winwood2015",
+          "why": "Scaled down from the deadlift profile (estimate): McGill 2009 shows hip extensors then back extensors drive the lift; the hug/lap adds biceps and upper back. No muscle-specific growth study. (from-value is Atlas Stones; other exercises here are 0 today)"
+        },
+        {
+          "muscle": "biceps",
+          "from": 0.5,
+          "to": 0.25,
+          "paper": "winwood2015",
+          "why": "Scaled down from the deadlift profile (estimate): McGill 2009 shows hip extensors then back extensors drive the lift; the hug/lap adds biceps and upper back. No muscle-specific growth study."
+        },
+        {
+          "muscle": "calves",
+          "from": 0.5,
+          "to": 0,
+          "paper": "winwood2015",
+          "why": "Scaled down from the deadlift profile (estimate): McGill 2009 shows hip extensors then back extensors drive the lift; the hug/lap adds biceps and upper back. No muscle-specific growth study. (from-value is Atlas Stones; other exercises here are 0 today)"
+        },
+        {
+          "muscle": "forearms",
+          "from": 0.5,
+          "to": 0.25,
+          "paper": "winwood2015",
+          "why": "Scaled down from the deadlift profile (estimate): McGill 2009 shows hip extensors then back extensors drive the lift; the hug/lap adds biceps and upper back. No muscle-specific growth study."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": 0.5,
+          "to": 0.3,
+          "paper": "winwood2015",
+          "why": "Scaled down from the deadlift profile (estimate): McGill 2009 shows hip extensors then back extensors drive the lift; the hug/lap adds biceps and upper back. No muscle-specific growth study."
+        },
+        {
+          "muscle": "lower back",
+          "from": 1.0,
+          "to": 0.5,
+          "paper": "mcgill2009",
+          "why": "Erectors load a rounded spine (McGill 2009) but no growth data; deadlift-like, credited below the deadlift's 0.7. (from-value is Atlas Stones; other exercises here are 0.5 today)"
+        },
+        {
+          "muscle": "middle back",
+          "from": 0.5,
+          "to": 0.25,
+          "paper": "winwood2015",
+          "why": "Scaled down from the deadlift profile (estimate): McGill 2009 shows hip extensors then back extensors drive the lift; the hug/lap adds biceps and upper back. No muscle-specific growth study. (from-value is Atlas Stones; other exercises here are 0 today)"
+        },
+        {
+          "muscle": "quadriceps",
+          "from": 0.5,
+          "to": 0.35,
+          "paper": "winwood2015",
+          "why": "Scaled down from the deadlift profile (estimate): McGill 2009 shows hip extensors then back extensors drive the lift; the hug/lap adds biceps and upper back. No muscle-specific growth study. (from-value is Atlas Stones; other exercises here are 1.0 today)"
+        },
+        {
+          "muscle": "traps",
+          "from": 0.5,
+          "to": 0.2,
+          "paper": "winwood2015",
+          "why": "Scaled down from the deadlift profile (estimate): McGill 2009 shows hip extensors then back extensors drive the lift; the hug/lap adds biceps and upper back. No muscle-specific growth study. (from-value is Atlas Stones; other exercises here are 0 today)"
+        }
+      ],
+      "note": "A heavy squat-to-hinge with a bear hug. EMG shows hips then back drive it (McGill 2009); with no growth data it counts as about half a set for glutes and lower back.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:tire-flip",
+      "applies_to": [
+        "Tire Flip"
+      ],
+      "growth": {
+        "status": "analog",
+        "papers": [
+          "winwood2015"
+        ],
+        "measured": [],
+        "summary": "An 8-wk tire-flip training study (Wong 2020) measured fitness only; the strongman-programme study (Winwood 2015) measured whole-body muscle mass only."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "mcgill2009"
+        ],
+        "summary": "Tire flip was one of the events in McGill 2009's trunk/hip EMG analysis; muscle-level values are not in the abstract."
+      },
+      "searches": [
+        "(strongman[tiab] OR \"tire flip\"[tiab] OR \"atlas stone\"[tiab] OR \"stone lift\"[tiab] OR \"keg\"[tiab] OR \"sandbag\"[tiab] OR \"yoke\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR \"muscle activ*\"[tiab])",
+        "(strongman[tiab] OR \"strongman implement*\"[tiab] OR \"tire flip*\"[tiab]) AND (training[tiab])",
+        "(\"Conan\" OR \"power stairs\"[tiab] OR \"stair carry\"[tiab] OR \"sandbag\"[tiab] OR \"keg\"[tiab]) AND (strength[tiab] OR training[tiab] OR exercise[tiab]) AND (muscle[tiab])",
+        "Wong 2020 tyre-flip training (PMID 32879541) read: no muscle-size outcome"
+      ],
+      "credits": {
+        "glutes": 0.45,
+        "quadriceps": 0.4,
+        "lower back": 0.4,
+        "hamstrings": 0.25,
+        "front delt": 0.25,
+        "triceps": 0.2,
+        "traps": 0.2,
+        "chest": 0.15,
+        "forearms": 0.15,
+        "calves": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "calves",
+          "from": 0.5,
+          "to": 0.1,
+          "paper": "winwood2015",
+          "why": "Triple extension then a push-over: estimate scaled against stone loading; no growth or muscle-level EMG data."
+        },
+        {
+          "muscle": "chest",
+          "from": 0.5,
+          "to": 0.15,
+          "paper": "winwood2015",
+          "why": "Triple extension then a push-over: estimate scaled against stone loading; no growth or muscle-level EMG data."
+        },
+        {
+          "muscle": "forearms",
+          "from": 0.5,
+          "to": 0.15,
+          "paper": "winwood2015",
+          "why": "Triple extension then a push-over: estimate scaled against stone loading; no growth or muscle-level EMG data."
+        },
+        {
+          "muscle": "front delt",
+          "from": 0.5,
+          "to": 0.25,
+          "paper": "winwood2015",
+          "why": "Triple extension then a push-over: estimate scaled against stone loading; no growth or muscle-level EMG data."
+        },
+        {
+          "muscle": "glutes",
+          "from": 0.5,
+          "to": 0.45,
+          "paper": "winwood2015",
+          "why": "Triple extension then a push-over: estimate scaled against stone loading; no growth or muscle-level EMG data."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": 0.5,
+          "to": 0.25,
+          "paper": "winwood2015",
+          "why": "Triple extension then a push-over: estimate scaled against stone loading; no growth or muscle-level EMG data."
+        },
+        {
+          "muscle": "lower back",
+          "from": 0.5,
+          "to": 0.4,
+          "paper": "winwood2015",
+          "why": "Triple extension then a push-over: estimate scaled against stone loading; no growth or muscle-level EMG data."
+        },
+        {
+          "muscle": "quadriceps",
+          "from": 1.0,
+          "to": 0.4,
+          "paper": "winwood2015",
+          "why": "Triple extension then a push-over: estimate scaled against stone loading; no growth or muscle-level EMG data."
+        },
+        {
+          "muscle": "traps",
+          "from": 0.5,
+          "to": 0.2,
+          "paper": "winwood2015",
+          "why": "Triple extension then a push-over: estimate scaled against stone loading; no growth or muscle-level EMG data."
+        },
+        {
+          "muscle": "triceps",
+          "from": 0.5,
+          "to": 0.2,
+          "paper": "winwood2015",
+          "why": "Triple extension then a push-over: estimate scaled against stone loading; no growth or muscle-level EMG data."
+        }
+      ],
+      "note": "Hip-and-knee drive followed by a push. No study has measured growth from flips, so it counts as under half a set for each muscle involved.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:power-stairs",
+      "applies_to": [
+        "Power Stairs"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No training or growth study of power stairs found."
+      },
+      "emg": {
+        "status": "none",
+        "papers": [],
+        "summary": "No EMG study of power stairs found."
+      },
+      "searches": [
+        "(strongman[tiab] OR \"tire flip\"[tiab] OR \"atlas stone\"[tiab] OR \"stone lift\"[tiab] OR \"keg\"[tiab] OR \"sandbag\"[tiab] OR \"yoke\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR \"muscle activ*\"[tiab])",
+        "(strongman[tiab] OR \"strongman implement*\"[tiab] OR \"tire flip*\"[tiab]) AND (training[tiab])",
+        "(\"Conan\" OR \"power stairs\"[tiab] OR \"stair carry\"[tiab] OR \"sandbag\"[tiab] OR \"keg\"[tiab]) AND (strength[tiab] OR training[tiab] OR exercise[tiab]) AND (muscle[tiab])"
+      ],
+      "credits": {
+        "glutes": 0.45,
+        "quadriceps": 0.4,
+        "lower back": 0.35,
+        "hamstrings": 0.25,
+        "traps": 0.25,
+        "forearms": 0.3,
+        "adductors": 0.15,
+        "calves": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "adductors",
+          "from": 0.5,
+          "to": 0.15,
+          "paper": null,
+          "why": "Estimate: each step is a short pull plus step-up of a heavy implement."
+        },
+        {
+          "muscle": "calves",
+          "from": 0.5,
+          "to": 0.1,
+          "paper": null,
+          "why": "Estimate: each step is a short pull plus step-up of a heavy implement."
+        },
+        {
+          "muscle": "forearms",
+          "from": null,
+          "to": 0.3,
+          "paper": null,
+          "why": "Estimate: each step is a short pull plus step-up of a heavy implement."
+        },
+        {
+          "muscle": "front delt",
+          "from": 0.5,
+          "to": 0,
+          "paper": null,
+          "why": "Estimate: each step is a short pull plus step-up of a heavy implement."
+        },
+        {
+          "muscle": "glutes",
+          "from": 0.5,
+          "to": 0.45,
+          "paper": null,
+          "why": "Estimate: each step is a short pull plus step-up of a heavy implement."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": 1.0,
+          "to": 0.25,
+          "paper": null,
+          "why": "Estimate: each step is a short pull plus step-up of a heavy implement."
+        },
+        {
+          "muscle": "lower back",
+          "from": 0.5,
+          "to": 0.35,
+          "paper": null,
+          "why": "Estimate: each step is a short pull plus step-up of a heavy implement."
+        },
+        {
+          "muscle": "quadriceps",
+          "from": 0.5,
+          "to": 0.4,
+          "paper": null,
+          "why": "Estimate: each step is a short pull plus step-up of a heavy implement."
+        },
+        {
+          "muscle": "traps",
+          "from": 0.5,
+          "to": 0.25,
+          "paper": null,
+          "why": "Estimate: each step is a short pull plus step-up of a heavy implement."
+        }
+      ],
+      "note": "Each step is a short heavy pull plus a step-up. No studies exist, so this is an estimate.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:front-hold-carry",
+      "applies_to": [
+        "Conan's Wheel"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No growth study of Conan's wheel or front-hold carries found."
+      },
+      "emg": {
+        "status": "analog",
+        "papers": [
+          "mcgill2009"
+        ],
+        "summary": "McGill 2009 recorded trunk/hip EMG in carries (keg walk, yoke, farmer's): carries demand heavy torso co-contraction; Conan's wheel itself was not studied."
+      },
+      "searches": [
+        "(strongman[tiab] OR \"tire flip\"[tiab] OR \"atlas stone\"[tiab] OR \"stone lift\"[tiab] OR \"keg\"[tiab] OR \"sandbag\"[tiab] OR \"yoke\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR \"muscle activ*\"[tiab])",
+        "(strongman[tiab] OR \"strongman implement*\"[tiab] OR \"tire flip*\"[tiab]) AND (training[tiab])",
+        "(\"Conan\" OR \"power stairs\"[tiab] OR \"stair carry\"[tiab] OR \"sandbag\"[tiab] OR \"keg\"[tiab]) AND (strength[tiab] OR training[tiab] OR exercise[tiab]) AND (muscle[tiab])"
+      ],
+      "credits": {
+        "lower back": 0.35,
+        "abdominals": 0.3,
+        "biceps": 0.3,
+        "middle back": 0.25,
+        "quadriceps": 0.2,
+        "glutes": 0.2,
+        "traps": 0.2,
+        "forearms": 0.2,
+        "calves": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "abdominals",
+          "from": 0.5,
+          "to": 0.3,
+          "paper": "mcgill2009",
+          "why": "Estimate by analogy to the carry events in McGill 2009 and the library's loaded-carry profile; the arm hold loads the elbow flexors isometrically."
+        },
+        {
+          "muscle": "biceps",
+          "from": 0.5,
+          "to": 0.3,
+          "paper": "mcgill2009",
+          "why": "Estimate by analogy to the carry events in McGill 2009 and the library's loaded-carry profile; the arm hold loads the elbow flexors isometrically."
+        },
+        {
+          "muscle": "calves",
+          "from": 0.5,
+          "to": 0.1,
+          "paper": "mcgill2009",
+          "why": "Estimate by analogy to the carry events in McGill 2009 and the library's loaded-carry profile; the arm hold loads the elbow flexors isometrically."
+        },
+        {
+          "muscle": "forearms",
+          "from": 0.5,
+          "to": 0.2,
+          "paper": "mcgill2009",
+          "why": "Estimate by analogy to the carry events in McGill 2009 and the library's loaded-carry profile; the arm hold loads the elbow flexors isometrically."
+        },
+        {
+          "muscle": "front delt",
+          "from": 0.5,
+          "to": 0,
+          "paper": "mcgill2009",
+          "why": "Estimate by analogy to the carry events in McGill 2009 and the library's loaded-carry profile; the arm hold loads the elbow flexors isometrically."
+        },
+        {
+          "muscle": "glutes",
+          "from": null,
+          "to": 0.2,
+          "paper": "mcgill2009",
+          "why": "Estimate by analogy to the carry events in McGill 2009 and the library's loaded-carry profile; the arm hold loads the elbow flexors isometrically."
+        },
+        {
+          "muscle": "lower back",
+          "from": 0.5,
+          "to": 0.35,
+          "paper": "mcgill2009",
+          "why": "Estimate by analogy to the carry events in McGill 2009 and the library's loaded-carry profile; the arm hold loads the elbow flexors isometrically."
+        },
+        {
+          "muscle": "middle back",
+          "from": null,
+          "to": 0.25,
+          "paper": "mcgill2009",
+          "why": "Estimate by analogy to the carry events in McGill 2009 and the library's loaded-carry profile; the arm hold loads the elbow flexors isometrically."
+        },
+        {
+          "muscle": "quadriceps",
+          "from": 1.0,
+          "to": 0.2,
+          "paper": "mcgill2009",
+          "why": "Estimate by analogy to the carry events in McGill 2009 and the library's loaded-carry profile; the arm hold loads the elbow flexors isometrically."
+        },
+        {
+          "muscle": "traps",
+          "from": 0.5,
+          "to": 0.2,
+          "paper": "mcgill2009",
+          "why": "Estimate by analogy to the carry events in McGill 2009 and the library's loaded-carry profile; the arm hold loads the elbow flexors isometrically."
+        }
+      ],
+      "note": "A front-hold carry. Carries load the trunk hard (McGill 2009) but grow little, so every credit here is low.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:sled-push",
+      "applies_to": [
+        "Sled Push"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [
+          "schoenfeld2017b",
+          "dasilva2025"
+        ],
+        "measured": [],
+        "summary": "No sled push/drag study measured muscle size (Grazioli 2023 measured leg lean mass but the result is not in the abstract); concentric-only work grows muscle comparably to eccentric in meta-analyses, so the missing eccentric is not itself a reason to discount."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "maddigan2014"
+        ],
+        "summary": "A maximal sled push matched a 10RM squat for rectus femoris, biceps femoris and deep-abdominal EMG, with 61.2% more gastrocnemius and 74.5% less erector activity."
+      },
+      "searches": [
+        "(sled[tiab] OR sledge[tiab] OR \"resisted sprint*\"[tiab]) AND (push*[tiab] OR drag*[tiab] OR tow*[tiab] OR pull*[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR \"muscle activ*\"[tiab])",
+        "(sled[tiab] OR \"resisted sprint*\"[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional\"[tiab] OR architecture[tiab] OR ultrasound[tiab] OR \"lean mass\"[tiab])",
+        "(\"sled push*\"[tiab] OR \"sled pull*\"[tiab] OR \"sled tow*\"[tiab] OR \"backward sled\"[tiab] OR \"sled drag*\"[tiab] OR \"prowler\"[tiab])",
+        "(\"resisted sprint*\"[tiab] OR \"sled\"[tiab] OR \"sprint training\"[tiab]) AND (\"muscle thickness\"[tiab] OR \"muscle volume\"[tiab] OR \"cross-sectional area\"[tiab] OR MRI[tiab]) AND (weeks[tiab])",
+        "Europe PMC: \"sled push\" / \"backward sled\" OR \"sled drag\" (timed out)"
+      ],
+      "credits": {
+        "quadriceps": 0.5,
+        "glutes": 0.4,
+        "calves": 0.35,
+        "hamstrings": 0.1,
+        "abdominals": 0.1,
+        "front delt": 0.1,
+        "triceps": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "abdominals",
+          "from": null,
+          "to": 0.1,
+          "paper": "schoenfeld2017b",
+          "why": "Quad EMG matched a 10RM squat (Maddigan 2014) and concentric-only work is not a weaker stimulus per se (Schoenfeld 2017, da Silva 2025); halved for short partial-range steps and no growth data."
+        },
+        {
+          "muscle": "calves",
+          "from": 0.5,
+          "to": 0.35,
+          "paper": "maddigan2014",
+          "why": "Gastrocnemius EMG 61.2% higher than in the squat (Maddigan 2014)."
+        },
+        {
+          "muscle": "chest",
+          "from": 0.5,
+          "to": 0,
+          "paper": "schoenfeld2017b",
+          "why": "Arms only brace against the handles."
+        },
+        {
+          "muscle": "front delt",
+          "from": null,
+          "to": 0.1,
+          "paper": "schoenfeld2017b",
+          "why": "Quad EMG matched a 10RM squat (Maddigan 2014) and concentric-only work is not a weaker stimulus per se (Schoenfeld 2017, da Silva 2025); halved for short partial-range steps and no growth data."
+        },
+        {
+          "muscle": "glutes",
+          "from": 0.5,
+          "to": 0.4,
+          "paper": "schoenfeld2017b",
+          "why": "Quad EMG matched a 10RM squat (Maddigan 2014) and concentric-only work is not a weaker stimulus per se (Schoenfeld 2017, da Silva 2025); halved for short partial-range steps and no growth data."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": 0.5,
+          "to": 0.1,
+          "paper": "maddigan2014",
+          "why": "Biceps femoris EMG similar to a squat (Maddigan 2014), and squats do not grow hamstrings (kubo2019): 0.1."
+        },
+        {
+          "muscle": "quadriceps",
+          "from": 1.0,
+          "to": 0.5,
+          "paper": "maddigan2014",
+          "why": "Quad EMG similar to a 10RM squat (Maddigan 2014); no growth data and partial knee range, so 0.5 rather than the squat's 1.0."
+        },
+        {
+          "muscle": "triceps",
+          "from": 0.5,
+          "to": 0.1,
+          "paper": "schoenfeld2017b",
+          "why": "Arms only brace against the handles."
+        }
+      ],
+      "note": "Quad EMG matches a hard squat set (Maddigan 2014), but no study has measured growth from sled pushes and the steps are short, so it counts as about half a quad set.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:sled-drag-forward",
+      "applies_to": [
+        "Sled Drag - Harness"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [
+          "schoenfeld2017b",
+          "dasilva2025"
+        ],
+        "measured": [],
+        "summary": "No sled push/drag study measured muscle size (Grazioli 2023 measured leg lean mass but the result is not in the abstract); concentric-only work grows muscle comparably to eccentric in meta-analyses, so the missing eccentric is not itself a reason to discount."
+      },
+      "emg": {
+        "status": "analog",
+        "papers": [
+          "macchi2025"
+        ],
+        "summary": "Resisted sprinting (sled-like loads up to 75% body mass) shifts EMG from hamstrings to quadriceps as resistance rises; walking harness drags themselves not studied."
+      },
+      "searches": [
+        "(sled[tiab] OR sledge[tiab] OR \"resisted sprint*\"[tiab]) AND (push*[tiab] OR drag*[tiab] OR tow*[tiab] OR pull*[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR \"muscle activ*\"[tiab])",
+        "(sled[tiab] OR \"resisted sprint*\"[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional\"[tiab] OR architecture[tiab] OR ultrasound[tiab] OR \"lean mass\"[tiab])",
+        "(\"sled push*\"[tiab] OR \"sled pull*\"[tiab] OR \"sled tow*\"[tiab] OR \"backward sled\"[tiab] OR \"sled drag*\"[tiab] OR \"prowler\"[tiab])",
+        "(\"resisted sprint*\"[tiab] OR \"sled\"[tiab] OR \"sprint training\"[tiab]) AND (\"muscle thickness\"[tiab] OR \"muscle volume\"[tiab] OR \"cross-sectional area\"[tiab] OR MRI[tiab]) AND (weeks[tiab])",
+        "Europe PMC: \"sled push\" / \"backward sled\" OR \"sled drag\" (timed out)"
+      ],
+      "credits": {
+        "quadriceps": 0.35,
+        "glutes": 0.35,
+        "calves": 0.3,
+        "hamstrings": 0.15
+      },
+      "changes": [
+        {
+          "muscle": "calves",
+          "from": 0.5,
+          "to": 0.3,
+          "paper": "schoenfeld2017b",
+          "why": "Analogy to resisted sprinting (Macchi 2025): heavier sleds load the quadriceps more and the hamstrings less. No growth data."
+        },
+        {
+          "muscle": "glutes",
+          "from": 0.5,
+          "to": 0.35,
+          "paper": "schoenfeld2017b",
+          "why": "Analogy to resisted sprinting (Macchi 2025): heavier sleds load the quadriceps more and the hamstrings less. No growth data."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": 0.5,
+          "to": 0.15,
+          "paper": "macchi2025",
+          "why": "Heavier resistance lowers hamstring EMG (Macchi 2025)."
+        },
+        {
+          "muscle": "quadriceps",
+          "from": 1.0,
+          "to": 0.35,
+          "paper": "macchi2025",
+          "why": "Heavier resistance raises quadriceps EMG (Macchi 2025) but no growth data; conditioning walk."
+        }
+      ],
+      "note": "Forward harness drag: a conditioning walk. Heavier sleds shift work to the quads (Macchi 2025); no growth data, so credits stay low.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:sled-drag-backward",
+      "applies_to": [
+        "Backward Drag"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [
+          "schoenfeld2017b",
+          "dasilva2025"
+        ],
+        "measured": [],
+        "summary": "No sled push/drag study measured muscle size (Grazioli 2023 measured leg lean mass but the result is not in the abstract); concentric-only work grows muscle comparably to eccentric in meta-analyses, so the missing eccentric is not itself a reason to discount."
+      },
+      "emg": {
+        "status": "none",
+        "papers": [],
+        "summary": "No EMG study of backward sled dragging found (Monaghan 2020 studied sprint potentiation only)."
+      },
+      "searches": [
+        "(sled[tiab] OR sledge[tiab] OR \"resisted sprint*\"[tiab]) AND (push*[tiab] OR drag*[tiab] OR tow*[tiab] OR pull*[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR \"muscle activ*\"[tiab])",
+        "(sled[tiab] OR \"resisted sprint*\"[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional\"[tiab] OR architecture[tiab] OR ultrasound[tiab] OR \"lean mass\"[tiab])",
+        "(\"sled push*\"[tiab] OR \"sled pull*\"[tiab] OR \"sled tow*\"[tiab] OR \"backward sled\"[tiab] OR \"sled drag*\"[tiab] OR \"prowler\"[tiab])",
+        "(\"resisted sprint*\"[tiab] OR \"sled\"[tiab] OR \"sprint training\"[tiab]) AND (\"muscle thickness\"[tiab] OR \"muscle volume\"[tiab] OR \"cross-sectional area\"[tiab] OR MRI[tiab]) AND (weeks[tiab])",
+        "Europe PMC: \"sled push\" / \"backward sled\" OR \"sled drag\" (timed out)"
+      ],
+      "credits": {
+        "quadriceps": 0.55,
+        "calves": 0.2,
+        "forearms": 0.15,
+        "glutes": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "calves",
+          "from": 0.5,
+          "to": 0.2,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: walking backward each step is a knee extension against the sled, close to concentric-only quad work."
+        },
+        {
+          "muscle": "forearms",
+          "from": 0.5,
+          "to": 0.15,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: walking backward each step is a knee extension against the sled, close to concentric-only quad work."
+        },
+        {
+          "muscle": "glutes",
+          "from": 0.5,
+          "to": 0.1,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: walking backward each step is a knee extension against the sled, close to concentric-only quad work."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": 0.5,
+          "to": 0,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: walking backward each step is a knee extension against the sled, close to concentric-only quad work."
+        },
+        {
+          "muscle": "lower back",
+          "from": 0.5,
+          "to": 0,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: walking backward each step is a knee extension against the sled, close to concentric-only quad work."
+        },
+        {
+          "muscle": "quadriceps",
+          "from": 1.0,
+          "to": 0.55,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: walking backward each step is a knee extension against the sled, close to concentric-only quad work."
+        }
+      ],
+      "note": "Walking backward makes each step a knee extension, so this is a quad exercise. No studies exist; credits are an estimate.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:sled-bear-crawl",
+      "applies_to": [
+        "Bear Crawl Sled Drags"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [
+          "schoenfeld2017b",
+          "dasilva2025"
+        ],
+        "measured": [],
+        "summary": "No sled push/drag study measured muscle size (Grazioli 2023 measured leg lean mass but the result is not in the abstract); concentric-only work grows muscle comparably to eccentric in meta-analyses, so the missing eccentric is not itself a reason to discount."
+      },
+      "emg": {
+        "status": "none",
+        "papers": [],
+        "summary": "No EMG study of sled bear crawls found."
+      },
+      "searches": [
+        "(sled[tiab] OR sledge[tiab] OR \"resisted sprint*\"[tiab]) AND (push*[tiab] OR drag*[tiab] OR tow*[tiab] OR pull*[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR \"muscle activ*\"[tiab])",
+        "(sled[tiab] OR \"resisted sprint*\"[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional\"[tiab] OR architecture[tiab] OR ultrasound[tiab] OR \"lean mass\"[tiab])",
+        "(\"sled push*\"[tiab] OR \"sled pull*\"[tiab] OR \"sled tow*\"[tiab] OR \"backward sled\"[tiab] OR \"sled drag*\"[tiab] OR \"prowler\"[tiab])",
+        "(\"resisted sprint*\"[tiab] OR \"sled\"[tiab] OR \"sprint training\"[tiab]) AND (\"muscle thickness\"[tiab] OR \"muscle volume\"[tiab] OR \"cross-sectional area\"[tiab] OR MRI[tiab]) AND (weeks[tiab])",
+        "Europe PMC: \"sled push\" / \"backward sled\" OR \"sled drag\" (timed out)"
+      ],
+      "credits": {
+        "quadriceps": 0.3,
+        "front delt": 0.3,
+        "abdominals": 0.25,
+        "glutes": 0.2,
+        "triceps": 0.15,
+        "chest": 0.1,
+        "calves": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "abdominals",
+          "from": null,
+          "to": 0.25,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: crawling loads the shoulders and trunk as much as the legs."
+        },
+        {
+          "muscle": "calves",
+          "from": 0.5,
+          "to": 0.1,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: crawling loads the shoulders and trunk as much as the legs."
+        },
+        {
+          "muscle": "chest",
+          "from": null,
+          "to": 0.1,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: crawling loads the shoulders and trunk as much as the legs."
+        },
+        {
+          "muscle": "front delt",
+          "from": null,
+          "to": 0.3,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: crawling loads the shoulders and trunk as much as the legs."
+        },
+        {
+          "muscle": "glutes",
+          "from": 0.5,
+          "to": 0.2,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: crawling loads the shoulders and trunk as much as the legs."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": 0.5,
+          "to": 0,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: crawling loads the shoulders and trunk as much as the legs."
+        },
+        {
+          "muscle": "quadriceps",
+          "from": 1.0,
+          "to": 0.3,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: crawling loads the shoulders and trunk as much as the legs."
+        },
+        {
+          "muscle": "triceps",
+          "from": null,
+          "to": 0.15,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: crawling loads the shoulders and trunk as much as the legs."
+        }
+      ],
+      "note": "Crawling under load works the shoulders and trunk as much as the legs. No studies exist; credits are an estimate.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:sled-drag-press",
+      "applies_to": [
+        "Forward Drag with Press"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [
+          "schoenfeld2017b",
+          "dasilva2025"
+        ],
+        "measured": [],
+        "summary": "No sled push/drag study measured muscle size (Grazioli 2023 measured leg lean mass but the result is not in the abstract); concentric-only work grows muscle comparably to eccentric in meta-analyses, so the missing eccentric is not itself a reason to discount."
+      },
+      "emg": {
+        "status": "none",
+        "papers": [],
+        "summary": "No EMG study of sled drag-and-press found."
+      },
+      "searches": [
+        "(sled[tiab] OR sledge[tiab] OR \"resisted sprint*\"[tiab]) AND (push*[tiab] OR drag*[tiab] OR tow*[tiab] OR pull*[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR \"muscle activ*\"[tiab])",
+        "(sled[tiab] OR \"resisted sprint*\"[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional\"[tiab] OR architecture[tiab] OR ultrasound[tiab] OR \"lean mass\"[tiab])",
+        "(\"sled push*\"[tiab] OR \"sled pull*\"[tiab] OR \"sled tow*\"[tiab] OR \"backward sled\"[tiab] OR \"sled drag*\"[tiab] OR \"prowler\"[tiab])",
+        "(\"resisted sprint*\"[tiab] OR \"sled\"[tiab] OR \"sprint training\"[tiab]) AND (\"muscle thickness\"[tiab] OR \"muscle volume\"[tiab] OR \"cross-sectional area\"[tiab] OR MRI[tiab]) AND (weeks[tiab])",
+        "Europe PMC: \"sled push\" / \"backward sled\" OR \"sled drag\" (timed out)"
+      ],
+      "credits": {
+        "chest": 0.3,
+        "front delt": 0.3,
+        "triceps": 0.25,
+        "quadriceps": 0.25,
+        "glutes": 0.2,
+        "calves": 0.2
+      },
+      "changes": [
+        {
+          "muscle": "calves",
+          "from": 0.5,
+          "to": 0.2,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: a light standing strap press with forward walking; neither part is heavy enough to count as a full set."
+        },
+        {
+          "muscle": "chest",
+          "from": 1.0,
+          "to": 0.3,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: a light standing strap press with forward walking; neither part is heavy enough to count as a full set."
+        },
+        {
+          "muscle": "front delt",
+          "from": 0.5,
+          "to": 0.3,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: a light standing strap press with forward walking; neither part is heavy enough to count as a full set."
+        },
+        {
+          "muscle": "glutes",
+          "from": 0.5,
+          "to": 0.2,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: a light standing strap press with forward walking; neither part is heavy enough to count as a full set."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": 0.5,
+          "to": 0,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: a light standing strap press with forward walking; neither part is heavy enough to count as a full set."
+        },
+        {
+          "muscle": "quadriceps",
+          "from": 0.5,
+          "to": 0.25,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: a light standing strap press with forward walking; neither part is heavy enough to count as a full set."
+        },
+        {
+          "muscle": "triceps",
+          "from": 0.5,
+          "to": 0.25,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: a light standing strap press with forward walking; neither part is heavy enough to count as a full set."
+        }
+      ],
+      "note": "A light standing press plus a forward walk. No studies exist; neither the press nor the walk is heavy enough to count as a full set.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:sled-overhead-walk",
+      "applies_to": [
+        "Sled Overhead Backward Walk"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [
+          "schoenfeld2017b",
+          "dasilva2025"
+        ],
+        "measured": [],
+        "summary": "No sled push/drag study measured muscle size (Grazioli 2023 measured leg lean mass but the result is not in the abstract); concentric-only work grows muscle comparably to eccentric in meta-analyses, so the missing eccentric is not itself a reason to discount."
+      },
+      "emg": {
+        "status": "none",
+        "papers": [],
+        "summary": "No EMG study of overhead sled walks found."
+      },
+      "searches": [
+        "(sled[tiab] OR sledge[tiab] OR \"resisted sprint*\"[tiab]) AND (push*[tiab] OR drag*[tiab] OR tow*[tiab] OR pull*[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR \"muscle activ*\"[tiab])",
+        "(sled[tiab] OR \"resisted sprint*\"[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional\"[tiab] OR architecture[tiab] OR ultrasound[tiab] OR \"lean mass\"[tiab])",
+        "(\"sled push*\"[tiab] OR \"sled pull*\"[tiab] OR \"sled tow*\"[tiab] OR \"backward sled\"[tiab] OR \"sled drag*\"[tiab] OR \"prowler\"[tiab])",
+        "(\"resisted sprint*\"[tiab] OR \"sled\"[tiab] OR \"sprint training\"[tiab]) AND (\"muscle thickness\"[tiab] OR \"muscle volume\"[tiab] OR \"cross-sectional area\"[tiab] OR MRI[tiab]) AND (weeks[tiab])",
+        "Europe PMC: \"sled push\" / \"backward sled\" OR \"sled drag\" (timed out)"
+      ],
+      "credits": {
+        "quadriceps": 0.4,
+        "front delt": 0.3,
+        "side delt": 0.15,
+        "traps": 0.2,
+        "middle back": 0.2,
+        "calves": 0.15
+      },
+      "changes": [
+        {
+          "muscle": "calves",
+          "from": 0.5,
+          "to": 0.15,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: backward walking loads the quads; the overhead arms hold isometrically against the straps."
+        },
+        {
+          "muscle": "front delt",
+          "from": 1.0,
+          "to": 0.3,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: backward walking loads the quads; the overhead arms hold isometrically against the straps."
+        },
+        {
+          "muscle": "middle back",
+          "from": 0.5,
+          "to": 0.2,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: backward walking loads the quads; the overhead arms hold isometrically against the straps."
+        },
+        {
+          "muscle": "quadriceps",
+          "from": 0.5,
+          "to": 0.4,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: backward walking loads the quads; the overhead arms hold isometrically against the straps."
+        },
+        {
+          "muscle": "side delt",
+          "from": 0.5,
+          "to": 0.15,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: backward walking loads the quads; the overhead arms hold isometrically against the straps."
+        },
+        {
+          "muscle": "traps",
+          "from": null,
+          "to": 0.2,
+          "paper": "schoenfeld2017b",
+          "why": "Estimate: backward walking loads the quads; the overhead arms hold isometrically against the straps."
+        }
+      ],
+      "note": "Backward walking works the quads while the arms hold the straps overhead. No studies exist; credits are an estimate.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:sledgehammer",
+      "applies_to": [
+        "Sledgehammer Swings"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No training study of sledgehammer strikes found."
+      },
+      "emg": {
+        "status": "none",
+        "papers": [],
+        "summary": "No EMG study of sledgehammer strikes found (only a kinematics study in wheelchair athletes)."
+      },
+      "searches": [
+        "(sledgehammer[tiab] OR \"sledge hammer\"[tiab] OR \"tire strike*\"[tiab] OR \"tyre strik*\"[tiab])",
+        "(hammer[tiab] AND (tire[tiab] OR tyre[tiab] OR swing*[tiab]) AND (exercise[tiab] OR training[tiab]) AND (EMG[tiab] OR electromyograph*[tiab] OR \"muscle activ*\"[tiab]))"
+      ],
+      "credits": {
+        "abdominals": 0.3,
+        "forearms": 0.3,
+        "lats": 0.25,
+        "lower back": 0.2,
+        "front delt": 0.2,
+        "triceps": 0.15,
+        "middle back": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "abdominals",
+          "from": 1.0,
+          "to": 0.3,
+          "paper": null,
+          "why": "Estimate: a light ballistic overhead-to-floor strike; the trunk flexes and rotates and the lats pull the hammer down."
+        },
+        {
+          "muscle": "calves",
+          "from": 0.5,
+          "to": 0,
+          "paper": null,
+          "why": "Estimate: a light ballistic overhead-to-floor strike; the trunk flexes and rotates and the lats pull the hammer down."
+        },
+        {
+          "muscle": "forearms",
+          "from": 0.5,
+          "to": 0.3,
+          "paper": null,
+          "why": "Estimate: a light ballistic overhead-to-floor strike; the trunk flexes and rotates and the lats pull the hammer down."
+        },
+        {
+          "muscle": "front delt",
+          "from": 0.5,
+          "to": 0.2,
+          "paper": null,
+          "why": "Estimate: a light ballistic overhead-to-floor strike; the trunk flexes and rotates and the lats pull the hammer down."
+        },
+        {
+          "muscle": "lats",
+          "from": 0.5,
+          "to": 0.25,
+          "paper": null,
+          "why": "Estimate: a light ballistic overhead-to-floor strike; the trunk flexes and rotates and the lats pull the hammer down."
+        },
+        {
+          "muscle": "lower back",
+          "from": null,
+          "to": 0.2,
+          "paper": null,
+          "why": "Estimate: a light ballistic overhead-to-floor strike; the trunk flexes and rotates and the lats pull the hammer down."
+        },
+        {
+          "muscle": "middle back",
+          "from": 0.5,
+          "to": 0.1,
+          "paper": null,
+          "why": "Estimate: a light ballistic overhead-to-floor strike; the trunk flexes and rotates and the lats pull the hammer down."
+        },
+        {
+          "muscle": "triceps",
+          "from": null,
+          "to": 0.15,
+          "paper": null,
+          "why": "Estimate: a light ballistic overhead-to-floor strike; the trunk flexes and rotates and the lats pull the hammer down."
+        }
+      ],
+      "note": "A light, fast conditioning strike. No studies exist; all credits are low estimates.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:battle-rope",
+      "applies_to": [
+        "Battling Ropes"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [
+          "cao2026"
+        ],
+        "measured": [],
+        "summary": "Battle-rope training studies (meta-analysis of 21) measured power, grip and endurance, not muscle size."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "calatayud2015"
+        ],
+        "summary": "Waves drove anterior deltoid, external oblique and lumbar erectors to 51-73% MVIC; gluteus medius only 14-18%."
+      },
+      "searches": [
+        "(\"battle rope*\"[tiab] OR \"battling rope*\"[tiab])"
+      ],
+      "credits": {
+        "front delt": 0.35,
+        "abdominals": 0.2,
+        "forearms": 0.2,
+        "lower back": 0.15,
+        "side delt": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "abdominals",
+          "from": null,
+          "to": 0.2,
+          "paper": "cao2026",
+          "why": "Front delt, obliques and erectors reach 51-73% MVIC (Calatayud 2015), but it is light interval conditioning with no growth data."
+        },
+        {
+          "muscle": "chest",
+          "from": 0.5,
+          "to": 0,
+          "paper": "calatayud2015",
+          "why": "Not measured; the arm action is shoulder flexion/extension, not horizontal adduction."
+        },
+        {
+          "muscle": "forearms",
+          "from": 0.5,
+          "to": 0.2,
+          "paper": "cao2026",
+          "why": "Front delt, obliques and erectors reach 51-73% MVIC (Calatayud 2015), but it is light interval conditioning with no growth data."
+        },
+        {
+          "muscle": "front delt",
+          "from": 1.0,
+          "to": 0.35,
+          "paper": "calatayud2015",
+          "why": "Anterior deltoid moderate-to-high EMG (Calatayud 2015) but light-load conditioning, no growth data."
+        },
+        {
+          "muscle": "lower back",
+          "from": null,
+          "to": 0.15,
+          "paper": "cao2026",
+          "why": "Front delt, obliques and erectors reach 51-73% MVIC (Calatayud 2015), but it is light interval conditioning with no growth data."
+        },
+        {
+          "muscle": "side delt",
+          "from": null,
+          "to": 0.1,
+          "paper": "cao2026",
+          "why": "Front delt, obliques and erectors reach 51-73% MVIC (Calatayud 2015), but it is light interval conditioning with no growth data."
+        }
+      ],
+      "note": "Interval conditioning. Front delts and trunk reach moderate-to-high EMG (Calatayud 2015), but training studies measured fitness, not muscle size.",
+      "confidence": "low"
+    }
+  ],
+  "unresolved": [
+    "Grazioli 2023 (PMID 33009351, 10.1519/JSC.0000000000003813) measured DXA lower-limb lean mass after 11 wk of heavy sled sprinting, but the abstract does not report the result; full text not accessible (Europe PMC timed out). It may be the only sled growth data.",
+    "Geisler 2023 (PMC10690512) and McGill 2009: %MVIC values per muscle are in the Results, not the abstract; full text unavailable, so only directions are used.",
+    "Van Gelder 2015 (PMID 26618061; kettlebell swing glute max 75%, glute med 55%, biceps femoris 79% of peak MVIC) and Calatayud 2015 clean-and-jerk with sandbags (PMID 26618060) have no DOI in PubMed and were not cited.",
+    "Europe PMC searches timed out repeatedly, so journals PubMed does not index (e.g., strongman/kettlebell work in IJSPT or non-indexed journals) were not covered.",
+    "Credits for power stairs, Conan's wheel, sled bear crawl, sled drag-and-press, overhead sled walk, backward drag and sledgehammer strikes are pure estimates; no study of these movements exists in PubMed."
+  ]
+}

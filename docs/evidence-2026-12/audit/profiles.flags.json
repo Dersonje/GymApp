@@ -1,0 +1,570 @@
+[
+ {
+  "profile": "curl",
+  "type": "NOTE",
+  "severity": "high",
+  "problem": "Note quotes 'incline vs preacher +17.6% vs +19.2%' as if comparing the two curls; neither number pair appears in the finding.",
+  "evidence": "Kobayashi: brachioradialis +13.5% (incline) / +17.6% (preacher); biceps +22.1%/+18.9%; brachialis +17.1%/+21.1%. No 19.2% anywhere.",
+  "fix": "Rewrite with figures from the finding, e.g. biceps +22.1% incline vs +18.9% preacher, brachialis +17.1% vs +21.1%."
+ },
+ {
+  "profile": "triceps-pushdown",
+  "type": "NOTE",
+  "severity": "medium",
+  "problem": "Note states a +13.9% triceps gain from the pushdown-type trial; that number is not in the cited finding.",
+  "evidence": "Maeo 2023 finding gives only 'overhead ~1.4x the arm-at-side work (long head +28.5% vs +19.6%)'.",
+  "fix": "Drop +13.9% or put it in the finding; say the arm-at-side work grew about 0.7x as much as overhead."
+ },
+ {
+  "profile": "chin-up",
+  "type": "STATUS",
+  "severity": "medium",
+  "problem": "Growth marked direct (measured=biceps) but both growth papers are lat pulldown studies, not chin-ups.",
+  "evidence": "Gentil2015 and Li2025 both: 'lat pulldowns alone ...' / 'lat pull-down-only training'.",
+  "fix": "Change growth to analog and name the pulldown studies in the note."
+ },
+ {
+  "profile": "hip-abduction",
+  "type": "CREDITS",
+  "severity": "medium",
+  "problem": "Abductors stay at 1.0 although the only growth study measured glute med/min growing just 2% (glute max grew more, 5%).",
+  "evidence": "Attarieh2026: 'glute max CSA +9% vs +5% for hip abduction, while glute med + min grew only 2%'.",
+  "fix": "Treat as a weak stimulus for the abductors (about 0.5-0.6), as for the seated calf raise, or explain why 1.0 is kept. Same issue for standing-hip-abduction-bw (0.75)."
+ },
+ {
+  "profile": "hip-abduction",
+  "type": "NOTE",
+  "severity": "medium",
+  "problem": "Note says abduction training grew glute med/min and 'the upper glute max'; the finding shows only 2% for med/min and says nothing about the upper glute max.",
+  "evidence": "Attarieh2026 finding above.",
+  "fix": "Say glute med/min grew only about 2% and glute max about 5%."
+ },
+ {
+  "profile": "hip-thrust",
+  "type": "CREDITS",
+  "severity": "medium",
+  "problem": "Adductors credited 0.25 although the growth study found hip thrusts did not grow the adductors meaningfully (measured, no growth, so 0.15 or less).",
+  "evidence": "Plotkin2023: 'only the squat grew the quads and adductors meaningfully'.",
+  "fix": "Set adductors to 0.10-0.15."
+ },
+ {
+  "profile": "vertical-jump",
+  "type": "CREDITS",
+  "severity": "medium",
+  "problem": "Calves credited 0.2 although the calf growth studies measured no growth.",
+  "evidence": "Foure2011: plyometric training 'did not change triceps surae cross-sectional area'; Foure2012: 'did not change gastrocnemius muscle geometry'.",
+  "fix": "Cap calves at 0.15 (or 0.10), and reword the note: calf growth from jumps was null in the studies shown, not 'inconsistent'."
+ },
+ {
+  "profile": "hop",
+  "type": "CREDITS",
+  "severity": "medium",
+  "problem": "Calves credited 0.3 although both calf growth studies found no change in calf size.",
+  "evidence": "Foure2011/2012: no change in triceps surae CSA or gastrocnemius geometry after plyometric training.",
+  "fix": "Cap calves at 0.15."
+ },
+ {
+  "profile": "hop",
+  "type": "NOTE",
+  "severity": "medium",
+  "problem": "Note says hops are 'mostly ankle and calf work with a light quad stimulus' but the credits give quads (0.35) more than calves (0.3).",
+  "evidence": "credits quadriceps 0.35, calves 0.30.",
+  "fix": "Align note and credits (calves at or below 0.15 would also fix the growth conflict, so reword to 'a light calf and quad stimulus')."
+ },
+ {
+  "profile": "close-grip-press",
+  "type": "CREDITS",
+  "severity": "medium",
+  "problem": "Chest 0.85 and triceps 0.6 (vs bench 1.0 / 0.4) are not supported; the cited EMG found no difference between narrow and medium grips.",
+  "evidence": "Saeterbakken2017: narrow/medium/wide did not differ in pectoralis, deltoid or triceps; Tanimoto2023: pec-to-triceps ratio almost unchanged narrow vs wide.",
+  "fix": "Use bench-press credits (chest 1.0, triceps 0.4-0.45), or cite a close-grip study that shows more triceps."
+ },
+ {
+  "profile": "close-grip-press",
+  "type": "NOTE",
+  "severity": "medium",
+  "problem": "Note says narrowing barely changes activity, then says treat it as a bench with extra triceps; this contradicts itself and the 0.6 triceps credit. Growth is analog but the note never names the bench-press analog.",
+  "evidence": "Note: 'Narrowing the grip barely changes chest or triceps activity ... Treat it as a bench press with a little extra triceps.'",
+  "fix": "Make the note and credits agree and state the analog (bench press, Ogasawara 2013)."
+ },
+ {
+  "profile": "dead-hang",
+  "type": "NOTE",
+  "severity": "medium",
+  "problem": "Note says held grip grows the forearm 'less reliably than dynamic wrist work (Wong 2024)'; Wong only tested isometric handgrip and made no comparison with dynamic work.",
+  "evidence": "Wong2024: isometric handgrip only; only low-intensity BFR increased forearm thickness.",
+  "fix": "Remove the dynamic-work comparison or cite a study that makes it."
+ },
+ {
+  "profile": "dead-hang",
+  "type": "STATUS",
+  "severity": "low",
+  "problem": "EMG marked analog, but two cited papers recorded finger dead hangs, which is this movement.",
+  "evidence": "Exel2023 'finger dead hangs'; Ferrer-Uris2023 'maximal finger dead hangs'; Koukoubis 'simply hanging'.",
+  "fix": "EMG status direct."
+ },
+ {
+  "profile": "rollout",
+  "type": "NOTE",
+  "severity": "medium",
+  "problem": "Note says roll-outs were 'the only core training shown to thicken the rectus abdominis in athletes'; the crunch profile cites a curl-up programme that also grew it, and Takai's roll-out result is a wheeled-platform programme.",
+  "evidence": "Takai2017: 'wheeled-platform programme built from roll-outs'; Rutkowska2018: curl-ups grew rectus abdominis (non-athletes, no control).",
+  "fix": "Say 'a roll-out-based wheeled programme thickened the rectus abdominis in athletes, which plank work did not'."
+ },
+ {
+  "profile": "oblique",
+  "type": "NOTE",
+  "severity": "medium",
+  "problem": "Note claims side bends hit the obliques hard but the rectus abdominis little; no cited finding concerns rectus abdominis or side bends. The analog is never named.",
+  "evidence": "Only Kinney2020 (lateral plank / side-lying trunk raise, oblique EMG).",
+  "fix": "Name the analog (lateral plank and side-lying trunk raise) and drop the rectus claim or support it."
+ },
+ {
+  "profile": "oblique",
+  "type": "MEMBERS",
+  "severity": "low",
+  "problem": "Russian twists and heel touchers are rotation or crunch-type movements, not lateral flexion.",
+  "evidence": "Cable Russian Twists; Cable Stability Ball Russian Twist (trunk-rotation profile credits 0.6 abs).",
+  "fix": "Move the Russian twists to trunk-rotation."
+ },
+ {
+  "profile": "plank",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Note says plank programmes 'grew the deep obliques', citing Hoshikawa 2013; Hoshikawa found oblique and rectus growth no greater than controls.",
+  "evidence": "Hoshikawa2013: 'rectus abdominis and oblique CSA grew no more than in soccer-only controls'.",
+  "fix": "Cite Takai/Kong for the oblique gain and Hoshikawa only for the null."
+ },
+ {
+  "profile": "plank",
+  "type": "MEMBERS",
+  "severity": "low",
+  "problem": "Dead Bug and Crab Toe Touch are dynamic limb-movement drills, not plank holds.",
+  "evidence": "Member list: Dead Bug; Crab Toe Touch; Downward Facing Balance.",
+  "fix": "Move to a moving-plank or dead-bug profile."
+ },
+ {
+  "profile": "leg-press",
+  "type": "NOTE",
+  "severity": "medium",
+  "problem": "Note says the trial found leg press grew quads, glute max and adductor magnus 'about as well as a squat' and the hamstrings 'only slightly'; the finding compares with knee extensions, not squats, and gives no hamstring result.",
+  "evidence": "Kinoshita2026: vs knee extensions; glute max +15.4%, adductor magnus +6.2%, RF +1.1%; hamstrings not reported.",
+  "fix": "Remove the squat comparison and the hamstring statement, or cite a source for them. The hamstring 0.2 (above 0.15) has no measured-null basis; keep it only if growth is shown."
+ },
+ {
+  "profile": "push-up",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Note says 'close to failure ... as much as a bench press'; Kikuchi compared load-matched push-ups with light bench press, and Kotarsky found no growth in 4 weeks.",
+  "evidence": "Kikuchi2017: 'Load-matched push-ups grew ... just like light bench press'.",
+  "fix": "Say 'load-matched push-ups grew chest and triceps like light bench press'."
+ },
+ {
+  "profile": "strongman-load",
+  "type": "STATUS",
+  "severity": "medium",
+  "problem": "EMG marked direct but McGill 2009 as shown recorded carries and yoke walks only (torso and hip), not stone, keg or sandbag loading. Growth analog rests on a whole-body-mass result for strongman training in general.",
+  "evidence": "McGill2009: 'strongman events including the farmer's walk and super yoke'; Winwood2015: 'no individual muscle measured'.",
+  "fix": "EMG analog; growth none, or say the analog is generic strongman training."
+ },
+ {
+  "profile": "strongman-load",
+  "type": "NOTE",
+  "severity": "medium",
+  "problem": "Note says 'EMG shows hips then back drive it (McGill 2009)'; the finding gives no ranking and covers carries, not loading.",
+  "evidence": "McGill2009 finding text.",
+  "fix": "Remove the ranking or the citation."
+ },
+ {
+  "profile": "tire-flip",
+  "type": "STATUS",
+  "severity": "medium",
+  "problem": "EMG marked direct but the cited paper, as described, covers farmer's walk and yoke walk; growth is analog from a whole-body-mass study with no muscle measured.",
+  "evidence": "McGill2009 finding; Winwood2015: 'no individual muscle measured'.",
+  "fix": "EMG analog (or none) and growth none."
+ },
+ {
+  "profile": "chest-dip",
+  "type": "CREDITS",
+  "severity": "medium",
+  "problem": "Triceps 0.8 (bench anchor 0.4, growth-backed) and chest 0.9 rest on EMG alone; EMG should not push a helper this high.",
+  "evidence": "Only McKenzie2022 EMG (peak triceps 1.04 mV bar dip); status growth none.",
+  "fix": "Triceps about 0.5; chest about 0.9 only if justified as the primary muscle."
+ },
+ {
+  "profile": "overhead-press",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Note names no analog and says 'standing and dumbbell versions activate the delts more than seated barbell'; Saeterbakken found standing dumbbell highest, not seated barbell versus standing barbell.",
+  "evidence": "Saeterbakken2013: 'standing dumbbell pressing gave the highest deltoid activity; seated cut posterior deltoid ~25%'.",
+  "fix": "Reword to what the finding shows."
+ },
+ {
+  "profile": "lateral-raise",
+  "type": "MEMBERS",
+  "severity": "medium",
+  "problem": "'Bent Over Low-Pulley Side Lateral' is a bent-over rear-delt movement, not a standing/seated lateral raise.",
+  "evidence": "Profile credits side delt 1.0, rear delt 0.25; bent-over versions load the rear delt.",
+  "fix": "Move to rear-delt-raise."
+ },
+ {
+  "profile": "one-arm-row",
+  "type": "MEMBERS",
+  "severity": "low",
+  "problem": "Alternating Renegade Row is a plank row, a different movement.",
+  "evidence": "Member list.",
+  "fix": "Move to a plank-row profile or leave unprofiled."
+ },
+ {
+  "profile": "back-extension",
+  "type": "MEMBERS",
+  "severity": "medium",
+  "problem": "Reverse hyperextension variants are a different movement from the 45-degree back extension studied.",
+  "evidence": "Cuthbert2021 compares them: reverse hyper gave 34-70% higher peak EMG than the hyperextension.",
+  "fix": "Split reverse hyperextensions into their own profile."
+ },
+ {
+  "profile": "back-extension",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Note says 45-degree back extensions grew the hamstrings 'even more than Nordics'; the finding says only the biceps femoris long head grew more, and the Nordic favoured the semitendinosus.",
+  "evidence": "Bourne2017.",
+  "fix": "Say 'grew the biceps femoris long head more than Nordics did'."
+ },
+ {
+  "profile": "back-lever",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "No cited evidence ranks biceps and chest above lats; the note's description is unsupported.",
+  "evidence": "growth none, emg none; basis review has no EMG.",
+  "fix": "Say credits are estimates by analogy."
+ },
+ {
+  "profile": "med-ball-throw",
+  "type": "NOTE",
+  "severity": "medium",
+  "problem": "Note says backward and supine throws 'shift work to hips and abs'; no finding supports this and the credits give no hip credit.",
+  "evidence": "Cordasco1996 covers only a standing two-handed overhead throw.",
+  "fix": "Drop the claim or add credits and evidence."
+ },
+ {
+  "profile": "med-ball-throw",
+  "type": "MEMBERS",
+  "severity": "low",
+  "problem": "Backward Medicine Ball Throw and supine one-arm throws differ from a standing overhead throw.",
+  "evidence": "Member list.",
+  "fix": "Split or note."
+ },
+ {
+  "profile": "good-morning",
+  "type": "MEMBERS",
+  "severity": "low",
+  "problem": "Seated and machine good mornings are different (knee-flexed) movements from the standing hinge.",
+  "evidence": "Barbell Seated Good Morning; Machine Seated Good Morning; Seated Good Mornings.",
+  "fix": "Move to a separate profile."
+ },
+ {
+  "profile": "hip-adduction",
+  "type": "NOTE",
+  "severity": "medium",
+  "problem": "Note says Copenhagen 'loads every adductor harder than any other exercise tested'; the finding says only that it was 'among the high-intensity ones' for adductor longus.",
+  "evidence": "Serner2014: adductor longus 14-108% MVC across eight exercises.",
+  "fix": "Soften to 'among the highest'."
+ },
+ {
+  "profile": "hip-adduction",
+  "type": "MEMBERS",
+  "severity": "low",
+  "problem": "Growth evidence is Copenhagen adduction; machine, cable and band adductions are different loading and fit analog, not direct.",
+  "evidence": "Members: Machine Hip Adduction; Cable Hip Adduction; Band Hip Adductions.",
+  "fix": "Make growth analog for those, or split."
+ },
+ {
+  "profile": "reverse-curl",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Note says palms-down gives '19% less activity'; the finding says the supinated grip gave +19% over pronated (pronated about 16% lower).",
+  "evidence": "Coratella2023: 'biceps +19% vs pronated'.",
+  "fix": "Say 'about 16% less' or quote 'supinated +19%'."
+ },
+ {
+  "profile": "reverse-curl",
+  "type": "CREDITS",
+  "severity": "low",
+  "problem": "Forearms 0.45 is above the curl's 0.35, yet the note and EMG say the brachioradialis is not more active in a reverse grip.",
+  "evidence": "Coratella2023: 'Neither the hammer nor the reverse grip raised brachioradialis activity'.",
+  "fix": "Use 0.35 or explain."
+ },
+ {
+  "profile": "press-behind-neck",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Note cites 'Padovan 2025' but the paper is listed as 2026.",
+  "evidence": "padovan2026.",
+  "fix": "Correct the year."
+ },
+ {
+  "profile": "seated-calf",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Note says the gastrocnemius is 'switched off (EMG -35%)'; a 35% reduction is not off.",
+  "evidence": "Kovacs2024: medial gastrocnemius EMG 35% lower.",
+  "fix": "Say 'much reduced'."
+ },
+ {
+  "profile": "front-hold-carry",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Credits include biceps 0.3 and quadriceps 0.2 but the only EMG covers torso and hip muscles.",
+  "evidence": "McGill2009: 'Only torso and hip muscles were recorded'.",
+  "fix": "Mention that limb credits are estimates."
+ },
+ {
+  "profile": "loaded-carry",
+  "type": "CREDITS",
+  "severity": "medium",
+  "problem": "Forearms 0.6 and traps 0.6 have no support: the EMG recorded only trunk and hip muscles, and growth data for held grip is mostly negative.",
+  "evidence": "Ellestad2024 and McGill2009 'only trunk/torso and hip muscles'; Wong2024 maximal squeezes did not grow forearms.",
+  "fix": "Lower forearms and traps (about 0.3) or cite grip/trap evidence."
+ },
+ {
+  "profile": "flexed-arm-hang",
+  "type": "NOTE",
+  "severity": "medium",
+  "problem": "Note says 'chin-ups grow the biceps', but the chin-up profile says biceps size from chin-ups is unproven and its two growth papers are pulldown studies. Also 'about half of a chin-up' does not match biceps 0.5 vs chin-up 0.6.",
+  "evidence": "Chin-up note: 'Biceps work is real but its size is unproven'.",
+  "fix": "State the pulldown/row analog, and set biceps to about 0.3 or drop 'about half'."
+ },
+ {
+  "profile": "flexed-arm-hang",
+  "type": "STATUS",
+  "severity": "low",
+  "problem": "Koukoubis (finger hang then pull-up) does not study a flexed-arm hang.",
+  "evidence": "Finding text.",
+  "fix": "Remove it or mark as basis."
+ },
+ {
+  "profile": "forearm-rotation",
+  "type": "CREDITS",
+  "severity": "medium",
+  "problem": "Forearms 1.0 with growth none and EMG only on band exercises (pronation 73% MVC, ulnar deviation 40%); a light unloaded-growth movement at a full set.",
+  "evidence": "Fukunaga2023.",
+  "fix": "Lower to about 0.5-0.6 or justify."
+ },
+ {
+  "profile": "forearm-rotation",
+  "type": "MEMBERS",
+  "severity": "low",
+  "problem": "Neutral-grip wrist curls (radial deviation) are a different movement from forearm rotation.",
+  "evidence": "Dumbbell Neutral-Grip Wrist Curl; Dumbbell Single-Arm Neutral-Grip Wrist Curl.",
+  "fix": "Move to a wrist-curl profile."
+ },
+ {
+  "profile": "external-rotation",
+  "type": "STATUS",
+  "severity": "medium",
+  "problem": "EMG marked direct but Reinold 2004 tested prone horizontal abduction, not an external-rotation exercise; rear delt 0.6 for rotator-cuff work rests on that.",
+  "evidence": "Reinold2004: 'prone horizontal abduction at 100 degrees with full external rotation'.",
+  "fix": "Cite only Alizadehkhaiyat as EMG; lower rear delt to about 0.3 given no amplitudes."
+ },
+ {
+  "profile": "external-rotation",
+  "type": "MEMBERS",
+  "severity": "low",
+  "problem": "Cuban Press is a compound upright-row/rotate/press, not an isolation rotation.",
+  "evidence": "Member list.",
+  "fix": "Move or separate."
+ },
+ {
+  "profile": "curl-to-press",
+  "type": "STATUS",
+  "severity": "medium",
+  "problem": "Growth analog cites a row study and a pulldown study, neither a curl or a press, while the note says no study of the combined move exists.",
+  "evidence": "Mannarino2021 (rows vs curls), Gentil2015 (lat pulldown).",
+  "fix": "Cite curl growth studies (e.g. Kobayashi 2026) and press evidence."
+ },
+ {
+  "profile": "prone-leg-curl",
+  "type": "MEMBERS",
+  "severity": "low",
+  "problem": "Standing and kneeling leg curls differ in hip angle, which Maeo 2021 shows matters (seated 14% vs prone 9%).",
+  "evidence": "Standing Leg Curl; Kneeling Leg Curl.",
+  "fix": "Review membership or note."
+ },
+ {
+  "profile": "push-press",
+  "type": "MEMBERS",
+  "severity": "low",
+  "problem": "Barbell Snatch Balance is an overhead-squat catch drill, not a push press or jerk.",
+  "evidence": "Member list.",
+  "fix": "Move out."
+ },
+ {
+  "profile": "jump-squat",
+  "type": "MEMBERS",
+  "severity": "low",
+  "problem": "Speed Squats and Speed Box Squat are non-jumping speed squats.",
+  "evidence": "Member list.",
+  "fix": "Move to squat."
+ },
+ {
+  "profile": "scapular-retraction",
+  "type": "MEMBERS",
+  "severity": "low",
+  "problem": "Scapular Pull-Up and Scapular Dip are scapular depression, not retraction.",
+  "evidence": "Kara2021 tested resisted retraction.",
+  "fix": "Move out."
+ },
+ {
+  "profile": "scapular-protraction",
+  "type": "MEMBERS",
+  "severity": "low",
+  "problem": "Push-Up Plus is a full push-up with protraction.",
+  "evidence": "Member list.",
+  "fix": "Move to push-up or note."
+ },
+ {
+  "profile": "scapular-protraction",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Note says delts and chest barely work; the finding gives only upper trapezius and infraspinatus.",
+  "evidence": "Intelangelo2022.",
+  "fix": "Remove or support."
+ },
+ {
+  "profile": "lunge",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Note says variants 'differ in EMG, not in measured growth'; no cited study compares variants for growth.",
+  "evidence": "Amanuma2025 compares lunge to leg press only.",
+  "fix": "Drop the claim."
+ },
+ {
+  "profile": "neck-isometric",
+  "type": "CREDITS",
+  "severity": "low",
+  "problem": "Isometric self-resisted neck holds are credited 1.0 'for lack of contrary data' even though the note says only dynamic training is shown to grow the neck.",
+  "evidence": "Note text; brief says holds may deserve well under 1.0.",
+  "fix": "Lower to about 0.5."
+ },
+ {
+  "profile": "kettlebell-swing",
+  "type": "STATUS",
+  "severity": "low",
+  "problem": "Growth analog rests on a sarcopenic-women whole-limb-mass result with no specific muscle or swing.",
+  "evidence": "Chen2018: 'Whole-limb mass only'.",
+  "fix": "Growth none."
+ },
+ {
+  "profile": "suspended-push-up",
+  "type": "CREDITS",
+  "severity": "medium",
+  "problem": "Abdominals 0.5 and chest 1.0: rectus abdominis grew 27% (more than the triceps, which grew 16% and is credited 0.6) and EMG hit 46-88%.",
+  "evidence": "Kohiruimaki2019.",
+  "fix": "Raise abdominals to about 0.7-0.8 or explain; chest has no measure."
+ },
+ {
+  "profile": "trap-bar-deadlift",
+  "type": "STATUS",
+  "severity": "medium",
+  "problem": "Growth is marked direct with no measured muscles; the only study measured DXA leg lean mass, not muscle size of any muscle.",
+  "evidence": "Hagerupsen2024: 'same DXA lean-mass gains (legs +0.27 kg ...)'.",
+  "fix": "Make growth analog (or direct with measured=legs only), and say credits are estimates."
+ },
+ {
+  "profile": "side-bridge",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Note says side planks hit the obliques 'far harder than front planks (Kinney 2020)'; Kinney did not compare with front planks.",
+  "evidence": "Kinney2020 finding.",
+  "fix": "Drop the comparison or cite Calatayud/Garcia-Jaen."
+ },
+ {
+  "profile": "wall-sit",
+  "type": "MEMBERS",
+  "severity": "low",
+  "problem": "Quadriceps Set is a lying isometric tension drill, not a wall sit; the note says it is lighter but credits are shared.",
+  "evidence": "Member list.",
+  "fix": "Give it its own lower credit."
+ },
+ {
+  "profile": "neck",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Note says squats, deadlifts and rows grew the neck not at all; the finding says only that the whole-body programme without neck work grew no neck muscle.",
+  "evidence": "Conley1997.",
+  "fix": "Say 'the whole-body programme'."
+ },
+ {
+  "profile": "straight-arm-pulldown",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Note says a straight-arm pulldown 'leans toward the lats'; no finding supports this. Teixeira found lat activity did not differ between pullover and pulldown.",
+  "evidence": "Teixeira2022.",
+  "fix": "State it as an estimate."
+ },
+ {
+  "profile": "arnold-press",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "No note naming the analog (overhead press) for estimated credits.",
+  "evidence": "growth none, emg none, no note.",
+  "fix": "Add a note."
+ },
+ {
+  "profile": "rack-pull",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "No note or evidence statement for estimated credits.",
+  "evidence": "growth none, emg none, no note.",
+  "fix": "Add a note saying credits come from the deadlift."
+ },
+ {
+  "profile": "scaption",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "No note; the 0.85/0.6 credits are unexplained.",
+  "evidence": "growth none, emg none.",
+  "fix": "Add a note."
+ },
+ {
+  "profile": "rear-delt-row",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "No note; EMG analog from seated rows says nothing about the rear delt, which gets 1.0.",
+  "evidence": "Padovan2026b and Lehman2004.",
+  "fix": "Add a note and consider lowering the rear delt."
+ },
+ {
+  "profile": "shrug",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "No note; growth analog is a five-exercise program.",
+  "evidence": "Andersen2014b.",
+  "fix": "Add a note naming the analog."
+ },
+ {
+  "profile": "kneeling-squat",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Glutes 0.9 with no evidence and no note.",
+  "evidence": "growth none, emg none.",
+  "fix": "Add a note or reduce."
+ },
+ {
+  "profile": "handstand-push-up",
+  "type": "NOTE",
+  "severity": "low",
+  "problem": "Front delt 1.0 with no evidence and no note.",
+  "evidence": "growth none, emg none.",
+  "fix": "Add a note."
+ },
+ {
+  "profile": "planche",
+  "type": "NOTE",
+  "severity": "medium",
+  "problem": "Note ranks front delts, chest, abs, triceps, biceps citing Rosaci 2025, whose amplitudes are not given.",
+  "evidence": "Rosaci2025: 'Amplitudes are not given in the abstract.'",
+  "fix": "Say credits are estimates; Rosaci lists muscles only."
+ }
+]

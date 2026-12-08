@@ -1,0 +1,298 @@
+[
+ {
+  "key": "m:pedrosa2023",
+  "type": "FINDING",
+  "severity": "medium",
+  "problem": "Overstated: stretched-range training was greater only at the distal (70%) site; the summed CSA and the 50% site did not differ. Outcome was biceps brachii CSA, not elbow flexors.",
+  "abstract_says": "similar increases between the protocols for CSA at 50% (p = 0.311) and for CSAsummed (p = 0.111)",
+  "fix": "In young women, preacher curls trained in the initial (lengthened, 0-68 deg) range grew biceps CSA more than the final range at the distal site (70% of humerus length); CSA at 50% and summed CSA did not differ significantly."
+ },
+ {
+  "key": "m:coratella2023",
+  "type": "FINDING",
+  "severity": "medium",
+  "problem": "Equipment (cable, straight bar, rope) is not in the abstract; results are for the ascending phase only; 'neither hammer nor reverse raised brachioradialis' is an inference.",
+  "abstract_says": "performed bilateral biceps curl in non-exhaustive 6-rep sets using 8-RM with the forearm in supinated, pronated, and neutral positions",
+  "fix": "Ten bodybuilders curled at 8-RM with supinated, pronated and neutral grips; in the ascending phase the supinated grip gave the highest biceps (+19% vs pronated, +12% vs neutral) and brachioradialis (+5%, +6%) excitation."
+ },
+ {
+  "key": "m:coratella2020",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "'Clavicular pec' is not in the abstract (it says pectoralis major); medial deltoid was shown greater than external, frontal and flexed variants, not explicitly vs internal.",
+  "abstract_says": "Pectoralis major showed greater sEMG RMS in frontal raise",
+  "fix": "Frontal raise mainly activated anterior deltoid and pectoralis major; neutral lateral raise gave greater medial deltoid than external-rotation, flexed-elbow and frontal variants."
+ },
+ {
+  "key": "m:andersen2026",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "'Fingerboard holds to failure' not in abstract; abstract only says high-load vs low-load BFR finger-flexor training.",
+  "abstract_says": "resistance training of the finger flexors with HL or LL-BFR",
+  "fix": "Advanced climbers trained finger flexors twice weekly for 5 weeks (high load or low-load BFR); forearm circumference rose 0.6 cm (HL) and 0.8 cm (BFR). Pilot, girth only."
+ },
+ {
+  "key": "m:andersen2026",
+  "type": "KIND",
+  "severity": "low",
+  "problem": "Forearm circumference is a crude size proxy, not a muscle-size measurement; plate pinch / grip squeeze support is indirect.",
+  "abstract_says": "forearm circumference (LL-BFR; 0.8 cm, p=0.012, HL; 0.6, p=0.038)",
+  "fix": "growth:analog (girth only)"
+ },
+ {
+  "key": "m:mannarino2021",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "'A row is roughly half a biceps set' is the app's extrapolation from a unilateral dumbbell row in 10 untrained men, not a finding.",
+  "abstract_says": "Single-joint BC exercise resulted in higher hypertrophy of elbow flexors (11.06%) than the DR (5.16%)",
+  "fix": "Elbow flexors grew 11.1% from unilateral dumbbell curls vs 5.2% from unilateral dumbbell rows over 8 weeks (10 untrained men, within-subject)."
+ },
+ {
+  "key": "m:mannarino2021",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Only a unilateral dumbbell row was studied; inverted row (and supported/incline rows) are not that movement.",
+  "abstract_says": "the unilateral dumbbell row (DR) (multiple-joint) vs. unilateral biceps curl",
+  "fix": "inverted-row and supported-row: growth:analog (bent-over-row and one-arm-row may stay direct only for dumbbell row variants)"
+ },
+ {
+  "key": "m:contreras2015",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "Plotkin 2023 clause is not in this abstract (unverifiable from this paper).",
+  "abstract_says": "Longitudinal training studies are needed to determine if this enhanced activation correlates with increased strength, hypertrophy",
+  "fix": "Hip thrusts produced roughly double the glute EMG of back squats at 10RM in trained women (e.g. upper glute max mean 69.5% vs 29.4%)."
+ },
+ {
+  "key": "m:kotarsky2018",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "'Too short to show growth' is the app's inference, not stated; abstract only reports no significant MT change.",
+  "abstract_says": "No significant differences were found within groups for MT",
+  "fix": "Over 4 weeks neither push-up nor bench press training significantly changed muscle thickness, though 1RM and push-up progression rose."
+ },
+ {
+  "key": "m:campos2020",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Bench press studied was flat; incline press is not that movement.",
+  "abstract_says": "compare muscle activity ... in the bench press, dumbbell fly, shoulder press, and lateral raise",
+  "fix": "incline-press: emg:analog"
+ },
+ {
+  "key": "m:campos2020",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Shoulder press studied was front press; press-behind-neck not studied.",
+  "abstract_says": "shoulder press (33.3% MVIC)",
+  "fix": "press-behind-neck: emg:analog (Padovan 2026 is the direct source)"
+ },
+ {
+  "key": "m:lehman2004",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Studied wide/reverse pulldowns and seated cable rows (isometric); not bent-over, one-arm or supported rows.",
+  "abstract_says": "wide grip pulldown, reverse grip pull down [RGP], seated row with retracted scapula, and seated rows with non-retracted scapulae",
+  "fix": "bent-over-row, one-arm-row, supported-row: emg:analog"
+ },
+ {
+  "key": "m:cogley2005",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Push-up hand-position study cited as direct for close-grip bench/dumbbell/EZ presses.",
+  "abstract_says": "shoulder width base, wide base, and narrow base hand placements [push-ups]",
+  "fix": "close-grip-press: emg:analog"
+ },
+ {
+  "key": "m:intziegianni2026",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Push-up study cited as direct for close-grip presses.",
+  "abstract_says": "standard, diamond, and wide hand position push-ups",
+  "fix": "close-grip-press: emg:analog"
+ },
+ {
+  "key": "m:davidson2010",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Shoulder flexion 0 vs 90 deg isometric fatiguing hold, not an overhead (about 180 deg) triceps extension.",
+  "abstract_says": "shoulder at either 0\u00b0 or 90\u00b0 of flexion",
+  "fix": "overhead-triceps: emg:analog"
+ },
+ {
+  "key": "m:dinunzio2019",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Studied kipping vs strict pull-up, not a muscle-up.",
+  "abstract_says": "performing sets of 5 SPU and 5 KPU",
+  "fix": "muscle-up: emg:analog (Walker 2023 is the direct source)"
+ },
+ {
+  "key": "m:escamilla2006b",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "No V-up was tested.",
+  "abstract_says": "Power Wheel (pike, knee-up, and roll-out), hanging knee-up with straps, and reverse crunch inclined 30 degrees",
+  "fix": "v-up: emg:analog"
+ },
+ {
+  "key": "m:kim2016",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Only sit-up and supine leg raise were tested; no V-up.",
+  "abstract_says": "sit-ups and leg-raises in the supine position",
+  "fix": "v-up: emg:analog"
+ },
+ {
+  "key": "m:cerny1995",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Terminal knee extension (feet-fixed, weight-bearing) is not a seated leg extension; finding wording also generalises to 'the exercise'.",
+  "abstract_says": "terminal knee extension was 1.2 (SD = 0.5) with the hip medially rotated",
+  "fix": "leg-extension: emg:analog"
+ },
+ {
+  "key": "r:lasevicius2018",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Rationale claims light loads build muscle as well as heavy and that hypertrophy holds across the whole load range; the paper found 20% 1RM suboptimal and 80% superior to 20% (only 40-80% similar). Elbow flexors/leg press only, not shoulders.",
+  "abstract_says": "20% 1RM was suboptimal in this regard, and only the heavier RT intensity (80% 1RM) was shown superior",
+  "fix": "Reword to: loads of about 40% 1RM and up, taken near failure, gave similar size gains; 20% 1RM lagged."
+ },
+ {
+  "key": "r:haff2012",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "No abstract; the claim that kettlebell swing training improved maximal and explosive strength 'in one trial' is unlikely to come from a general power-training review and cannot be verified.",
+  "abstract_says": "(no abstract available)",
+  "fix": "Cite a kettlebell swing trial for that clause, or drop it; keep Haff for low-rep power principles."
+ },
+ {
+  "key": "r:grgic2022",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Paper compares failure vs non-failure training, not load range or machine tolerance.",
+  "abstract_says": "Training to muscle failure does not seem to be required for gains in strength and muscle size",
+  "fix": "Supports 'near-failure not required'; do not cite for 'hypertrophy across the entire load range'."
+ },
+ {
+  "key": "m:calatayud2019",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Bird-dog only; prone flutter kick and superman not tested.",
+  "abstract_says": "The squat and bird-dog exercises are especially effective in activing the lumbar erector spinae",
+  "fix": "superman: emg:analog"
+ },
+ {
+  "key": "m:cordasco1996",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Studied a two-handed overhead forward throw; backward throw not tested.",
+  "abstract_says": "two-handed overhead medicine ball throw",
+  "fix": "backward medicine ball throw: emg:analog"
+ },
+ {
+  "key": "m:chen2026",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Isometric lab posture study, not dynamic hammer/reverse curls.",
+  "abstract_says": "maximal voluntary isometric elbow flexions across 12 posture combinations",
+  "fix": "hammer-curl, reverse-curl: emg:analog"
+ },
+ {
+  "key": "m:earp2015",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Loaded parallel jump squats, not box/depth/bench jumps.",
+  "abstract_says": "parallel-depth jump squat training (JS-P)",
+  "fix": "vertical-jump: growth:analog"
+ },
+ {
+  "key": "m:foure2011",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Calf (triceps surae) only; training exercises not described in the abstract; null result.",
+  "abstract_says": "No significant changes in plantarflexor muscles CSA",
+  "fix": "growth:analog, calf only"
+ },
+ {
+  "key": "m:hebertlosier2012",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Unilateral heel raises at 0 and 45 deg knee flexion, not seated (about 90 deg) raises.",
+  "abstract_says": "heel raises in 0\u00b0 and 45\u00b0 knee flexion (KF)",
+  "fix": "seated-calf: emg:analog"
+ },
+ {
+  "key": "m:kumar2018",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Prone horizontal abduction with ER thumb up is not a side-lying lateral raise.",
+  "abstract_says": "prone horizontal abduction at 90\u2218 with full external rotation",
+  "fix": "lying-lateral-raise: emg:analog"
+ },
+ {
+  "key": "m:reinold2004",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Prone horizontal abduction is not a lying lateral raise.",
+  "abstract_says": "prone horizontal abduction at 100 degrees with full ER",
+  "fix": "lying-lateral-raise: emg:analog"
+ },
+ {
+  "key": "m:mccurdy2021",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Rear-foot-elevated split squat is not a lunge/step-up.",
+  "abstract_says": "hip thrust (HT) and rear-foot-elevated split squat (RFESS)",
+  "fix": "lunge: emg:analog"
+ },
+ {
+  "key": "m:nunes2020",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Calf raise was done on a seated horizontal leg-press machine; 'straight-knee' not stated.",
+  "abstract_says": "performed unilaterally, in a pin-loaded seated horizontal leg-press machine",
+  "fix": "Say 'machine calf raises (leg-press)'; standing-calf: growth:analog"
+ },
+ {
+  "key": "m:pereira2017",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Dead bug is not a plank; plank not tested.",
+  "abstract_says": "single leg stretch, criss-cross, and dead bug",
+  "fix": "plank: emg:analog (dead bug direct only)"
+ },
+ {
+  "key": "m:workman2008",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Isometric Janda sit-up and double leg lift, not crunches.",
+  "abstract_says": "supine isometric double straight leg lift (DSLL)",
+  "fix": "crunch: emg:analog"
+ },
+ {
+  "key": "m:ferreruris2023",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "'Open-hand' is not in the abstract; grips were crimp, slope and sloper.",
+  "abstract_says": "three climbing-specific grip positions: CRIMP, SLOPE, and SLOPER",
+  "fix": "SLOPER drew more FDS and FCR than crimp and slope; crimp drew more FDS than slope."
+ },
+ {
+  "key": "m:winwood2015",
+  "type": "KIND",
+  "severity": "low",
+  "problem": "Only whole-body muscle mass/body composition was measured; no muscle-size measure of any muscle, so a growth line is very weak.",
+  "abstract_says": "Between-group differences indicated small positive effects in muscle mass",
+  "fix": "growth:analog (whole-body) or drop"
+ },
+ {
+  "key": "m:maeda1994",
+  "type": "KIND",
+  "severity": "low",
+  "problem": "Neck girth is not a muscle-size measurement.",
+  "abstract_says": "The girth of neck increased significantly (p < 0.001) by 4.9% in concentric training group",
+  "fix": "growth:direct (girth only)"
+ }
+]

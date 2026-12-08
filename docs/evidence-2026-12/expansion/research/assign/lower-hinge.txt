@@ -1,0 +1,59 @@
+Assignment: lower-hinge. Every entry below is a NEW profile — use exactly "NEW:<id>" as the profile, and put exactly these names in applies_to.
+
+## NEW:leg-press
+- Alternating Leg Press — dataset tags: primary glutes, quads; secondary adductors. How: Sit with your back and hips pressed firmly against the pad of an independent-leg press machine and plant one foot on each platform. Brace your core and keep both knees softly unlocked as you hold the platforms in position.
+- Single-Leg Press — dataset tags: primary glutes, quads; secondary adductors, hamstrings. How: Sit against the leg press pad and place the working foot in line with its hip, keeping the free foot clear. Press the sled slightly upward to disengage the safety stops while keeping your working knee softly unlocked.
+- Wide-Stance Leg Press — dataset tags: primary glutes, quads; secondary adductors, hamstrings. How: Sit with your hips and back against the pad and set your feet wider than shoulder width with toes slightly out. Press the sled slightly upward to disengage the safety catches while keeping your knees softly unlocked.
+- Leg Press — dataset tags: primary glutes, quads; secondary adductors, hamstrings. How: Sit against the backrest and place both feet near the middle of the footplate, about shoulder-width apart. Press the sled slightly upward to release the safety catches while keeping your knees softly unlocked.
+- Narrow Stance Leg Press — dataset tags: primary quadriceps; secondary calves, glutes, hamstrings. How: Using a leg press machine, sit down on the machine and place your legs on the platform directly in front of you at a less-than-shoulder-width narrow stance with the toes slightly pointed out. Your feet should be around 3 inches or less apart. Tip: Keep your he
+- Smith Machine Leg Press — dataset tags: primary quadriceps; secondary calves, glutes, hamstrings. How: Position a Smith machine bar a couple feet off of the ground. Ensure that it is resting on the safeties. After loading the bar to an appropriate weight, lie underneath the bar. Place the middle of your feet on the bar, tucking your knees to your chest. This wi
+
+## NEW:leg-extension
+- Band Terminal Knee Extension — dataset tags: primary quads; secondary . How: Anchor a resistance band at knee height, step one leg through the loop behind your knee, and step back to build tension. Stand tall facing the anchor with your opposite foot planted firmly and your working knee slightly bent with heel lifted.
+- Band Leg Extension — dataset tags: primary quads; secondary . How: Anchor a resistance band low behind a sturdy chair, sit upright, and loop the free end around one ankle. Plant your opposite foot flat on the floor and hold the sides of the chair to stabilize your hips.
+- Leg Extensions — dataset tags: primary quadriceps; secondary . How: For this exercise you will need to use a leg extension machine. First choose your weight and sit on the machine with your legs under the pad (feet pointed forward) and the hands holding the side bars. This will be your starting position. Tip: You will need to 
+- Single-Leg Leg Extension — dataset tags: primary quadriceps; secondary . How: Seat yourself in the machine and adjust it so that you are positioned properly. The pad should be against the lower part of the shin but not in contact with the ankle. Adjust the seat so that the pivot point is in line with your knee. Select a weight appropria
+
+## NEW:wall-sit
+- Quadriceps Set — dataset tags: primary quads; secondary . How: Sit on the floor with one leg extended in front of you and the other in a comfortable position. Tighten the front of the extended thigh and press the back of the knee gently toward the floor.
+- Wall Sit — dataset tags: primary quads; secondary adductors, glutes. How: Stand with your back against the wall and step your feet forward about hip-width apart. Slide down until your thighs approach horizontal, with knees over ankles and both feet flat.
+- Wall Sit March — dataset tags: primary glutes, quads; secondary abs, hip-flexors. How: Lean against a wall and slide down until your thighs approach horizontal and your knees are above your ankles. Brace your core tightly and rest your hands lightly against the wall beside your hips or cross your arms over your chest.
+
+## NEW:reverse-nordic
+- Reverse Nordic Curl — dataset tags: primary quads; secondary abs, glutes, hip-flexors. How: Kneel upright on a padded surface with your knees hip-width apart, tops of your feet flat behind you, and arms crossed over your chest. Squeeze your glutes and brace your abs tightly so your torso and thighs stay aligned in one straight line.
+
+## NEW:pull-through
+- Band Pull-Through — dataset tags: primary glutes, hamstrings; secondary lower-back. How: Anchor a resistance band low behind you, step straddling it facing away, grasp the band between your thighs, and walk forward until taut. Soften your knees slightly, keep your arms straight, and brace your core with a flat back.
+- Dumbbell Sumo Pull-Through — dataset tags: primary glutes, hamstrings; secondary lower-back. How: Stand in a wide sumo stance with your toes turned slightly outward, holding one dumbbell with both hands hanging between your legs. Keep a slight bend in your knees and hinge back at your hips with a flat back, guiding the dumbbell back between your thighs.
+- Pull Through — dataset tags: primary glutes; secondary hamstrings, lower back. How: Begin standing a few feet in front of a low pulley with a rope or handle attached. Face away from the machine, straddling the cable, with your feet set wide apart. Begin the movement by reaching through your legs as far as possible, bending at the hips. Keep y
+
+## NEW:hip-internal-rotation
+- Band Lying Hip Internal Rotation — dataset tags: primary abductors; secondary adductors. How: Lie face down beside a low band anchor with one knee bent 90 degrees and the band pulling that ankle inward. Keep the front of your pelvis and thigh resting flat against the floor.
+- Band Seated Hip Internal Rotation — dataset tags: primary abductors; secondary adductors. How: Sit tall on a chair with your knees bent at 90 degrees and a loop resistance band wrapped around both ankles. Plant one foot firmly on the floor and keep both thighs parallel and stationary.
+
+## NEW:hip-flexion
+- Band Hip Flexor March — dataset tags: primary hip-flexors; secondary abs. How: Loop a mini resistance band around the arches of both feet and stand tall with light hand support if needed. Brace your core, keep your standing leg straight, and lock your glute tight on the stance side.
+- Hip Flexion with Band — dataset tags: primary quadriceps; secondary . How: Secure one end of the band to the lower portion of a post and attach the other to one ankle. Face away from the attachment point of the band.
+
+## NEW:tibialis-raise
+- Tibialis Raise — dataset tags: primary shins; secondary . How: Lean your back against a wall and walk your feet forward slightly, keeping them hip-width apart. Shift your weight onto your heels with your arms resting relaxed at your sides.
+- Band Single-Leg Reverse Calf Raise — dataset tags: primary shins; secondary . How: Sit on the floor facing a low band anchor with one leg extended straight and the band looped securely across the top of that forefoot. Slide back slightly until the band pulls your toes gently forward into light tension.
+- Smith Machine Reverse Calf Raises — dataset tags: primary calves; secondary . How: Adjust the barbell on the smith machine to fit your height and align a raised platform right under the bar. Stand on the platform with the heels of your feet secured on top of it with the balls of your feet extending off it. Position your toes facing forward w
+
+## NEW:jefferson-curl
+- Barbell Jefferson Curl — dataset tags: primary hamstrings, lower-back; secondary glutes, upper-back. How: Stand tall on a sturdy box with feet close together and knees straight, holding a light barbell in front of your thighs. Tuck your chin to your chest and round slowly downward one vertebra at a time, letting the bar glide past your toes.
+
+## NEW:turkish-get-up
+- Kettlebell Turkish Get-Up — dataset tags: primary abs, front-delts, glutes; secondary obliques, quads, rotator-cuff, triceps. How: Lie faceup with the bell held above one shoulder, the same-side foot planted and the opposite arm and leg angled out. Press through the planted foot and roll onto your free elbow, then rise onto your palm.
+- Kettlebell Turkish Get-Up (Lunge style) — dataset tags: primary shoulders; secondary abdominals, hamstrings, quadriceps, triceps. How: Lie on your back on the floor and press a kettlebell to the top position by extending the elbow. Bend the knee on the same side as the kettlebell. Keeping the kettlebell locked out at all times, pivot to the opposite side and use your non- working arm to assis
+- Kettlebell Turkish Get-Up (Squat style) — dataset tags: primary shoulders; secondary abdominals, calves, hamstrings, quadriceps, triceps. How: Lie on your back on the floor and press a kettlebell to the top position by extending the elbow. Bend the knee on the same side as the kettlebell. Keeping the kettlebell locked out at all times, pivot to the opposite side and use your non- working arm to assis
+
+## NEW:kettlebell-windmill
+- Advanced Kettlebell Windmill — dataset tags: primary abdominals; secondary glutes, hamstrings, shoulders. How: Clean and press a kettlebell overhead with one arm. Keeping the kettlebell locked out at all times, push your butt out in the direction of the locked out kettlebell. Keep the non-working arm behind your back and turn your feet out at a forty-five degree angle 
+- Double Kettlebell Windmill — dataset tags: primary abdominals; secondary glutes, hamstrings, shoulders, triceps. How: Place a kettlebell in front of your front foot and clean and press a kettlebell overhead with your opposite arm. Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulders. Rotate your wrist a
+- Kettlebell Windmill — dataset tags: primary glutes, obliques; secondary hamstrings, rotator-cuff. How: Press one kettlebell straight overhead, set your feet wider than shoulder-width, and angle both toes roughly 45 degrees away from the overhead arm. Lock your overhead arm straight, keep your eyes on the bell, and push your hip out toward the loaded side.
+
+## NEW:thruster
+- Barbell Thruster — dataset tags: primary front-delts, glutes, quads; secondary side-delts, triceps. How: Stand with feet shoulder-width apart and hold a barbell across your front shoulders with elbows lifted slightly forward. Brace your trunk and bend your knees and hips into a front squat, keeping the bar balanced over the middle of your feet.
+- Dumbbell Thruster — dataset tags: primary quads, glutes, front-delts; secondary triceps, abs. How: Stand with a dumbbell at each shoulder, palms facing each other and feet set for a squat. Bend your hips and knees to squat while keeping the dumbbells at your shoulders.
+- Kettlebell Thruster — dataset tags: primary front-delts, glutes, quads; secondary side-delts, triceps. How: Clean two kettlebells into the front rack position with your feet shoulder-width apart, elbows tucked in, and wrists straight. Brace your abdomen and squat between your feet as far as you can keep the bells steady and both heels down.

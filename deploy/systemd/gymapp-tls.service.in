@@ -1,0 +1,7 @@
+[Unit]
+Description=Gym Tracker: renew LAN TLS leaf certificate
+
+[Service]
+Type=oneshot
+EnvironmentFile=@ENV_FILE@
+ExecStart=@APP_DIR@/scripts/tls-renew.sh

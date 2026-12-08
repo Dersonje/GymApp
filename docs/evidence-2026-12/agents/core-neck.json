@@ -1,0 +1,415 @@
+{
+  "group": "core-neck",
+  "papers": {
+    "rutkowskakucharska2018": {
+      "pmid": "29060921",
+      "doi": "10.3233/BMR-169780",
+      "kind": "growth",
+      "finding": "4 weeks of slow body-weight curl-up (crunch) training increased MRI cross-sectional area and thickness in most of the trunk muscles measured, including rectus abdominis and the anterolateral abdominals. The abstract describes no control group.",
+      "quote": "The aim of this study was to evaluate the effect of 4 weeks training based on a small load and low movement velocity on electrical activity (EMG), cross-sectional area (CSA) of core stabilisers. METHODS: The EMG activity was measured in the rectus abdominis (RA), obliquus abdominis externus and erector spinae (ES) muscles. CSA of the muscles: RA, anterolateral abdominal, psoas major, quadratus lumborum, ES, and multifidus at the level of L3-L4 were measured too. RESULTS: The training increased the CSA and thickness in most of the muscles studied.",
+      "source_read": "abstract"
+    },
+    "takai2017": {
+      "pmid": "30539100",
+      "doi": "10.1055/s-0043-115377",
+      "kind": "growth",
+      "finding": "Collegiate soccer players trained twice a week for 10 weeks. A wheeled-platform programme built from roll-outs grew both rectus abdominis and internal oblique thickness. Prone, supine and lateral planks plus push-ups, done to failure, grew the internal oblique but not the rectus abdominis.",
+      "quote": "WP and BME trained twice a week for 10 weeks. [...] While MT for IO significantly increased in the two training groups, significant increases in MT for RA were found in only WP. [...] The BME group performed four core stabilization exercises consisting of prone, supine, lateral planks, and push-ups as described in Hoshikawa et al. 15 . Each exercise was performed to failure every set (2–3 sets/session) [...] Roll out while kneeling on the floor [...] V-shape roll-out while kneeling on the floor [...] Roll out/in on wheeled platforms",
+      "source_read": "fulltext"
+    },
+    "hoshikawa2013": {
+      "pmid": "23442276",
+      "doi": "10.1519/JSC.0b013e31828bed36",
+      "kind": "growth",
+      "finding": "Youth soccer players added 6 months of plank-type stabilisation work (elbow-toe, elbow-heel, side bridge) to soccer. Their rectus abdominis and oblique CSA (MRI) grew no more than in soccer-only controls (TG 4.4-13.4% vs control 5.5-10.9% across muscles).",
+      "quote": "performed a stabilization exercise program consisting of 5 exercises (elbow-toe, elbow-heel, side bridge, modified 1-legged squat, and bent-knee push-up) 4 times per week and a training program specific to soccer 6 times per week, whereas the others (control, n = 12) conducted the soccer training only for 6 months. [...] After 6 months, both groups significantly increased the CSAs of the 5 muscle groups (TG: 4.4-13.4%, control: 5.5-10.9%) [...] without significant effect of group [...] adding stabilization exercise to soccer training cannot increase the trunk muscularity",
+      "source_read": "abstract"
+    },
+    "kong2015": {
+      "pmid": "26311928",
+      "doi": "10.1589/jpts.27.2073",
+      "kind": "growth",
+      "finding": "In chronic low-back-pain patients, eight weeks of prone bridge (plank) training increased transversus abdominis, internal oblique and external oblique thickness on ultrasound. Rectus abdominis was not measured.",
+      "quote": "[Results] After eight weeks of training, the three groups showed significant increases in the thicknesses of the TrA, IO, and EO. [...] [Conclusion] The prone bridge exercise significantly affected the thicknesses of the TrA, IO, and EO unlike the supine bridge exercises.",
+      "source_read": "abstract"
+    },
+    "conley1997": {
+      "pmid": "9189733",
+      "doi": "10.1007/s004210050186",
+      "kind": "growth",
+      "finding": "12 weeks of 3 x 10 RM head-extension exercise grew total neck muscle CSA (MRI) from 19.5 to 22.0 cm2, mainly splenius capitis and semispinalis (23.9-24.9%). The same whole-body programme without neck work grew no neck muscle, although it grew the quadriceps 7%.",
+      "quote": "Group RESX also performed three sets of ten repetitions of a head extension exercise 3 days/week with a load equal to the 3 x 10 repetition maximum (RM). [...] trained 3 days/week for 12 weeks [...] RESX showed an increase in total neck muscle CSA after training [from 19.5 (3.0) to 22.0 (3.6) cm2, P < 0.05], but RES and CON did not [...] This hypertrophy for RESX was due mainly to increases in CSA of 23.9 (3.2), 24.0 (5.8), and 24.9 (5.3)% for the splenius capitis, and semispinalis capitis and cervicis muscles, respectively. [...] the CSA of their quadriceps femoris muscle group, as assessed by MRI, increased by 7 (1)%",
+      "source_read": "abstract"
+    },
+    "maeda1994": {
+      "pmid": "8198666",
+      "doi": "10.2114/ahs1983.13.59",
+      "kind": "growth",
+      "finding": "8 weeks of maximal concentric or eccentric neck training (extension, flexion, left and right bending; 3 sets of 10, 3 times a week) raised neck girth 4.9% and 5.5%, against 1.3% in controls.",
+      "quote": "Training intensity was the exertion of maximum isotonic strength on the extension, flexion, left bending and right bending of the neck. All training exercises for concentric and eccentric groups were given 10 times a set, 3 sets in a day, 3 times a week for 8 weeks. [...] 2) The girth of neck increased significantly (p < 0.001) by 4.9% in concentric training group, and 5.5% in eccentric training group. [...] meanwhile the girth of neck increased slightly by 1.3% in control group.",
+      "source_read": "abstract"
+    },
+    "kramer2013": {
+      "pmid": "23640321",
+      "doi": "10.3233/BMR-130368",
+      "kind": "growth",
+      "finding": "Healthy women did ten weeks of twice-weekly neck resistance training. CSA of the sternocleidomastoid and neck-extensor groups rose 1.5-12.9% with resistance training alone, and 18.9-32.3% when proprioceptive work was added.",
+      "quote": "They performed a standardized training program for the duration of ten weeks two times weekly. The neck strength, the cross-sectional area of three neck muscle groups (1. sternocleidomastoid muscles; 2. multifidus and semispinalis cervicis muscles; 3. semispinalis capitis and splenius muscles) [...] Change of hypertrophy of all neck muscle groups was significantly (p< 0.001 to p=0.013) greater in the PRT group (18.9% to 32.3%) than in the RT group (1.5% to 12.9%).",
+      "source_read": "abstract"
+    },
+    "escamilla2006b": {
+      "pmid": "16649890",
+      "doi": "10.1093/ptj/86.5.656",
+      "kind": "emg",
+      "finding": "The highest rectus abdominis, internal oblique and latissimus activity came from the Power Wheel roll-out, pike and knee-up, the hanging knee-up with straps and the reverse crunch inclined 30 degrees. The Power Wheel pike/knee-up, the inclined reverse crunch and the bent-knee sit-up also drew the most rectus femoris (hip-flexor) activity.",
+      "quote": "Upper and lower rectus abdominis, internal oblique, and latissimus dorsi muscle EMG activity were highest for the Power Wheel (pike, knee-up, and roll-out), hanging knee-up with straps, and reverse crunch inclined 30 degrees. External oblique muscle EMG activity was highest for the Power Wheel (pike, knee-up, and roll-out) and hanging knee-up with straps. Rectus femoris muscle EMG activity was highest for the Power Wheel (pike and knee-up), reverse crunch inclined 30 degrees, and bent-knee sit-up.",
+      "source_read": "abstract"
+    },
+    "escamilla2010": {
+      "pmid": "20436242",
+      "doi": "10.2519/jospt.2010.3073",
+      "kind": "emg",
+      "finding": "The Swiss-ball roll-out and pike gave the highest abdominal EMG (roll-out: upper rectus 63%, lower rectus 53% MVIC; pike: external oblique 84%). Latissimus reached 17-25% MVIC in the pike and knee-up but only 7-8% in the crunch and sit-up. Rectus femoris stayed low (6-10%) in the crunch and roll-out.",
+      "quote": "EMG signals during the roll-out and pike exercises for the upper rectus abdominis (63% and 46% MVIC, respectively), lower rectus abdominis (53% and 55% MVIC, respectively), external oblique (46% and 84% MVIC, respectively), and internal oblique (46% and 56% MVIC, respectively) were significantly greater compared to most other exercises [...] Latissimus dorsi EMG signals were greatest in the pike, knee-up, skier, hip extension right and left, and decline push-up (17%-25% MVIC), and least with the sitting march right, crunch, and bent-knee sit-up exercises (7%-8% MVIC). Rectus femoris EMG signal was greatest with the hip extension left exercise (35% MVIC), and least with the crunch, roll-out, hip extension right, and decline push-up exercises (6%-10% MVIC).",
+      "source_read": "abstract"
+    },
+    "youdas2008": {
+      "pmid": "18978615",
+      "doi": "10.1519/JSC.0b013e31818745bf",
+      "kind": "emg",
+      "finding": "Compared with the crunch, the supine double leg thrust and the side bridge, the Ab-Slide (a wheeled roll-out) gave the most abdominal EMG and the least rectus femoris. The supine double leg thrust drew high rectus femoris activity.",
+      "quote": "The Ab-Slide elicited the greatest EMG activity for the abdominal muscles and the least for the rectus femoris. The supine double leg thrust could be a problem for patients with low-back pathology due to high rectus femoris muscle activity.",
+      "source_read": "abstract"
+    },
+    "calatayud2017": {
+      "pmid": "28157133",
+      "doi": "10.1097/PHM.0000000000000713",
+      "kind": "emg",
+      "finding": "Across eight plank variants, the suspended prone plank and suspended roll-out plank gave the most upper rectus abdominis activity, the suspended roll-out plank the most lower rectus activity, and the lateral planks the most lumbar erector activity.",
+      "quote": "The suspended prone plank and the suspended roll-out plank provided the greatest upper rectus abdominis activity. The greatest lower rectus abdominis activity was induced by the suspended roll-out plank. The highest lumbar erector spinae activity was provided by the suspended and stable lateral planks.",
+      "source_read": "abstract"
+    },
+    "cugliari2017": {
+      "pmid": "28469744",
+      "doi": "10.1515/hukin-2017-0023",
+      "kind": "emg",
+      "finding": "Of four suspension exercises (roll-out, bodysaw, pike, knee-tuck), the roll-out gave the highest rectus abdominis and oblique activity. Roll-out and bodysaw reached about 55-60% MVC; the pike and knee-tuck were lower.",
+      "quote": "Roll-out exercise showed the highest activation of rectus abdominis and oblique muscles compared to the other exercises. The rectus abdominis and external oblique reached an activation higher than 60% of the maximal voluntary contraction (or very close to that threshold, 55%) in roll-out and bodysaw exercises.",
+      "source_read": "abstract"
+    },
+    "clark2003": {
+      "pmid": "12930172",
+      "doi": "10.1519/1533-4287(2003)017<0475:ecotua>2.0.co;2",
+      "kind": "emg",
+      "finding": "Curl-up variants produced higher upper and lower rectus abdominis EMG than the reverse curl-up, leg lowering and ball roll-out. No exercise isolated the 'lower abs'.",
+      "quote": "There were no significant differences (p > 0.05) between the EMG activity of the URA and LRA during any exercise. [...] the curl up, Sissel ball curl up, and Ab Trainer curl up had significantly higher normalized EMG activity in both muscle sites than the reverse curl up, the leg lowering exercise, and the Sissel ball roll out.",
+      "source_read": "abstract"
+    },
+    "juker1998": {
+      "pmid": "9502361",
+      "doi": "10.1097/00005768-199802000-00020",
+      "kind": "emg",
+      "finding": "Intramuscular EMG showed every sit-up form activating psoas at 15-35% MVC, against <10% in the curl-up. Among the isometric options, the side bridge was the best abdominal-wall exercise.",
+      "quote": "All forms of sit-ups activated psoas (15-35% MVC) more than the curl-up (<10%) [...] Several isometric abdominal exercises were evaluated using the criteria of maximizing abdominal activation while minimizing psoas activity: the side (bridge) support exercise proved the best training method for the abdominal wall.",
+      "source_read": "abstract"
+    },
+    "burden2013": {
+      "pmid": "23207881",
+      "doi": "10.1519/JSC.0b013e318278f0ac",
+      "kind": "emg",
+      "finding": "In 23 soldiers, curl-ups with arms crossed and feet restrained gave the highest abdominal EMG. Feet-restrained sit-ups and curl-ups raised rectus femoris activity over unrestrained curl-ups.",
+      "quote": "Surface electromyograms (EMGs) were recorded from the upper and lower rectus abdominis, external oblique, transversus abdominis and internal oblique, and the rectus femoris (RF) of 23 British Army personnel. [...] Curl-ups with arms crossed and feet restrained produced the highest integrated EMG in all the abdominal muscles (p < 0.05). Feet-restrained sit-ups and curl-ups also resulted in significantly higher activity in the RF than in nonrestrained versions of the curl-up (p < 0.001).",
+      "source_read": "abstract"
+    },
+    "sullivan2015": {
+      "pmid": "25970493",
+      "doi": "10.1519/JSC.0000000000001006",
+      "kind": "emg",
+      "finding": "The traditional Army sit-up drew more rectus femoris EMG and more hip flexion. A modified sit-up focused on trunk flexion drew more mean rectus abdominis and external oblique activity.",
+      "quote": "Maximum EMG of the RF and EO and mean EMG and iEMG of the RF were greater during the traditional sit-up. In contrast, mean EMG and iEMG of the RA and EO were greater during the modified sit-up. Peak trunk flexion was greater during the modified sit-up, and peak hip flexion was greater during the traditional sit-up.",
+      "source_read": "abstract"
+    },
+    "parfrey2008": {
+      "pmid": "18923563",
+      "doi": "10.1139/H08-061",
+      "kind": "emg",
+      "finding": "In isometric sit-up and curl-up positions, fixing the feet lowered activation at every abdominal site and raised rectus femoris activity.",
+      "quote": "Foot fixation resulted in significantly lower activation levels of all abdominal sites and higher levels for the RF (p < 0.0001).",
+      "source_read": "abstract"
+    },
+    "workman2008": {
+      "pmid": "18714231",
+      "doi": "10.1519/JSC.0b013e3181739981",
+      "kind": "emg",
+      "finding": "Compared with a double straight-leg lift, the Janda sit-up (hamstrings co-contracted) gave the highest upper and lower rectus abdominis activation and the lowest rectus femoris activation.",
+      "quote": "The Janda sit-up position demonstrated the highest URA and LRA activation and the lowest rectus femoris activation. [...] the activation of the biceps femoris during the Janda sit-up reduced the activation of the rectus femoris while producing high levels of activation of the URA and LRA.",
+      "source_read": "abstract"
+    },
+    "kim2016": {
+      "pmid": "27065536",
+      "doi": "10.1589/jpts.28.491",
+      "kind": "emg",
+      "finding": "Supine leg raises and eccentric sit-ups both raised hip-flexor (rectus femoris/iliopsoas) EMG. The eccentric sit-up activated the abdominals most.",
+      "quote": "The eccentric sit-up exercise elicited a significant increase in the activation of the abdominal muscle. The leg raise and eccentric sit-up exercises elicited significant increases in the activation of hip flexor muscle.",
+      "source_read": "abstract"
+    },
+    "park2019": {
+      "pmid": "30856100",
+      "doi": "10.3233/BMR-181122",
+      "kind": "emg",
+      "finding": "In 18 active women, an isometric bilateral leg raise drew significantly more rectus abdominis EMG than a plank.",
+      "quote": "A total of 18 healthy, physically active female volunteers completed the normal plank exercise, plank exercise with placing the lower leg in a horizontal condition, bilateral leg raise exercise, and bilateral leg raise with lower leg as horizontal condition. [...] The bilateral leg raise exercise showed significantly greater activation in the rectus abdominis compared to the plank exercise (p< 0.05).",
+      "source_read": "abstract"
+    },
+    "pereira2017": {
+      "pmid": "28413116",
+      "doi": "10.1016/j.jmpt.2017.02.010",
+      "kind": "emg",
+      "finding": "Of three Pilates mat exercises, the criss-cross (a bicycle crunch) gave the highest rectus abdominis and oblique EMG. The single-leg stretch and the dead bug were lower and similar to each other.",
+      "quote": "The criss-cross exercise presented the highest values of root mean square for trunk flexors (rectus abdominis and oblique) compared with the other exercises, followed by the single leg stretch and the dead bug, which had similar muscle activation.",
+      "source_read": "abstract"
+    },
+    "kinney2020": {
+      "pmid": "32369764",
+      "doi": "10.1123/jsr.2018-0442",
+      "kind": "emg",
+      "finding": "The lateral plank activated the internal (107%) and external (72%) obliques. A side-lying trunk raise (trunk-elevated side-unsupported) went higher: internal 199%, external 103% MVC.",
+      "quote": "The trunk-elevated side-unsupported task strongly activated the internal (199% maximum voluntary contraction) and external (103%) oblique muscles. [...] The lateral plank task successfully activated the internal (107%) and external (72%) obliques, but not at the highest levels of the tested tasks.",
+      "source_read": "abstract"
+    },
+    "garciajaen2026": {
+      "pmid": "42895560",
+      "doi": "10.1519/JSC.0000000000005684",
+      "kind": "emg",
+      "finding": "Across ten side-plank and Copenhagen-plank variations, internal oblique activity (38.3-76.8% MVIC) was the highest of the muscles recorded, followed by external oblique (24.4-46.6% MVIC).",
+      "quote": "Right internal oblique demonstrated highest activation across variations (38.3-76.8% MVIC), followed by right external oblique (24.4-46.6% MVIC).",
+      "source_read": "abstract"
+    },
+    "mcgill1991": {
+      "pmid": "1824571",
+      "doi": "10.1002/jor.1100090112",
+      "kind": "emg",
+      "finding": "Maximal axial twisting efforts activated rectus abdominis to only 22% MVC, against external oblique 52%, internal oblique 55% and latissimus dorsi 74%.",
+      "quote": "the myoelectric activity levels (normalized to maximal electrical activity) obtained from nontwist activities were not maximal despite maximal efforts to generate axial torque (e.g., rectus abdominis, maximum voluntary contraction; 22% external oblique, 52%; internal oblique, 55%; latissimus dorsi, 74%; upper erector spinae [T9], 61%; lower erector spinae [L3], 33%). [...] The latissimus dorsi and external oblique appeared to be strongly involved in the generation of axial torque throughout the twist range",
+      "source_read": "abstract"
+    },
+    "andersson2002": {
+      "pmid": "11884920",
+      "doi": "10.1097/00007632-200203150-00014",
+      "kind": "emg",
+      "finding": "Fine-wire EMG during seated and standing trunk rotations: the obliques and deep trunk muscles were strongly involved, while rectus abdominis was little activated in any rotation.",
+      "quote": "The highest involvement for all muscles was observed on the ipsilateral side, in maximal trunk twists with shoulder resistance, except obliquus externus, which showed a dominant contralateral side, and rectus abdominis, which was little activated in all rotations.",
+      "source_read": "abstract"
+    },
+    "kumar2002": {
+      "pmid": "11931061",
+      "doi": "10.1007/s005860100318",
+      "kind": "emg",
+      "finding": "Isometric neck exertions in flexion, extension and lateral directions recruited the sternocleidomastoid, splenius and trapezius in direction-specific patterns. EMG was about 66% higher in flexion than in extension, while force was about 30% lower.",
+      "quote": "EMG output was, for example, approximately 66% higher in flexion than in extension (while force output was roughly 30% less in flexion than extension) - thus relatively more muscle activity was required in flexion than extension to generate a given force. [...] The cervical muscle strength and cervical muscle EMG are therefore dependent on the direction of effort.",
+      "source_read": "abstract"
+    },
+    "rivard2017": {
+      "pmid": "28570930",
+      "doi": "10.1016/j.msksp.2017.05.007",
+      "kind": "emg",
+      "finding": "Fine-wire EMG during isometric neck extension: vertical resistance activated semispinalis cervicis and splenius capitis more than angled pulleys. A forehead free weight activated semispinalis cervicis more than splenius in every condition.",
+      "quote": "Extension against a vertical force led to greater activation of d-SSC (P < 0.001) and s-SC (P < 0.001) compared to the inclined, declined and horizontal pulley. [...] Extension with free weight hanging on right, left or central forehead, showed no differences across conditions, although in each condition, the d-SSC amplitude was higher than the s-SC.",
+      "source_read": "abstract"
+    }
+  },
+  "movements": [
+    {
+      "profile": "rollout",
+      "growth": { "status": "direct", "papers": ["takai2017"], "measured": ["abdominals"], "summary": "In 10 weeks, a roll-out-based wheeled-platform programme grew rectus abdominis and internal oblique thickness; plank work grew only the internal oblique." },
+      "emg": { "status": "direct", "papers": ["escamilla2010", "escamilla2006b", "escamilla2006", "youdas2008", "cugliari2017", "calatayud2017"], "summary": "Across five studies, roll-outs (ball, wheel, Ab Slide, suspension) gave the highest or near-highest rectus and oblique EMG with little hip-flexor activity; the wheel and slide also drew latissimus and triceps." },
+      "credits": { "abdominals": 1.0, "lats": 0.2, "triceps": 0.1 },
+      "changes": [
+        { "muscle": "abdominals", "from": 0.9, "to": 1.0, "paper": "takai2017", "why": "The one core programme that grew the rectus abdominis was roll-out based, and roll-outs out-EMG crunches (Escamilla 2010). That puts them at least level with the crunch." }
+      ],
+      "note": "Roll-outs were the only core training shown to thicken the rectus abdominis in athletes (Takai 2017), and they top abdominal EMG rankings. Lats and triceps hold the arms overhead.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "leg-raise",
+      "applies_to": ["Hanging Leg Raise", "Hanging Pike", "Knee/Hip Raise On Parallel Bars", "Wind Sprints"],
+      "growth": { "status": "none", "papers": [], "measured": [], "summary": "No training study measured abdominal size after hanging leg or knee raises." },
+      "emg": { "status": "direct", "papers": ["escamilla2006b"], "summary": "The hanging knee-up with straps was among the highest for rectus abdominis, both obliques and latissimus." },
+      "searches": [
+        "(crunch*[tiab] OR \"sit-up\"[tiab] OR \"sit-ups\"[tiab] OR \"curl-up\"[tiab] OR plank*[tiab] OR \"rollout\"[tiab] OR \"ab wheel\"[tiab] OR \"leg raise\"[tiab]) AND (\"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR \"muscle size\"[tiab] OR hypertrophy[tiab])",
+        "(\"sit-up training\"[tiab] OR \"sit-up exercise\"[tiab] OR \"crunch training\"[tiab] OR \"abdominal crunch\"[tiab] OR \"leg raise training\"[tiab] OR \"hanging leg raise\"[tiab] OR \"abdominal strength training\"[tiab]) AND (weeks[tiab])",
+        "(hanging[tiab] OR \"pull-up bar\"[tiab] OR \"captain\"[tiab]) AND (abdominal*[tiab] OR \"rectus abdominis\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])"
+      ],
+      "credits": { "abdominals": 0.85, "forearms": 0.15, "lats": 0.1 },
+      "changes": [
+        { "muscle": "abdominals", "from": 0.8, "to": 0.85, "paper": "escamilla2006b", "why": "Hanging knee-ups ranked with the top abdominal exercises for rectus and oblique EMG, above lying reverse curls, which are split off below." },
+        { "muscle": "lats", "from": null, "to": 0.1, "paper": "escamilla2006b", "why": "Latissimus EMG was highest in the hanging knee-up group, from holding the hang." }
+      ],
+      "note": "Hanging knee/leg raises rank among the strongest abdominal EMG exercises (Escamilla 2006), but much of the lift is hip flexion, which the app does not track. No growth study yet.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:lying-leg-raise",
+      "applies_to": ["Bent-Knee Hip Raise", "Decline Reverse Crunch", "Flat Bench Leg Pull-In", "Flat Bench Lying Leg Raise", "Flutter Kicks", "Leg Lift", "Leg Pull-In", "Reverse Crunch", "Seated Flat Bench Leg Pull-In", "Seated Leg Tucks", "Bottoms Up"],
+      "growth": { "status": "none", "papers": [], "measured": [], "summary": "No training study measured abdominal size after lying leg raises or reverse crunches." },
+      "emg": { "status": "direct", "papers": ["clark2003", "kim2016", "park2019", "youdas2008", "escamilla2006b"], "summary": "Reverse curls and leg lowering drew less rectus EMG than curl-ups, and leg raises leaned on the hip flexors. They still beat a plank, and an inclined reverse crunch ranked high." },
+      "searches": [
+        "(crunch*[tiab] OR \"sit-up\"[tiab] OR \"sit-ups\"[tiab] OR \"curl-up\"[tiab] OR plank*[tiab] OR \"rollout\"[tiab] OR \"ab wheel\"[tiab] OR \"leg raise\"[tiab]) AND (\"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR \"muscle size\"[tiab] OR hypertrophy[tiab])",
+        "(\"leg raise\"[tiab] OR \"leg raises\"[tiab] OR \"leg lift\"[tiab] OR \"leg-raise\"[tiab] OR \"reverse crunch\"[tiab] OR \"knee raise\"[tiab] OR \"knee-up\"[tiab] OR \"hanging\"[tiab] OR \"toes-to-bar\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab]) AND (abdominal*[tiab] OR \"rectus abdominis\"[tiab])"
+      ],
+      "credits": { "abdominals": 0.7 },
+      "changes": [
+        { "muscle": "abdominals", "from": 0.8, "to": 0.7, "paper": "clark2003", "why": "Reverse curl-ups and leg lowering drew significantly less rectus EMG than curl-ups, and leg raises shifted work to the hip flexors (Kim 2016)." },
+        { "muscle": "forearms", "from": 0.15, "to": 0, "paper": "clark2003", "why": "No hang, so no grip demand. Removed." },
+        { "muscle": "abdominals", "from": 1.0, "to": 0.7, "paper": "youdas2008", "why": "Bottoms Up was unprofiled (tag fallback 1.0). It is a lying leg/hip raise, and leg thrusts drew high rectus femoris." }
+      ],
+      "note": "Lying leg raises and reverse crunches work the abs less than curl-ups (Clark 2003) and lean on the untracked hip flexors (Kim 2016), so they count a bit under a crunch.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:plank-pike-tuck",
+      "applies_to": ["Butt-Ups", "Suspended Reverse Crunch"],
+      "growth": { "status": "analog", "papers": ["takai2017"], "measured": [], "summary": "Takai's wheeled-platform programme mixed roll-outs with roll-in/V-shape moves from a push-up position and grew the rectus abdominis. No pike-only or tuck-only programme has been studied." },
+      "emg": { "status": "direct", "papers": ["escamilla2010", "escamilla2006b", "cugliari2017"], "summary": "Ball and wheel pikes and knee-ups from a plank drew high rectus and oblique EMG and 17-25% MVIC latissimus. On suspension straps, pike and knee-tuck were below the roll-out." },
+      "credits": { "abdominals": 0.8, "lats": 0.1 },
+      "changes": [
+        { "muscle": "abdominals", "from": null, "to": 0.8, "paper": "escamilla2010", "why": "New profile. Pikes reached 46-55% MVIC rectus and 84% external oblique, near roll-out levels, but Cugliari ranked suspension pike and tuck below the roll-out, and the hip flexors share the work." },
+        { "muscle": "lats", "from": null, "to": 0.1, "paper": "escamilla2010", "why": "Latissimus 17-25% MVIC in pike and knee-up." }
+      ],
+      "note": "Pikes and knee tucks from a plank (ball, wheel or straps) rank close to roll-outs for abdominal EMG, with some lat work. Butt-Ups and suspended reverse crunches sit here.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:moving-plank",
+      "applies_to": ["Mountain Climbers", "Spider Crawl"],
+      "growth": { "status": "analog", "papers": ["takai2017", "hoshikawa2013"], "measured": [], "summary": "Plank programmes grew the internal oblique but not the rectus abdominis (Takai), or nothing beyond sport alone (Hoshikawa)." },
+      "emg": { "status": "analog", "papers": ["escamilla2010"], "summary": "No EMG study of mountain climbers or crawls was found. The Swiss-ball knee-up is the closest measured movement." },
+      "searches": [
+        "(\"mountain climber\"[tiab] OR \"mountain climbers\"[tiab] OR \"dead bug\"[tiab] OR \"bicycle\"[ti] OR \"bicycle crunch\"[tiab] OR \"body saw\"[tiab] OR \"bodysaw\"[tiab] OR \"spiderman\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab]) AND (abdominal*[tiab] OR \"rectus abdominis\"[tiab] OR core[tiab])"
+      ],
+      "credits": { "abdominals": 0.4, "front delt": 0.1 },
+      "changes": [
+        { "muscle": "abdominals", "from": null, "to": 0.4, "paper": "takai2017", "why": "Unprofiled before (tags: Mountain Climbers quadriceps 1.0; Spider Crawl abdominals 1.0). These are plank-based, and plank training did not grow the rectus abdominis. Set just above the static plank for the alternating knee drive." },
+        { "muscle": "front delt", "from": null, "to": 0.1, "paper": "takai2017", "why": "Estimate: support on straight arms. Replaces the 0.5 chest/shoulder/triceps/hamstring tag credits, which have no data." }
+      ],
+      "note": "Moving planks (mountain climbers, spider crawls) are mostly conditioning. Plank-type training has not grown the rectus abdominis, so they count well under a crunch.",
+      "confidence": "low"
+    },
+    {
+      "profile": "crunch",
+      "applies_to": ["Cross-Body Crunch", "Crunch - Hands Overhead", "Crunch - Legs On Exercise Ball", "Crunches", "Decline Crunch", "Decline Oblique Crunch", "Elbow to Knee", "Frog Sit-Ups", "Jackknife Sit-Up", "Oblique Crunches", "Oblique Crunches - On The Floor", "Otis-Up", "Side Jackknife", "Tuck Crunch", "Air Bike", "Cocoons", "Janda Sit-Up"],
+      "growth": { "status": "direct", "papers": ["rutkowskakucharska2018"], "measured": ["abdominals"], "summary": "4 weeks of curl-up training increased rectus abdominis and anterolateral abdominal CSA on MRI. The abstract describes no control group." },
+      "emg": { "status": "direct", "papers": ["escamilla2006", "escamilla2010", "clark2003", "burden2013", "juker1998", "pereira2017", "workman2008"], "summary": "Curl-ups gave high rectus and oblique EMG with low psoas/rectus femoris. The bicycle-style criss-cross was the strongest Pilates mat exercise. The Janda sit-up maximised rectus and minimised rectus femoris." },
+      "credits": { "abdominals": 1.0 },
+      "changes": [
+        { "muscle": "abdominals", "from": 0.45, "to": 1.0, "paper": "pereira2017", "why": "Cocoons is a lying crunch-plus-knee-tuck, not a plank. Moved here from the plank profile." },
+        { "muscle": "abdominals", "from": 0.85, "to": 1.0, "paper": "workman2008", "why": "The Janda sit-up co-contracts the hamstrings to switch off the hip flexors, giving the highest rectus activation and lowest rectus femoris. Moved from sit-up to crunch." }
+      ],
+      "note": "Spine-flexion crunches keep the work on the abs with little hip-flexor help (Juker 1998, Escamilla 2010). A 4-week curl-up programme increased rectus abdominis CSA on MRI.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "sit-up",
+      "applies_to": ["3/4 Sit-Up", "Press Sit-Up", "Sit-Up", "Weighted Sit-Ups - With Bands"],
+      "growth": { "status": "none", "papers": [], "measured": [], "summary": "No training study measured abdominal size after sit-ups; Thomas 1989 (incline sit-ups, girth only) has no DOI." },
+      "emg": { "status": "direct", "papers": ["juker1998", "sullivan2015", "burden2013", "parfrey2008", "kim2016", "escamilla2006", "escamilla2006b"], "summary": "Sit-ups drew 15-35% MVC psoas against <10% in curl-ups. Traditional and feet-anchored sit-ups shifted work to rectus femoris, while trunk-flexion-focused sit-ups kept more on the rectus and obliques." },
+      "searches": [
+        "(\"rectus abdominis\"[tiab] OR \"abdominal muscle\"[tiab]) AND (thickness[tiab] OR \"cross-sectional area\"[tiab] OR hypertrophy[tiab]) AND (training[tiab]) AND (crunch*[tiab] OR \"sit-up\"[tiab] OR \"sit-ups\"[tiab] OR \"abdominal exercise\"[tiab] OR \"trunk exercise\"[tiab] OR \"core training\"[tiab])",
+        "(\"sit-up training\"[tiab] OR \"sit-up exercise\"[tiab] OR \"crunch training\"[tiab] OR \"abdominal crunch\"[tiab] OR \"leg raise training\"[tiab] OR \"hanging leg raise\"[tiab] OR \"abdominal strength training\"[tiab]) AND (weeks[tiab])",
+        "Europe PMC: \"rectus abdominis\" AND (crunch OR \"sit-up\" OR \"curl-up\" OR plank OR \"ab wheel\" OR rollout) AND (\"muscle thickness\" OR \"cross-sectional area\") AND weeks"
+      ],
+      "credits": { "abdominals": 0.85 },
+      "changes": [],
+      "note": "The first part of a sit-up is a crunch. Past that, the hip flexors take over (psoas 15-35% vs <10% in curl-ups), and anchoring the feet makes it worse. A 3/4 sit-up with free feet keeps most of the set on the abs.",
+      "confidence": "low"
+    },
+    {
+      "profile": "oblique",
+      "applies_to": ["Alternate Heel Touchers", "Barbell Side Bend", "Dumbbell Side Bend"],
+      "growth": { "status": "none", "papers": [], "measured": [], "summary": "No training study measured oblique size after side bends." },
+      "emg": { "status": "analog", "papers": ["kinney2020"], "summary": "A side-lying trunk raise (lateral flexion against gravity) drove the obliques above 100% MVC. No normalised EMG with DOI was found for standing dumbbell side bends." },
+      "searches": [
+        "(\"russian twist\"[tiab] OR \"side bend\"[tiab] OR \"side-bend\"[tiab] OR \"trunk rotation exercise\"[tiab] OR \"rotational exercise\"[tiab] OR \"woodchop\"[tiab] OR \"wood chop\"[tiab] OR \"landmine\"[tiab] OR \"bicycle crunch\"[tiab] OR \"oblique crunch\"[tiab] OR \"twisting curl-up\"[tiab] OR \"lateral flexion\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab]) AND (oblique*[tiab])",
+        "(\"trunk rotation\"[tiab] OR \"torso rotation\"[tiab] OR \"axial rotation\"[tiab] OR \"lateral bending\"[tiab] OR \"side-bending\"[tiab]) AND (exercise*[ti] OR training[ti] OR \"resistance\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab]) AND (\"external oblique\"[tiab] OR \"internal oblique\"[tiab] OR \"abdominal muscles\"[tiab])"
+      ],
+      "credits": { "abdominals": 0.7 },
+      "changes": [],
+      "note": "Side bends load the obliques through lateral flexion. They hit the obliques hard but the rectus abdominis little, so they count below a crunch for the whole abdominal wall.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:trunk-rotation",
+      "applies_to": ["Plate Twist", "Russian Twist", "Seated Barbell Twist", "Landmine 180's", "Spell Caster"],
+      "growth": { "status": "none", "papers": [], "measured": [], "summary": "No training study measured abdominal size after twists or standing rotations. Brobakken 2023 trained rotation plus crunches but measured only fat." },
+      "emg": { "status": "direct", "papers": ["mcgill1991", "andersson2002"], "summary": "Resisted twisting drove the obliques (about 52-55% MVC) and the latissimus (74%) but barely the rectus abdominis (22%; 'little activated in all rotations')." },
+      "searches": [
+        "(\"russian twist\"[tiab] OR \"side bend\"[tiab] OR \"side-bend\"[tiab] OR \"trunk rotation exercise\"[tiab] OR \"rotational exercise\"[tiab] OR \"woodchop\"[tiab] OR \"wood chop\"[tiab] OR \"landmine\"[tiab] OR \"bicycle crunch\"[tiab] OR \"oblique crunch\"[tiab] OR \"twisting curl-up\"[tiab] OR \"lateral flexion\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab]) AND (oblique*[tiab])",
+        "(McGill SM[au]) AND (twist*[tiab] OR \"axial\"[tiab] OR \"lateral\"[tiab] OR \"side support\"[tiab]) AND (EMG[tiab] OR electromyograph*[tiab] OR myoelectric[tiab])"
+      ],
+      "credits": { "abdominals": 0.6, "lats": 0.1 },
+      "changes": [
+        { "muscle": "abdominals", "from": 0.7, "to": 0.6, "paper": "andersson2002", "why": "Rotation recruits the obliques but leaves the rectus abdominis 'little activated', and the rectus is the bulk of the tracked abdominals. Landmine 180's and Spell Caster were unprofiled (tags 1.0)." },
+        { "muscle": "lats", "from": null, "to": 0.1, "paper": "mcgill1991", "why": "Latissimus reached 74% MVC in maximal twisting. Kept low because EMG is not growth." }
+      ],
+      "note": "Twisting works the obliques (and lats) but barely the rectus abdominis (McGill 1991; Andersson 2002), so a set counts as just over half an abdominal set.",
+      "confidence": "low"
+    },
+    {
+      "profile": "plank",
+      "applies_to": ["Plank", "Dead Bug", "Isometric Wipers"],
+      "growth": { "status": "direct", "papers": ["takai2017", "hoshikawa2013", "kong2015"], "measured": ["abdominals"], "summary": "Planks to failure grew the internal oblique but not the rectus abdominis in 10 weeks (Takai). Six months of planks added nothing over soccer alone (Hoshikawa). Prone bridging thickened the lateral abdominals in back-pain patients (Kong)." },
+      "emg": { "status": "direct", "papers": ["calatayud2017", "park2019", "pereira2017", "escamilla2010"], "summary": "Stable planks drew less rectus EMG than leg raises or suspended/roll-out planks. The dead bug was among the lowest mat exercises." },
+      "credits": { "abdominals": 0.35 },
+      "changes": [
+        { "muscle": "abdominals", "from": 0.45, "to": 0.35, "paper": "takai2017", "why": "Plank training to failure did not grow the rectus abdominis (only the internal oblique), and Hoshikawa 2013 found no added trunk growth over 6 months." },
+        { "muscle": "abdominals", "from": 0.7, "to": 0.35, "paper": "calatayud2017", "why": "Isometric Wipers is a push-up-position plank with side-to-side weight shifts, not a twist. Moved from oblique to plank (exercise identity from the library description; verify)." }
+      ],
+      "note": "Planks are a weak growth stimulus: plank programmes grew the deep obliques but not the rectus abdominis (Takai 2017, Hoshikawa 2013). Useful for bracing; counts about a third of an ab set.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "NEW:side-bridge",
+      "applies_to": ["Side Bridge"],
+      "growth": { "status": "direct", "papers": ["takai2017", "hoshikawa2013"], "measured": ["abdominals"], "summary": "Both programmes included lateral planks. In Takai the internal oblique grew but the rectus did not; in Hoshikawa there was no gain beyond controls." },
+      "emg": { "status": "direct", "papers": ["kinney2020", "juker1998", "garciajaen2026", "calatayud2017"], "summary": "Side planks drove the internal oblique hard (about 38-107% MVC) and external oblique moderately, with low psoas; Juker called it the best abdominal-wall exercise." },
+      "credits": { "abdominals": 0.45 },
+      "changes": [],
+      "note": "Side planks hit the obliques far harder than front planks (Kinney 2020: internal oblique 107% MVC) with little hip-flexor work, but the rectus abdominis did not grow from plank programmes.",
+      "confidence": "low"
+    },
+    {
+      "profile": "neck",
+      "applies_to": ["Lying Face Down Plate Neck Resistance", "Lying Face Up Plate Neck Resistance", "Seated Head Harness Neck Resistance"],
+      "growth": { "status": "direct", "papers": ["conley1997", "maeda1994", "kramer2013"], "measured": ["neck"], "summary": "Head-extension sets (3x10RM, 12 weeks) grew the neck extensors about 24% by MRI, while a whole-body programme without neck work grew none. Flexion/extension/side-bend training raised neck girth about 5% in 8 weeks." },
+      "emg": { "status": "direct", "papers": ["rivard2017", "kumar2002"], "summary": "A vertical load (plate or harness) maximised semispinalis and splenius activity in extension; flexion needed more EMG per unit force than extension." },
+      "credits": { "neck": 1.0 },
+      "changes": [],
+      "note": "Direct neck work is required: 12 weeks of head extensions grew the neck extensors about 24% (MRI), while squats, deadlifts and rows grew the neck not at all (Conley 1997).",
+      "confidence": "high"
+    },
+    {
+      "profile": "NEW:neck-isometric",
+      "applies_to": ["Isometric Neck Exercise - Front And Back", "Isometric Neck Exercise - Sides"],
+      "growth": { "status": "none", "papers": [], "measured": [], "summary": "No growth study of isometric-only neck training was found. Dynamic neck training does grow the neck (Conley 1997, Maeda 1994)." },
+      "emg": { "status": "direct", "papers": ["kumar2002", "rivard2017"], "summary": "Isometric neck exertions recruited the sternocleidomastoid, splenius and trapezius in direction-specific patterns, the same tests this exercise mimics." },
+      "searches": [
+        "(isometric[tiab]) AND (neck[tiab] OR cervical[tiab]) AND (training[tiab] OR exercise[tiab]) AND (\"cross-sectional area\"[tiab] OR \"muscle thickness\"[tiab] OR \"muscle size\"[tiab] OR circumference[tiab] OR girth[tiab])",
+        "(neck[tiab] OR cervical[tiab]) AND (training[tiab]) AND (sternocleidomastoid[tiab] OR \"splenius\"[tiab] OR \"semispinalis\"[tiab] OR \"neck flexor\"[tiab] OR \"neck extensor\"[tiab]) AND (\"cross-sectional area\"[tiab] OR thickness[tiab] OR hypertrophy[tiab] OR volume[tiab])"
+      ],
+      "credits": { "neck": 1.0 },
+      "changes": [],
+      "note": "Self-resisted isometric holds load the same neck muscles (Kumar 2002), but only dynamic neck training has been shown to grow them. The credit is kept at 1.0 for lack of contrary data.",
+      "confidence": "low"
+    }
+  ],
+  "unresolved": [
+    "Konrad, Schmitz & Denner 2001 (J Athl Train 36:109, PMID 12937449, PMC155519): curl-up >50% MVC isolated abs; sit-up raised peak activation; lateral-flexion tasks mainly hit external oblique. No DOI found in PubMed or Crossref, so not cited; it would support the side-bend profile.",
+    "Mansell et al. 2005 (J Athl Train 40:310, PMID 16404453): 8 weeks of neck flexion/extension resistance training; women's neck girth rose 3.4% 'regardless of training group'. That is a null growth result for machine neck work, but it has no DOI and is not cited.",
+    "Piering 1993 (J Athl Train, PMID 16558218): crunch variants and leg raise gave similar rectus EMG. No DOI.",
+    "Thomas & Ridder 1989 (J Sports Med Phys Fitness, PMID 2528028): 10 weeks of ab-machine or incline sit-ups left abdominal girths 'generally unaltered' (girth confounded by fat). No DOI.",
+    "Tanimoto 2008 (PMID 18978616) included an 'abdominal bend' in a 5-exercise whole-body programme and measured thickness at six sites; the abstract does not say whether the abdomen was one of them or report it separately.",
+    "Takai 2017: per-muscle percentage changes are in the full-text results/tables, which the fetch tool truncated. Only the direction (RA up only with wheeled platforms; IO up in both) is cited.",
+    "Isometric Wipers was reassigned to plank on the assumption that it is the push-up-position weight-shift drill; check the library description before applying.",
+    "No EMG study with a DOI was found for mountain climbers, spider crawls, landmine rotations, standing dumbbell rotations or standing dumbbell side bends."
+  ]
+}

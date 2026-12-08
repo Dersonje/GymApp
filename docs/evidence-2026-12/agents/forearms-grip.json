@@ -1,0 +1,485 @@
+{
+ "group": "forearms-grip",
+ "papers": {
+  "andrushko2018": {
+   "pmid": "29357520",
+   "doi": "10.1152/japplphysiol.00971.2017",
+   "kind": "growth",
+   "finding": "Four weeks of unilateral eccentric wrist-flexion training, 3 times a week, grew the trained (non-immobilized) wrist flexors 7.1% in ultrasound thickness against -3.7% in controls; the effect was specific to the trained flexors.",
+   "quote": "participants were randomly assigned to a resistance training (eccentric wrist flexion, 3 times/week) or control group for 4 weeks. ... Muscle thickness differed between groups for the immobilized (training: 2.8% vs. control: -3.2%; P = 0.01) and nonimmobilized wrist flexors (training: 7.1% vs. control: -3.7%; P = 0.02). Strength preservation was nonspecific to contraction type ( P = 0.69, [Formula: see text] = 0.03) yet specific to the trained flexors muscle.",
+   "source_read": "abstract"
+  },
+  "farthing2005": {
+   "pmid": "16177613",
+   "doi": "10.1249/01.mss.0000177588.74448.75",
+   "kind": "growth",
+   "finding": "Six weeks of maximal isometric ulnar-deviation training, 4 times a week, increased trained-forearm muscle thickness 4.1% against -4.0% in controls.",
+   "quote": "Strength training was 6 wk of maximal isometric ulnar deviation, 4x wk(-1). ... Training groups increased trained limb muscle thickness (RIGHT and LEFT combined: 4.1%) compared to CON (-4.0%) (P < 0.01).",
+   "source_read": "abstract"
+  },
+  "matsuse2011": {
+   "pmid": "21778674",
+   "doi": "10.2739/kurumemedj.57.125",
+   "kind": "growth",
+   "finding": "Six weeks of reciprocal wrist flexion/extension against electrically stimulated antagonists (10 sets of 10, 3 times a week) grew forearm flexor CSA 9.6% and extensor CSA 5.1%; plain isometric electrical stimulation did not.",
+   "quote": "Subjects trained 3 times a week for 6 weeks. Each session consisted of 10 sets of 10 reciprocal 2-sec wrist flexions and extensions separated by 1-min rest intervals. ... The HYB group demonstrated statistically significant increases in wrist extension torques (22.8%, p<0.01), forearm flexor CSA (9.6%, p<0.01), and in forearm extensor CSA (5.1%, p<0.05) at the end of training. There was no increase in torque or CSA in the ES or CN groups.",
+   "source_read": "abstract"
+  },
+  "boyes2017": {
+   "pmid": "28249351",
+   "doi": "10.1002/mus.25637",
+   "kind": "growth",
+   "finding": "Four weeks of isometric handgrip training (120 repetitions a week, high or low frequency) increased muscle thickness of the trained forearm in both groups.",
+   "quote": "Testing occurred twice before and once after 4 weeks of right-handed isometric handgrip training totaling 120 weekly repetitions. Measures were maximal isometric handgrip and wrist flexion torque, muscle thickness, and muscle activation (electromyography; EMG). RESULTS: Grip strength was greater in both limbs posttraining, pooled across groups (P < 0.001). Trained limb muscle thickness increased in both groups (P < 0.05; untrained, P = 0.897).",
+   "source_read": "abstract"
+  },
+  "wong2024": {
+   "pmid": "38168713",
+   "doi": "10.1007/s00421-023-05386-y",
+   "kind": "growth",
+   "finding": "In 179 people, 6 weeks of isometric handgrip training: only low-intensity gripping with blood-flow restriction increased forearm (ulna) muscle thickness; maximal 4 x 5 s squeezes and 4 x 2 min at 30% without restriction did not.",
+   "quote": "Participants were randomly assigned to one of four groups: 1) low-intensity (4 × 2 min of 30% MVC; LI, n = 47), 2) low-intensity with blood flow restriction (LI + 50% arterial occlusion pressure; LI-BFR, n = 41), 3) maximal effort (4 × 5 s of 100% MVC; MAX, n = 47), and 4) non-exercise control (CON, n = 44). ... Muscle thickness did not change in the untrained arm, but ulna muscle thickness was increased within the trained arm of the LI-BFR group (0.06 SD 0.11 cm).",
+   "source_read": "abstract"
+  },
+  "wong2025": {
+   "pmid": "39604154",
+   "doi": "10.1249/MSS.0000000000003613",
+   "kind": "growth",
+   "finding": "Re-analysis of the same 179-person handgrip trial: only the blood-flow-restricted group showed a significant muscle-thickness effect, and the authors conclude growth may not have occurred to any meaningful extent; maximal training raised strength without being driven by growth.",
+   "quote": "Although the LI-BFR group showed a significant effect on MTHchg ( P = 0.018), MTHchg was not significantly related to handgrip strength change (HGchg) ( P = 0.281) ... CONCLUSIONS: Muscle growth may not have occurred to an extent that would require vascular adaptation. Training maximally induced the greatest strength adaptations but was seemingly not driven by muscle growth.",
+   "source_read": "abstract"
+  },
+  "andersen2026": {
+   "pmid": "42111351",
+   "doi": "10.3389/fphys.2026.1807492",
+   "kind": "growth",
+   "finding": "Advanced climbers doing 5 weeks of isometric finger-flexor training on a fingerboard device (3 sets of 7 s on / 3 s off to failure, twice a week) increased forearm circumference 0.6 cm (75% MVC) and 0.8 cm (40% MVC with blood-flow restriction); pilot, no control group, girth only.",
+   "quote": "Twenty-two climbers were randomly allocated to LL-BFR or HL performing training twice per week for five weeks. ... both groups increased ... forearm circumference (LL-BFR; 0.8 cm, p=0.012, HL; 0.6, p=0.038) ... Both protocols consisted of three sets of repeated isometric contractions to failure. The intensity was set to 40% of MVC for LL-BFR and 75% of MVC for HL. Each repetition lasted seven seconds, followed by three seconds of rest.",
+   "source_read": "fulltext"
+  },
+  "kobayashi2026": {
+   "pmid": "42829982",
+   "doi": "10.1080/02640414.2026.2741751",
+   "kind": "growth",
+   "finding": "MRI, 12 weeks of incline or preacher dumbbell curls (5 x 10 at 70% 1RM, twice a week) grew the brachioradialis 13.5% and 17.6% alongside biceps brachii (+22.1%/+18.9%) and brachialis (+17.1%/+21.1%): curls grow the brachioradialis nearly as much as the other elbow flexors.",
+   "quote": "Twenty-one untrained adults trained one arm with incline curls and the contralateral arm with preacher curls for 12 weeks (70% one-repetition maximum; 5 sets of 10 repetitions, twice weekly). Magnetic resonance imaging quantified volumes of biceps brachii (BB), brachialis (BRC), brachioradialis (BRR), and total elbow flexors. ... BB hypertrophy was greater after incline than preacher training (+22.1% vs. +18.9%, Hedges' g = 0.33), whereas BRC (+17.1% vs. +21.1%, g = 0.50) and BRR (+13.5% vs. +17.6%, g = 0.47) hypertrophy was greater after preacher training",
+   "source_read": "abstract"
+  },
+  "coratella2023": {
+   "pmid": "36976950",
+   "doi": "10.3390/sports11030064",
+   "kind": "emg",
+   "finding": "Competitive bodybuilders curling on a cable at each grip's own 8-RM (straight bar for palms-up and palms-down, rope for neutral): the supinated grip gave the highest biceps (+19% vs pronated, +12% vs neutral) AND the highest brachioradialis excitation (+5% vs pronated, +6% vs neutral). Neither the hammer nor the reverse grip raised brachioradialis activity.",
+   "quote": "Ten competitive bodybuilders performed bilateral biceps curl in non-exhaustive 6-rep sets using 8-RM with the forearm in supinated, pronated, and neutral positions. ... (i) biceps brachii excitation was greater with the supinated compared to the pronated [+19(7)%, ES: 2.60] and neutral handgrip [+12(9)%, ES: 1.24], (ii) the brachioradialis showed greater excitation with the supinated compared to the pronated [+5(4)%, ES: 1.01] and neutral handgrip [+6(5)%, ES: 1.10] ... The biceps curl variations were performed using a Cable Tower (Technogym, Cesena, Italy), with one end of the pulley connected to a bar (42.5 cm length, Technogym, Cesena, Italy) for the supinated and pronated handgrip, and with a rope (Technogym, Cesena, Italy) for the neutral handgrip.",
+   "source_read": "fulltext"
+  },
+  "chen2026": {
+   "pmid": "43053970",
+   "doi": "10.3389/fphys.2026.1741384",
+   "kind": "emg",
+   "finding": "Maximal isometric elbow flexion in 40 adults: torque was highest with a neutral (hammer) forearm and lowest pronated; biceps EMG was lower pronated than neutral or supinated, and the brachioradialis-to-biceps ratio rose in pronation at most elbow angles.",
+   "quote": "At each angle, both torque measures were highest in neutral, intermediate in supination, and lowest in pronation. ... BB RMS in pronation was lower than in neutral and supination. ... The ratio was higher in pronation at 60° and 75°, and at 90° relative to neutral, whereas no rotation differences were detected at 105°.",
+   "source_read": "abstract"
+  },
+  "fukunaga2023": {
+   "pmid": "36793573",
+   "doi": "10.26603/001c.68073",
+   "kind": "emg",
+   "finding": "Band exercises at moderate effort: ulnar deviation activated flexor carpi ulnaris to 40.3% MVC; forearm pronation activated pronator teres to 73.0% and flexor digitorum superficialis to 63.8% MVC.",
+   "quote": "The ulnar deviation exercise selectively activated FCU (40.3%) versus FDS (19.5%, p=0.009) and PT (21.5%, p=0.022). Conversely, the pronation exercise selectively activated FDS (63.8%, p=0.002) and PT (73.0%, p=0.001) versus FDS (27.4%).",
+   "source_read": "abstract"
+  },
+  "koukoubis1995": {
+   "pmid": "7553008",
+   "doi": "10.1007/BF01552388",
+   "kind": "emg",
+   "finding": "Climbers hanging from four fingers then doing a pull-up: flexor digitorum superficialis ran at 0.64 of MVC while simply hanging and 0.69 during the pull-up, when brachioradialis reached 0.67 and biceps only 0.33.",
+   "quote": "During hanging, FD showed the highest normalized IEMG (0.64 +/- 0.20). During pull-up, the highest IEMG was produced by FD (0.69 +/- 0.25) and BR (0.67 +/- 0.19), while BB showed only 0.33 +/- 0.12 and IN 0.09 +/- 0.06.",
+   "source_read": "abstract"
+  },
+  "exel2023": {
+   "pmid": "37927449",
+   "doi": "10.3389/fspor.2023.1251089",
+   "kind": "emg",
+   "finding": "In finger dead hangs with arms straight or locked off at 90° or 135°, biceps, trapezius and latissimus activity changed with arm position but finger-flexor activity did not; the straight-arm hang loads the forearm with the least elbow and shoulder stress.",
+   "quote": "Muscle activations varied across conditions for biceps brachii (p < 0.001), trapezius (p < 0.001), and latissimus dorsi, except for the finger flexors (p = 0.15). DISCUSSION: Our findings indicate that isometric finger dead hangs with arms fully extended are effective for training forearm force capacities while minimizing stress on the elbow and shoulder joints.",
+   "source_read": "abstract"
+  },
+  "ferreruris2023": {
+   "pmid": "37304875",
+   "doi": "10.7717/peerj.15464",
+   "kind": "emg",
+   "finding": "Maximal finger dead hangs in 25 climbers: grip shape changed which forearm muscles worked — the open-hand sloper grip drew more flexor digitorum superficialis and flexor carpi radialis, the crimp more superficialis than the slope.",
+   "quote": "Greater global (p ≤ 0.044, d ≥ 0.268), FDS (p ≤ 0.005, d ≥ 0.277), and FCR (p < 0.001, d ≥ 1.049) activity was observed for the SLOPER compared to CRIMP and SLOPE, while EDC (p ≤ 0.005, d ≥ 0.505) showed lower activity in the SLOPER compared to the other two grip positions.",
+   "source_read": "abstract"
+  },
+  "pratt2020": {
+   "pmid": "32446132",
+   "doi": "10.1016/j.jelekin.2020.102428",
+   "kind": "emg",
+   "finding": "In 29 trained lifters deadlifting 50-90% 1RM, the mixed grip produced the least brachioradialis and flexor carpi ulnaris activity; double-overhand and hook grips worked the forearm more.",
+   "quote": "MG elicited the least BR and FCU activation regardless of load and sex (p < 0.01; ES = 0.64-0.68) and was consistently ranked as the easiest grip for any load. ... Athletes aiming to maximise muscle activation and potentially develop their grip strength should utilise a DOH grip or HG.",
+   "source_read": "abstract"
+  },
+  "krings2021": {
+   "pmid": "30694963",
+   "doi": "10.1519/JSC.0000000000002954",
+   "kind": "emg",
+   "finding": "Fat-grip attachments raised forearm-muscle EMG (and lowered upper-arm EMG) on deadlifts, bent-over rows and pull-ups, but changed nothing for upright rows and concentration curls.",
+   "quote": "Electromyography muscle activity was significantly increased in the forearm and shoulder muscles, but significantly decreased in the upper arm muscles with the use of FG during deadlift, bent-over row, and pull-ups. However, there were no differences for EMG activity for upright row and concentration curl.",
+   "source_read": "abstract"
+  },
+  "mcgill2009": {
+   "pmid": "19528856",
+   "doi": "10.1519/JSC.0b013e318198f8f7",
+   "kind": "emg",
+   "finding": "EMG-driven spine model of strongman events including the farmer's walk and super yoke: carries demand large torso co-contraction, the yoke walk drove quadratus lumborum to buttress hip-abduction weakness and produced the highest spine loads. Only torso and hip muscles were recorded.",
+   "quote": "Muscle electromyographic data from various torso and hip muscles, together with kinematic measures, were input to an anatomically detailed model of the torso ... Events included the farmer's walk, super yoke, Atlas stone lift, suitcase carry, keg walk, tire flip, and log lift. ... Unexpectedly, the super yoke carry resulted in the highest loads on the spine. This was attributed to the weight of the yoke coupled with the massive torso muscle cocontraction",
+   "source_read": "abstract"
+  },
+  "ellestad2024": {
+   "pmid": "38665162",
+   "doi": "10.70252/NWUE9985",
+   "kind": "emg",
+   "finding": "Farmer's carry with about 50.7 kg total raised rectus abdominis, external oblique, longissimus and multifidus activity above a stationary farmer's hold; only trunk muscles were measured.",
+   "quote": "The FC/FH load averaged 50.7±1.9 kg, where it was used across equally weighted dumbbells. The FC elicited higher activation bilaterally in the LT, MF, RA, and EO, compared to the FH.",
+   "source_read": "abstract"
+  }
+ },
+ "movements": [
+  {
+   "profile": "forearm-isolation",
+   "applies_to": [
+    "Palms-Up Barbell Wrist Curl Over A Bench",
+    "Palms-Up Dumbbell Wrist Curl Over A Bench",
+    "Seated Dumbbell Palms-Up Wrist Curl",
+    "Seated One-Arm Dumbbell Palms-Up Wrist Curl",
+    "Seated Palm-Up Barbell Wrist Curl",
+    "Standing Palms-Up Barbell Behind The Back Wrist Curl",
+    "Finger Curls"
+   ],
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "andrushko2018",
+     "matsuse2011"
+    ],
+    "measured": [
+     "forearms"
+    ],
+    "summary": "Dynamic eccentric wrist-flexion training grew the wrist flexors 7.1% in 4 weeks (Andrushko); resisted reciprocal wrist flexion grew flexor CSA 9.6% (Matsuse, electrically-resisted, so supporting)."
+   },
+   "emg": {
+    "status": "none",
+    "papers": [],
+    "summary": "No study measured forearm EMG during a wrist curl or finger curl; only band ulnar-deviation/pronation EMG exists (Fukunaga 2023)."
+   },
+   "searches": [
+    "(\"wrist curl\"[tiab] OR \"wrist curls\"[tiab] OR \"wrist flexion exercise\"[tiab] OR \"wrist extension exercise\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])",
+    "\"wrist curl\" / \"finger curl\" Europe PMC phrase search",
+    "(\"wrist flexor*\"[tiab] OR \"forearm muscle*\"[tiab]) AND (\"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR hypertroph*[tiab]) AND (training[tiab]) AND (weeks[tiab])"
+   ],
+   "credits": {
+    "forearms": 1.0
+   },
+   "changes": [],
+   "note": "Direct wrist-flexor work. Eccentric wrist-flexion training grew the wrist flexors 7.1% in four weeks (Andrushko 2018). Finger curls work the same flexor mass through a longer range.",
+   "confidence": "medium"
+  },
+  {
+   "profile": "NEW:wrist-extension-curl",
+   "applies_to": [
+    "Palms-Down Dumbbell Wrist Curl Over A Bench",
+    "Palms-Down Wrist Curl Over A Bench",
+    "Seated Dumbbell Palms-Down Wrist Curl",
+    "Seated One-Arm Dumbbell Palms-Down Wrist Curl",
+    "Seated Palms-Down Barbell Wrist Curl"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "matsuse2011"
+    ],
+    "measured": [],
+    "summary": "No voluntary wrist-extension training study with size measured; Matsuse's resisted reciprocal flexion/extension grew extensor CSA 5.1% (vs 9.6% flexors), with electrically-stimulated resistance."
+   },
+   "emg": {
+    "status": "none",
+    "papers": [],
+    "summary": "No EMG study of the palms-down wrist curl found."
+   },
+   "searches": [
+    "(\"wrist curl\"[tiab] OR \"wrist curls\"[tiab] OR \"wrist flexion exercise\"[tiab] OR \"wrist extension exercise\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])",
+    "(\"wrist extension\"[tiab] OR \"wrist extensor\"[tiab]) AND (training[tiab]) AND (\"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR hypertroph*[tiab]) AND (healthy[tiab] OR volunteers[tiab] OR participants[tiab])"
+   ],
+   "credits": {
+    "forearms": 1.0
+   },
+   "changes": [],
+   "note": "Direct work for the wrist extensors on the back of the forearm. They are smaller than the flexors and grew about half as much in the one training study that measured both (Matsuse 2011).",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:forearm-rotation",
+   "applies_to": [
+    "Dumbbell Lying Pronation",
+    "Dumbbell Lying Supination",
+    "Wrist Rotations with Straight Bar"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No training study of pronation or supination with forearm size measured."
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "fukunaga2023"
+    ],
+    "summary": "Band pronation drove pronator teres to 73.0% and flexor digitorum superficialis to 63.8% MVC at moderate effort; no dumbbell or bar rotation study."
+   },
+   "searches": [
+    "(pronation[tiab] OR supination[tiab]) AND (strength training[tiab] OR resistance training[tiab]) AND (hypertroph*[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab])"
+   ],
+   "credits": {
+    "forearms": 1.0
+   },
+   "changes": [],
+   "note": "Rotation against a lever works the pronators/supinators and a good share of the forearm flexors (band pronation hit pronator teres 73% MVC, Fukunaga 2023). No growth study; counted as forearm work.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:grip-hold",
+   "applies_to": [
+    "Plate Pinch",
+    "Standing Olympic Plate Hand Squeeze"
+   ],
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "boyes2017",
+     "farthing2005",
+     "wong2024",
+     "wong2025",
+     "andersen2026"
+    ],
+    "measured": [
+     "forearms"
+    ],
+    "summary": "Isometric gripping is an unreliable growth stimulus: 4 weeks of handgrip reps grew forearm thickness (Boyes), but in n=179 neither maximal 5-s squeezes nor 2-min 30% holds did, only blood-flow-restricted gripping (Wong); fingerboard holds to failure raised girth 0.6 cm (Andersen); maximal isometric ulnar deviation grew forearm thickness 4.1% (Farthing)."
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "ferreruris2023"
+    ],
+    "summary": "No EMG of a plate pinch or hand squeeze; maximal finger hangs show grip shape shifts work between finger and wrist flexors."
+   },
+   "searches": [
+    "(handgrip[tiab] OR \"hand grip\"[tiab] OR gripper[tiab] OR \"finger flexor\"[tiab]) AND (training[tiab]) AND (\"muscle thickness\"[tiab] OR hypertroph*[tiab] OR \"cross-sectional area\"[tiab] OR \"muscle volume\"[tiab]) AND (forearm[tiab])",
+    "(\"pinch\"[tiab] OR \"finger flexion\"[tiab]) AND (training[tiab]) AND (hypertroph*[tiab] OR \"muscle thickness\"[tiab]) AND (forearm[tiab])"
+   ],
+   "credits": {
+    "forearms": 0.6
+   },
+   "changes": [
+    {
+     "muscle": "forearms",
+     "from": 1.0,
+     "to": 0.6,
+     "paper": "wong2024",
+     "why": "In the largest isometric-grip trial (n=179) neither maximal nor 30% holds grew the forearm without blood-flow restriction; Boyes 2017 and Andersen 2026 did see growth, so a held grip set is credited as a partial set, matched to the dead hang."
+    }
+   ],
+   "note": "A static squeeze or pinch builds grip strength reliably but forearm size only sometimes: in 179 people only cuff-restricted gripping grew the forearm (Wong 2024). Counted as 0.6 of a set.",
+   "confidence": "medium"
+  },
+  {
+   "profile": "NEW:wrist-roller",
+   "applies_to": [
+    "Wrist Roller"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "andrushko2018",
+     "matsuse2011"
+    ],
+    "measured": [],
+    "summary": "No wrist-roller study; dynamic wrist flexion and extension both grew their muscles in other training models."
+   },
+   "emg": {
+    "status": "none",
+    "papers": [],
+    "summary": "No EMG study of the wrist roller found."
+   },
+   "searches": [
+    "\"wrist roller\" OR \"plate pinch\" OR \"zottman curl\" OR \"reverse curl\" (Europe PMC)",
+    "(\"wrist curl\"[tiab] OR \"wrist curls\"[tiab] OR \"wrist flexion exercise\"[tiab] OR \"wrist extension exercise\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])"
+   ],
+   "credits": {
+    "forearms": 1.0
+   },
+   "changes": [],
+   "note": "Rolling up works the wrist extensors (palms down) or flexors (palms up) concentrically and lowering works them eccentrically, while the fingers hold the handle. A full forearm set; no study of the roller itself.",
+   "confidence": "low"
+  },
+  {
+   "profile": "dead-hang",
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "andersen2026",
+     "boyes2017",
+     "wong2024"
+    ],
+    "measured": [],
+    "summary": "No bar-hang training study with size measured; fingerboard finger-flexor holds to failure raised forearm girth 0.6-0.8 cm in 5 weeks, isometric handgrip grew thickness in one trial and not (without BFR) in the n=179 trial."
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "koukoubis1995",
+     "exel2023",
+     "ferreruris2023"
+    ],
+    "summary": "Finger-hang EMG: flexor digitorum superficialis at 0.64 of MVC during a four-finger hang; finger-flexor activity did not change with arm position while lat, trap and biceps did."
+   },
+   "searches": [
+    "(\"dead hang\"[tiab] OR \"bar hang\"[tiab] OR \"hanging\"[ti]) AND (forearm[tiab] OR grip[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])",
+    "(climb*[tiab]) AND (hangboard[tiab] OR \"finger strength\"[tiab] OR \"dead hang\"[tiab] OR hang[tiab]) AND (training[tiab]) AND (muscle[tiab])"
+   ],
+   "credits": {
+    "forearms": 0.6,
+    "lats": 0.1
+   },
+   "changes": [],
+   "note": "A timed grip hold: the finger flexors run near two-thirds of maximum (Koukoubis 1995), but held grip grows the forearm less reliably than dynamic wrist work (Wong 2024), so a hang is 0.6 of a set.",
+   "confidence": "low"
+  },
+  {
+   "profile": "loaded-carry",
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": [],
+    "summary": "No longitudinal carry or strongman training study measured muscle size; forearm credit is inferred from isometric-grip trials."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "ellestad2024",
+     "mcgill2009"
+    ],
+    "summary": "Carry EMG covers only the trunk and hips: walking raised abdominal and erector activity above a static hold; the yoke walk needed heavy quadratus lumborum and torso co-contraction. No forearm or upper-trap EMG during a carry was found."
+   },
+   "searches": [
+    "(\"farmer*\"[tiab] OR \"loaded carry\"[tiab] OR strongman[tiab]) AND (training[tiab]) AND (hypertroph*[tiab] OR \"muscle thickness\"[tiab] OR \"lean mass\"[tiab])",
+    "(\"farmer*\"[tiab] OR \"loaded carry\"[tiab] OR \"suitcase carry\"[tiab] OR \"yoke\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR \"muscle activ*\"[tiab])",
+    "(\"upper trapezius\"[tiab]) AND (carry*[tiab] OR \"hand-held load\"[tiab] OR \"holding load\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])"
+   ],
+   "credits": {
+    "forearms": 0.6,
+    "traps": 0.6,
+    "abdominals": 0.3,
+    "lower back": 0.25,
+    "glutes": 0.1,
+    "quadriceps": 0.1,
+    "calves": 0.1
+   },
+   "changes": [
+    {
+     "muscle": "forearms",
+     "from": 0.8,
+     "to": 0.6,
+     "paper": "wong2024",
+     "why": "The farmer's walk loads the forearm as an isometric grip hold, which grew the forearm only with blood-flow restriction in the n=179 handgrip trial; matched to the dead hang."
+    }
+   ],
+   "note": "A timed grip-and-brace set. Walking raises trunk muscle activity above standing with the same load (Ellestad 2024); grip is a held squeeze, so forearms count 0.6. No study has measured the traps during a carry.",
+   "confidence": "low"
+  },
+  {
+   "profile": "hammer-curl",
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "kobayashi2026"
+    ],
+    "measured": [],
+    "summary": "No hammer-curl training study; MRI shows ordinary dumbbell curls grow the brachioradialis 13.5-17.6% alongside biceps and brachialis, so elbow flexion itself is the brachioradialis stimulus."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "coratella2023",
+     "kleiber2015",
+     "chen2026"
+    ],
+    "summary": "At 8-RM the neutral grip gave 12% less biceps and 6% less brachioradialis excitation than supinated (Coratella); unloaded, neutral and supinated did not differ for brachioradialis (Kleiber); maximal torque is highest neutral and biceps EMG is not reduced (Chen)."
+   },
+   "credits": {
+    "biceps": 0.9,
+    "forearms": 0.35
+   },
+   "changes": [
+    {
+     "muscle": "forearms",
+     "from": 0.45,
+     "to": 0.35,
+     "paper": "coratella2023",
+     "why": "No grip study found more brachioradialis activity with a neutral grip than a supinated one (Coratella: 6% less; Kleiber: no difference), so the hammer curl gets the same forearm credit proposed for the regular curl (Kobayashi 2026 brachioradialis growth)."
+    }
+   ],
+   "note": "Still an elbow-flexor set. The neutral grip is the strongest position, but it does not work the brachioradialis harder than a palms-up curl (Coratella 2023); curls of any grip grow it (Kobayashi 2026).",
+   "confidence": "medium"
+  },
+  {
+   "profile": "reverse-curl",
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "kobayashi2026"
+    ],
+    "measured": [],
+    "summary": "No reverse-curl training study; supinated-curl MRI data show the brachioradialis grows with elbow-flexor training."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "coratella2023",
+     "kleiber2015",
+     "chen2026"
+    ],
+    "summary": "Pronated grip cut biceps excitation 19% vs supinated at 8-RM and also lowered brachioradialis 5% (Coratella); maximal torque and biceps EMG are lowest pronated, while the brachioradialis share of the work rises (Chen, Kleiber)."
+   },
+   "credits": {
+    "biceps": 0.7,
+    "forearms": 0.45
+   },
+   "changes": [
+    {
+     "muscle": "forearms",
+     "from": 0.6,
+     "to": 0.45,
+     "paper": "coratella2023",
+     "why": "At matched relative load the pronated grip did not raise brachioradialis excitation (5% lower than supinated); only its share relative to the biceps rises (Kleiber, Chen). Kept above the curl for the wrist extensors that hold the wrist against a palms-down load (unmeasured)."
+    }
+   ],
+   "note": "Palms-down weakens the biceps (19% less activity, Coratella 2023), so the brachioradialis carries a bigger share of a lighter load; its own activity is not higher. The wrist extensors also hold the wrist straight.",
+   "confidence": "medium"
+  }
+ ],
+ "unresolved": [
+  "CROSS: curl — forearms 0.2 -> 0.35 (kobayashi2026): MRI after 12 weeks of incline/preacher dumbbell curls grew the brachioradialis 13.5-17.6% vs total elbow flexors 17.6-19.2%; the brachioradialis is a large part of the forearm group, the wrist flexors/extensors are not trained, hence ~0.35 not higher. Grip of the curls is not stated in the abstract (presumably supinated).",
+  "CROSS: pull-up/chin-up (and assisted variant) — forearms 0.3 -> 0.35 (koukoubis1995): during a four-finger pull-up brachioradialis reached 0.67 and finger flexors 0.69 of MVC while hanging/pulling; EMG only, small nudge. Krings 2021 also shows fat grips raise forearm EMG on pull-ups, rows and deadlifts.",
+  "No change proposed for deadlift 0.35 / RDL 0.25 / row 0.25 / shrug 0.25: Pratt 2020 shows mixed grip gives the least brachioradialis and FCU activity — a note could tell the owner that double-overhand or hook grip works the forearm more, but there is no growth data to move the number.",
+  "Hammer-curl note in the app ('with more forearm than a supinated curl') is contradicted by coratella2023 and not supported by kleiber2015 (neutral = supinated); replaced. Reverse-curl note ('brachioradialis takes over') is half-true: its share rises, its absolute activity does not (Coratella).",
+  "Bankoff 2007 (PMID 17375882, preacher curl supinated vs pronated, no difference in brachialis/biceps/brachioradialis EMG) has no DOI, so not cited.",
+  "Uysal 2026 (PMID 42426831) barbell-curl grip EMG (supinated/semi-supinated/neutral bar) abstract does not give between-grip numbers; full text not read.",
+  "No study measured forearm or upper-trap EMG during a farmer's walk or yoke, and no carry training study measured size; traps 0.6 for carries remains an estimate.",
+  "Not found: any growth study of ordinary dumbbell/barbell wrist curls in lifters, of pronation/supination, plate pinch or wrist-roller training; any EMG of wrist flexors/extensors during wrist curls, reverse curls or hammer curls.",
+  "Chomiuk 2025 (PMID 41283534) combined gym+climbing raised forearm circumference 24.6->25.4 cm but had no control group and mixed exercises; not cited.",
+  "Coombs 2016 (PMID 27423912) measured wrist-extensor thickness after 3 weeks of training but the abstract gives no thickness result and it is under 4 weeks."
+ ]
+}

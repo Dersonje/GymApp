@@ -1,0 +1,823 @@
+{
+  "group": "hinges",
+  "papers": {
+    "crawford2025": {
+      "pmid": "40085810",
+      "doi": "10.1249/MSS.0000000000003701",
+      "kind": "growth",
+      "finding": "6 weeks of eccentrically biased Romanian deadlifts or Nordics, twice a week: hamstring cross-sectional area rose 0.78 cm2 (10%) with no difference between the two exercises.",
+      "quote": "This study investigated the effects of a 6-wk eccentrically biased training intervention between Romanian deadlift (RDL) and Nordic hamstring exercises (NHE) on regional hamstring muscle architecture and morphology. ... Hamstrings ACSA increased after the intervention (0.78 cm 2 (0.45-1.11 cm 2 ) (10%), P < 0.001) and remained elevated after detraining. There were no significant differences in ACSA between groups after the intervention ( P = 0.60).",
+      "source_read": "abstract"
+    },
+    "morin2025": {
+      "pmid": "40644669",
+      "doi": "10.1519/JSC.0000000000005159",
+      "kind": "growth",
+      "finding": "9 weeks, 3 sessions a week (3D ultrasound volume): stiff-leg deadlifts grew the whole hamstrings 7.0% vs 11.4% for Nordics (both significant, called similar); the SLDL growth concentrated in the semimembranosus (11.2%), Nordics in the semitendinosus (24.3%).",
+      "quote": "The 2 resistance training programs were performed 3 times per week for 9 weeks. ... After the resistance training programs, similar and significant whole hamstring hypertrophy was observed in both training groups (NHE: 11.4 ± 6.5%, and SDL: 7.0 ± 8.1%). The NHE group and SDL group presented a selective hypertrophy of ST (24.3 ± 10.8%) and SM (11.2 ± 12.7%), respectively.",
+      "source_read": "abstract"
+    },
+    "kassiano2025": {
+      "pmid": "39388663",
+      "doi": "10.1080/02701367.2024.2409961",
+      "kind": "growth",
+      "finding": "10 weeks in young women: a program of only 45° leg press + stiff-leg deadlift grew anterior, lateral and posterior thigh thickness as much (+7.8-17.7%) as a rotation that also used prone and seated leg curls (+7.5-19.3%).",
+      "quote": "The resistance training (RT) was performed thrice a week over 10 weeks. CON-RE performed a 45º leg press and stiff-leg deadlift in every training session, while VAR-RE performed 45º leg press and stiff-leg deadlift in the first training session of the week, hack squat and prone leg curl in the second, and Smith machine squat and seated-leg curl in the third. ... The muscle thickness increased similarly in both groups for all muscles and sites (CON-RE: +7.8-17.7% vs. VAR-RE: +7.5-19.3%, p > .05).",
+      "source_read": "abstract"
+    },
+    "breed2026": {
+      "pmid": "41730607",
+      "doi": "10.1136/bjsports-2025-110847",
+      "kind": "biomech",
+      "finding": "EMG-informed modelling: the bilateral RDL produced the highest peak biceps femoris long head (1.6 BW) and semimembranosus (1.9 BW) force of any exercise or running speed tested; the hip thrust loaded the hamstrings less than walking.",
+      "quote": "The bilateral Romanian deadlift (RDL) produced significantly greater peak force in the BFlh (1.6BW, 95% CI 1.5 to 1.7) and SM (1.9BW, 95% CI 1.8 to 2.1) than any other resistance training or gait task (p<0.001). ... The force and stretch demands experienced by the hamstrings during common resistance training exercises ranged from less than walking (eg, hip thrust) to more than sprinting (eg, RDL).",
+      "source_read": "abstract"
+    },
+    "delgado2019": {
+      "pmid": "31356511",
+      "doi": "10.1519/JSC.0000000000003290",
+      "kind": "emg",
+      "finding": "Trained men, %MVIC at 1RM: hip-thrust glute max activity beat the squat but was not different from the Romanian deadlift; the squat drew far more vastus lateralis than either hinge.",
+      "quote": "Barbell hip thrust showed higher GM activity than the SQ (effect size [ES] = 1.39, p = 0.038) but was not significantly different from RDL (ES = 0.49, p = 0.285) at 1RM. Vastus lateralis activity at 1RM during the SQ was significantly greater than RDL (ES = 1.36, p = 0.002) and BHT (ES = 2.27, p = 0.009).",
+      "source_read": "abstract"
+    },
+    "mccurdy2018": {
+      "pmid": "29076958",
+      "doi": "10.1519/JSC.0000000000001893",
+      "kind": "emg",
+      "finding": "Stiff-leg deadlift: glute max 40.5% vs hamstrings 29.9% MVIC; SLDL hamstring EMG exceeded the back squat's, and its glute max EMG matched the squat's.",
+      "quote": "Gluteus maximus EMG was significantly greater than HG EMG on the BS (40.3 vs. 24.4%, p < 0.001), MSLS (65.6 vs. 40.1 %, p < 0.012), and SLDL (40.5 vs. 29.9 %, p < 0.047). The MSLS produced significantly greater HG EMG (p = 0.001) compared with the SLDL, whereas the SLDL was significantly greater (p = 0.004) than the BS. The MSLS GM EMG was also significantly greater (p < 0.001) than the SLDL and BS, whereas no difference was found between the SLDL and BS.",
+      "source_read": "abstract"
+    },
+    "coratella2022": {
+      "pmid": "35162922",
+      "doi": "10.3390/ijerph19031903",
+      "kind": "emg",
+      "finding": "Competitive bodybuilders at 80% 1-RM: the Romanian deadlift excited the semitendinosus more than the stiff-leg deadlift, which excited the glute max more; standing on a step raised posterior-chain excitation overall.",
+      "quote": "Ten competitive bodybuilders (training seniority of 10.6 ± 1.8 years) performed the Romanian (RD), Romanian standing on a step (step-RD), and stiff-leg deadlift (SD) with an 80% 1-RM. ... The step-RD increased the overall excitation of the posterior chain muscles, possibly because of the greater range of movement and posterior muscle elongation during the anterior flexion. Moreover, the RD appeared to target the semitendinosus more than the SD, while the latter excited the gluteus maximus more.",
+      "source_read": "abstract"
+    },
+    "lee2018": {
+      "pmid": "30662500",
+      "doi": "10.1016/j.jesf.2018.08.001",
+      "kind": "emg",
+      "finding": "Same load: the conventional deadlift drew more rectus femoris (58.57 vs 25.26 %peak) and glute max (51.52 vs 46.88 %peak) activity than the Romanian deadlift.",
+      "quote": "Significantly greater normalized EMG values were found from the rectus femoris and gluteus maximus (58.57 ± 13.73 and 51.52 ± 6.08 %peak) of the conventional deadlift than those of the Romanian deadlift (25.26 ± 14.21 and 46.88 ± 7.39 %peak).",
+      "source_read": "abstract"
+    },
+    "collings2023": {
+      "pmid": "36918403",
+      "doi": "10.1249/MSS.0000000000003091",
+      "kind": "biomech",
+      "finding": "EMG-informed modelling: the loaded single-leg RDL was a tier 1 glute max exercise (500-655 N), alongside the split squat and single-leg hip thrust.",
+      "quote": "The tier 1 exercises for gluteus maximus were loaded split squat (95% CI = 495-688 N), loaded single-leg RDL (95% CI = 500-655 N), and loaded single-leg hip thrust (95% CI = 505-640 N).",
+      "source_read": "abstract"
+    },
+    "collings2026": {
+      "pmid": "41931009",
+      "doi": "10.1249/MSS.0000000000004002",
+      "kind": "biomech",
+      "finding": "EMG-assisted modelling: conventional and sumo deadlifts were tier 1 for adductor magnus (ischiocondylar) and gracilis force; hip-extension exercises load the adductor magnus heavily.",
+      "quote": "Deadlift and sumo deadlift were tier 1 for adductor magnus ischiocondylar and gracilis, whereas step up and squat were tier 1 for adductor magnus (ischiocondylar). ... High adductor magnus (ischiocondylar) forces were generated during hip extension-oriented exercises.",
+      "source_read": "abstract"
+    },
+    "wilson2019": {
+      "pmid": "31920699",
+      "doi": "10.3389/fphys.2019.01493",
+      "kind": "growth",
+      "finding": "Untrained men, 6 weeks twice weekly with the deadlift (or squat, or hip thrust) as the only lower-body exercise: rectus femoris and vastus lateralis thickness rose over time with no difference between the three exercise groups.",
+      "quote": "Participants completed a 6-week linearized training program (2× per week), where the assigned exercise was the sole method of lower body training. ... Significant time effects were observed for muscle thickness changes in both the RF [F(1,30) = 30.9, p < 0.001, pη2 = 0.969] and the VL [F(1,30) = 33.02, p < 0.001, pη2 = 0.524]. However, no interactions were observed between exercise groups in the RF [F(2,30) = 1.576, p = 0.223, pη2 = 0.612], or the VL [F(2,30) = 0.795, p = 0.461, pη2 = 0.050] (Table 2).",
+      "source_read": "fulltext"
+    },
+    "berglund2017": {
+      "pmid": "27870804",
+      "doi": "10.1097/BRS.0000000000001989",
+      "kind": "growth",
+      "finding": "Low-back-pain patients, 2 months of deadlift training vs low-load motor-control exercise: lumbar multifidus thickness changed no differently between the two.",
+      "quote": "Sixty-five participants diagnosed with nociceptive mechanical LBP were included and randomized into LMC exercises or a HLL exercise, the deadlift. The LM thickness was measured using rehabilitative ultrasound imaging (RUSI), at baseline and after a 2-month training period. RESULTS: There were no differences between interventions regarding effect on LM muscle thickness.",
+      "source_read": "abstract"
+    },
+    "andersen2018": {
+      "pmid": "28151780",
+      "doi": "10.1519/JSC.0000000000001826",
+      "kind": "emg",
+      "finding": "Trained men at 1RM: the hip thrust gave 16% more glute max activation than the hex-bar deadlift; the barbell deadlift gave 28% more biceps femoris than the hex bar and 20% more than the hip thrust; erector spinae activity did not differ.",
+      "quote": "The hip thrust induced greater activation of the gluteus maximus compared with the hex bar deadlift in the whole (16%, p = 0.025) and the upper part (26%, p = 0.015) of the movement. For the whole movement, the biceps femoris was more activated during barbell deadlift compared with both the hex bar deadlift (28%, p < 0.001) and hip thrust (20%, p = 0.005). ... No differences were displayed for the erector spinae activation (p = 0.312-0.859).",
+      "source_read": "abstract"
+    },
+    "hagerupsen2024": {
+      "pmid": "38816857",
+      "doi": "10.1186/s13102-024-00911-8",
+      "kind": "growth",
+      "finding": "Recreationally active women, eight weeks twice weekly: trap-bar deadlifts and half squats produced the same DXA lean-mass gains (legs +0.27 kg for the groups combined).",
+      "quote": "Training consisted of twice-weekly sessions for eight weeks. ... No between-group differences for sprint, jump or lean body mass changes was observed. For groups combined, the following changes in CMJ (2.0 ± 2.4 cm), 5-m sprint (-0.020 ± 0.039 s), 15-m sprint (-0.055 ± 0.230 s), TBLM (0.84 ± 1.12 kg), and LLM (0.27 ± 0.59 kg) was observed.",
+      "source_read": "abstract"
+    },
+    "jo2022": {
+      "pmid": "35520010",
+      "doi": "10.70252/VOIZ8043",
+      "kind": "emg",
+      "finding": "Hex-bar deadlift: starting with more knee bend raised rectus femoris activity (24.7 to 62.1% MVIC) and cut biceps femoris (40.6 to 28.1) and erector spinae (73.0 to 54.9) activity.",
+      "quote": "As knee flexion increased at the starting position, mean activation of the rectus femoris increased (24.7 ± 21.5 → 35.5 ± 25.4 → 62.1 ± 31.3% MVIC, p < 0.001), while biceps femoris (40.6 ± 17.9 → 34.0 ± 16.4 → 28.1 ± 14.5% MVIC, p = 0.003) and erector spinae (73.0 ± 27.6 → 65.9 ± 34.4 → 54.9 ± 32.5% MVIC, p = 0.009) activation decreased.",
+      "source_read": "abstract"
+    },
+    "gundersen2025": {
+      "pmid": "39705135",
+      "doi": "10.1519/JSC.0000000000005011",
+      "kind": "biomech",
+      "finding": "Strength-trained women, maximal sets: conventional and sumo deadlifts produced larger hip moments near lockout; the hex-bar deadlift produced larger knee moments and more hip and knee flexion.",
+      "quote": "The main findings showed that deadlifting with conventional and sumo techniques resulted in larger hip NJMs near the lockout. Conversely, deadlifting with the hex-bar technique resulted in greater barbell velocity, knee NJMs, and increased hip and knee flexion angles.",
+      "source_read": "abstract"
+    },
+    "hanen2025": {
+      "pmid": "40497251",
+      "doi": "10.3389/fbioe.2025.1597209",
+      "kind": "emg",
+      "finding": "Experienced men at 85% 1-RM: the conventional deadlift produced higher hip-extension moments and biceps femoris peak EMG; the sumo deadlift produced higher vastus lateralis EMG early in the pull.",
+      "quote": "Thirty experienced male lifters performed both CDL and SDL at 85% of their one repetition maximum (1-RM). ... CDL generated higher hip extension moments, while SDL produced greater frontal and transverse plane joint moments at the hip and knee. ... Regarding EMG peak values, the biceps femoris exhibited greater activation in CDL across both phases. ... Conversely, the vastus lateralis exhibited higher peak activation in SDL, but only during phase 1.",
+      "source_read": "abstract"
+    },
+    "barbalho2020": {
+      "pmid": "31975359",
+      "doi": "10.1055/a-1082-1126",
+      "kind": "growth",
+      "finding": "Well-trained women, 12 weeks: squats grew glute max thickness 9.4% vs 3.7% for hip thrusts, and quadriceps 12.2% vs 2%.",
+      "quote": "Training was performed for 12 weeks. ... the improvements in BS group were higher than in HT group on quadriceps femoris (12.2% for BS and 2% for HT, P<0.001) and gluteus maximus MT (9.4% for BS and 3.7% for HT, P=0.001)",
+      "source_read": "abstract"
+    },
+    "kennedy2024": {
+      "pmid": "35586943",
+      "doi": "10.1080/14763141.2022.2074875",
+      "kind": "emg",
+      "finding": "The barbell glute bridge produced more upper and lower glute max activity than the barbell hip thrust, which drew more vastus lateralis.",
+      "quote": "Results revealed the BHT elicited significantly greater muscle activity within the vastus lateralis for peak and mean outcomes; however, the BGB elicited significantly greater muscle activity in the upper and lower gluteus maximus for peak and mean outcomes and mean outcome in the gluteus medius.",
+      "source_read": "abstract"
+    },
+    "selkowitz2013": {
+      "pmid": "23160432",
+      "doi": "10.2519/jospt.2013.4116",
+      "kind": "emg",
+      "finding": "Fine-wire EMG: bridging and quadruped hip extension (knee bent or extending) activated glute med and upper glute max significantly more than the TFL.",
+      "quote": "Both gluteal muscles were significantly (P<.05) more active than the TFL in unilateral and bilateral bridging, quadruped hip extension (knee flexed and extending), the clam, sidestepping, and squatting.",
+      "source_read": "abstract"
+    },
+    "attarieh2026": {
+      "pmid": "42842490",
+      "doi": "10.1519/JSC.0000000000005701",
+      "kind": "growth",
+      "finding": "MRI, 10 weeks of unilateral cable hip extension (about 10 sets a week): glute max CSA +9% vs +5% for hip abduction, while glute med + min grew only 2%.",
+      "quote": "In a within-subject study, 17 young adults (28.3 ± 4.3 y) completed a 10-week program (2×/wk; ∼10 sets/wk, 8-12RM), with each leg randomly assigned to HExt or HAbd, balanced for limb dominance. ... Both exercises elicited significant pre-to-post increases in overall GMax CSA, but HExt produced greater gains (9 vs. 5%) ... Moreover, HExt produced greater effects on GMax than GMed + GMin (9 vs. 2%)",
+      "source_read": "abstract"
+    },
+    "stevens2022": {
+      "pmid": "35989703",
+      "doi": "10.70252/DWMB8342",
+      "kind": "emg",
+      "finding": "Trained women at 75% e1RM: kickbacks, Nordics and leg curls produced more biceps femoris activity than the RDL, step-up and hip extension; the leg curl produced the least glute max; Nordics were highest overall.",
+      "quote": "Fifteen trained females completed three repetitions at 75% estimated 1-repetition max among the following exercises: Romanian-deadlift (RDL), step-up, hip-extension, kickbacks, Nordic hamstring curls (Nordics), and legcurls. ... BFdist voltage was greater during the kickback, Nordic, and leg-curl exercise vs. the RDL, step-up and hip-extension (p < 0.05), while the GMax elicited the lowest voltage during the leg-curl vs. the other five exercises (p < 0.05). ... The Nordic exercises consistently elicited the highest voltage among the six exercises.",
+      "source_read": "abstract"
+    },
+    "stien2021": {
+      "pmid": "33707987",
+      "doi": "10.52082/jssm.2021.56",
+      "kind": "emg",
+      "finding": "Trained men: the single-joint kickback drew much more biceps femoris than the leg press, with no difference in glute max.",
+      "quote": "The biceps femoris EMG amplitude was higher during the single-joint exercise kickback compared to the leg press (ES = 2.27, p < 0.001), while no significant differences in gluteus maximus (ES = 0.08, p = 0.898) or vastus medialis (ES = 0.056, p = 0.025 were observed between exercises.",
+      "source_read": "abstract"
+    },
+    "bourne2017b": {
+      "pmid": "27467123",
+      "doi": "10.1136/bjsports-2015-095739",
+      "kind": "emg",
+      "finding": "EMG + fMRI: the 45° hip extension selectively activates the long hamstrings (highest lateral-to-medial ratio); the Nordic preferentially recruits the semitendinosus.",
+      "quote": "Eccentrically, the largest BF/MH nEMG ratio occurred in the 45° hip-extension exercise; the lowest was in the Nordic hamstring (Nordic) and bent-knee bridge exercises. ... Hip-extension exercise selectively activates the long hamstrings, and the Nordic exercise preferentially recruits the semitendinosus.",
+      "source_read": "abstract"
+    },
+    "cuthbert2021": {
+      "pmid": "34027916",
+      "doi": "10.1519/JSC.0000000000004049",
+      "kind": "emg",
+      "finding": "The reverse hyperextension produced 34.1-70.7% higher peak EMG than the hyperextension (back extension) in erector spinae, glute max and biceps femoris.",
+      "quote": "During the extension and flexion phases, the RHE exhibited significantly greater (p ≤ 0.024; 34.1-70.7% difference) peak EMG compared with the HE in all muscles tested.",
+      "source_read": "abstract"
+    },
+    "lariviere2011": {
+      "pmid": "20508534",
+      "doi": "10.1249/MSS.0b013e3181e96388",
+      "kind": "emg",
+      "finding": "Roman-chair back extensions to exhaustion (hips at 40°): the glute max showed the clearest EMG fatigue, the lower back muscles less, and the biceps femoris was recruited without fatiguing.",
+      "quote": "In both groups, EMG revealed clear evidence of muscle fatigue for the gluteus maximus, less clear evidence of fatigue for the lower back muscles, and motor unit recruitment (without fatigue) for the upper back muscles and biceps femoris. ... trunk flexion-extension cycles until exhaustion in a Roman chair with hips flexed at 40°.",
+      "source_read": "abstract"
+    },
+    "sahinis2025": {
+      "pmid": "40192215",
+      "doi": "10.1080/02640414.2025.2486879",
+      "kind": "review",
+      "finding": "Meta-analysis of %MVC EMG: semitendinosus out-activates biceps femoris in the Nordic, while biceps femoris leads in prone curls and back extensions.",
+      "quote": "However, EMG amplitude was greater in ST during the Nordic hamstring exercise (Standardized mean difference, SMD: -0.33, p = 0.01), whereas EMG amplitude was greater in BF during prone-lying curls (SMD: 0.94, p = 0.0076). Among hip-based exercises, EMG amplitude was greater in BF during back extensions (SMD: 0.34, p = 0.0092)",
+      "source_read": "abstract"
+    },
+    "vigotsky2015": {
+      "pmid": "25653899",
+      "doi": "10.7717/peerj.708",
+      "kind": "emg",
+      "finding": "Good mornings from 50 to 90% 1RM: hamstring and spinal-erector EMG tended to rise with load, while knee bend increased and estimated hamstring length fell.",
+      "quote": "Participants performed five sets of the GM, utilizing 50, 60, 70, 80, and 90% of one-repetition maximum (1RM) in a randomized fashion. IEMG activity of hamstrings and spinal erectors tended to increase with load. Knee flexion increased with load on all trials. Estimated hamstring length decreased with load.",
+      "source_read": "abstract"
+    },
+    "ebben2009": {
+      "pmid": "19417230",
+      "doi": "10.1123/ijspp.4.1.84",
+      "kind": "emg",
+      "finding": "Biceps femoris and rectus femoris EMG differed between the squat, seated leg curl, stiff-leg deadlift, single-leg SLDL, good morning and Russian curl (direction per exercise not given in the abstract).",
+      "quote": "A randomized repeated measures design was used to compare six resistance training exercises that are commonly believed to train the hamstrings, including the squat, seated leg curl, stiff leg dead lift, single leg stiff leg dead lift, good morning, and Russian curl. ... Hamstring resistance training exercises offer differing degrees of H and Q activation and ratios.",
+      "source_read": "abstract"
+    },
+    "narouei2018": {
+      "pmid": "29740557",
+      "doi": "10.12965//jer.1835200.600",
+      "kind": "emg",
+      "finding": "During the Nordic, semitendinosus and biceps femoris were the most active of the trunk and hip muscles recorded, with back extensors next.",
+      "quote": "Semitendinosus and biceps femoris muscles activity levels were the greatest in both motions and back extensors and internal oblique muscles activity were greater than other muscles (P<0.05).",
+      "source_read": "abstract"
+    },
+    "ferricaruana2022": {
+      "pmid": "35512516",
+      "doi": "10.1016/j.ptsp.2022.04.008",
+      "kind": "emg",
+      "finding": "Normalised to sprinting: the slider (glider) leg curl drew low hamstring activity (26.34-31.23%), below the Nordic (up to 66.81%).",
+      "quote": "RB and GL showed lower hamstrings activation (from 15.71% to 39.23% and from 26.34% to 31.23%, respectively), so these exercises may be used as the first step of the retraining. The higher hamstring activation was reached in the NH (from 20.15% to 66.81%) and the LK (from 50.5% to 61.2%).",
+      "source_read": "abstract"
+    },
+    "vinstrup2017": {
+      "pmid": "28447184",
+      "doi": "10.1007/s00421-017-3620-2",
+      "kind": "emg",
+      "finding": "Prone knee flexion against elastic resistance reached 72-77% of maximal EMG in biceps femoris and semitendinosus.",
+      "quote": "biceps femoris and semitendinosus were highly active during the prone knee flexion exercise with (72 and 71% nEMG, respectively) and without Kinesiology Tape (73 and 77% nEMG, respectively).",
+      "source_read": "abstract"
+    },
+    "cadeo2023": {
+      "pmid": "37194431",
+      "doi": "10.1080/17461391.2023.2214794",
+      "kind": "growth",
+      "finding": "Trained adults, 10 weeks of prone leg curls: biceps femoris long head thickness increased, regardless of ankle position.",
+      "quote": "In Experiment 2, we studied the effects of ankle position on knee flexors muscle thickness and torque across a 10-week training protocol in trained adults. ... Experiment 2 revealed a significant pre- to post-intervention increase in biceps femoris long head (BFLH) muscle thickness (p = 0.026) and isometric torque (p = 0.03), but there were no significant effects of the ankle position (p = 0.596)",
+      "source_read": "abstract"
+    }
+  },
+  "movements": [
+    {
+      "profile": "romanian-deadlift",
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "crawford2025",
+          "morin2025",
+          "kassiano2025",
+          "bourne2017"
+        ],
+        "measured": [
+          "hamstrings"
+        ],
+        "summary": "Three trials of the RDL/stiff-leg deadlift itself grew the hamstrings (+7% volume, +10% ACSA), statistically on par with Nordics, and an SLDL-only program matched one with leg curls; glutes were never measured. Bourne 2017 (45° back extension) is now only supporting analog."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "mcallister2014",
+          "delgado2019",
+          "mccurdy2018",
+          "coratella2022",
+          "lee2018",
+          "breed2026",
+          "collings2023"
+        ],
+        "summary": "RDL is among the top hamstring exercises by EMG and has the highest modelled hamstring force of any exercise; its glute max EMG matched the hip thrust at 1RM and the squat at 8RM."
+      },
+      "credits": {
+        "hamstrings": 0.85,
+        "glutes": 0.65,
+        "adductors": 0.45,
+        "lower back": 0.45,
+        "forearms": 0.25,
+        "traps": 0.15
+      },
+      "changes": [
+        {
+          "muscle": "glutes",
+          "from": 0.55,
+          "to": 0.65,
+          "paper": "delgado2019",
+          "why": "RDL glute max EMG equalled the hip thrust at 1RM (Delgado) and the back squat (McCurdy), and the single-leg RDL is a tier 1 glute-force exercise (Collings 2023); EMG-only, so a modest nudge, not toward the squat's growth-based 0.85."
+        }
+      ],
+      "note": "Direct trials: RDL/stiff-leg deadlifts grew the hamstrings about as much as Nordics (Crawford 2025, Morin 2025). Glutes work hard by EMG but their growth wasn't measured.",
+      "confidence": "high"
+    },
+    {
+      "profile": "good-morning",
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No longitudinal study trained the good morning and measured muscle size."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "mcallister2014",
+          "vigotsky2015",
+          "ebben2009"
+        ],
+        "summary": "Good morning hamstring EMG trails the RDL and glute-ham raise (McAllister); hamstring and erector EMG rise with load (Vigotsky)."
+      },
+      "searches": [
+        "(\"good morning\"[tiab] OR \"good-morning\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR exercise[tiab])",
+        "(\"sumo deadlift\"[tiab] OR \"rack pull\"[tiab] OR \"good morning\"[tiab] OR \"trap bar deadlift\"[tiab] OR \"hex bar deadlift\"[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"lean mass\"[tiab] OR thickness[tiab] OR \"cross-sectional\"[tiab])",
+        "(\"hip extension\"[tiab] OR deadlift*[tiab] OR \"good morning\"[tiab]) AND (hamstring*[tiab] OR \"biceps femoris\"[tiab]) AND (hypertrophy[tiab] OR \"muscle volume\"[tiab] OR \"cross-sectional area\"[tiab] OR \"muscle thickness\"[tiab]) AND (weeks[tiab] OR training[tiab])"
+      ],
+      "credits": {
+        "hamstrings": 0.7,
+        "lower back": 0.6,
+        "glutes": 0.45,
+        "adductors": 0.35
+      },
+      "changes": [],
+      "note": "Same hinge as the RDL with the bar on the back. No growth study; EMG puts its hamstring work a step below the RDL.",
+      "confidence": "low"
+    },
+    {
+      "profile": "sumo-deadlift",
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No training study of the sumo deadlift with muscle size measured."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "escamilla2002",
+          "hanen2025",
+          "gundersen2025",
+          "collings2026"
+        ],
+        "summary": "Sumo shifts activity toward the vasti and away from biceps femoris versus conventional; both styles are tier 1 for adductor magnus force."
+      },
+      "searches": [
+        "(deadlift*[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR \"muscle volume\"[tiab]) AND (training[tiab] OR weeks[tiab])",
+        "(\"sumo deadlift\"[tiab] OR \"rack pull\"[tiab] OR \"good morning\"[tiab] OR \"trap bar deadlift\"[tiab] OR \"hex bar deadlift\"[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"lean mass\"[tiab] OR thickness[tiab] OR \"cross-sectional\"[tiab])"
+      ],
+      "credits": {
+        "glutes": 0.65,
+        "adductors": 0.6,
+        "quadriceps": 0.5,
+        "hamstrings": 0.45,
+        "lower back": 0.6,
+        "traps": 0.35,
+        "forearms": 0.35,
+        "lats": 0.2
+      },
+      "changes": [],
+      "note": "Wide stance moves work toward the quads and adductors and away from the hamstrings compared with a conventional pull (EMG only).",
+      "confidence": "low"
+    },
+    {
+      "profile": "trap-bar-deadlift",
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "hagerupsen2024"
+        ],
+        "measured": [],
+        "summary": "Eight weeks of trap-bar deadlifts matched half squats for DXA leg lean mass in women; individual muscles were not measured."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "andersen2018",
+          "jo2022",
+          "gundersen2025"
+        ],
+        "summary": "Hex bar draws 28% less biceps femoris than a straight-bar deadlift, similar erectors, and more knee-extensor demand the more the knees bend."
+      },
+      "credits": {
+        "quadriceps": 0.6,
+        "glutes": 0.6,
+        "hamstrings": 0.4,
+        "adductors": 0.45,
+        "lower back": 0.55,
+        "traps": 0.4,
+        "forearms": 0.35
+      },
+      "changes": [],
+      "note": "Trap-bar pulls are more knee-dominant than straight-bar deadlifts: less hamstring, more quad, and they matched half squats for leg lean mass over 8 weeks.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "rack-pull",
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No training study of rack pulls / partial deadlifts with muscle size measured."
+      },
+      "emg": {
+        "status": "none",
+        "papers": [],
+        "summary": "No EMG study of rack pulls or block pulls found; the full deadlift data apply only as an analog."
+      },
+      "searches": [
+        "(\"trap bar\"[tiab] OR \"hexagonal bar\"[tiab] OR \"hex bar\"[tiab] OR \"rack pull\"[tiab] OR \"rack pulls\"[tiab] OR \"partial deadlift\"[tiab] OR \"block pull\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR kinetic*[tiab])",
+        "(deadlift*[tiab]) AND (\"partial\"[tiab] OR \"above the knee\"[tiab] OR \"knee height\"[tiab] OR \"range of motion\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR hypertrophy[tiab] OR thickness[tiab])",
+        "(\"sumo deadlift\"[tiab] OR \"rack pull\"[tiab] OR \"good morning\"[tiab] OR \"trap bar deadlift\"[tiab] OR \"hex bar deadlift\"[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"lean mass\"[tiab] OR thickness[tiab] OR \"cross-sectional\"[tiab])"
+      ],
+      "credits": {
+        "lower back": 0.7,
+        "traps": 0.55,
+        "glutes": 0.5,
+        "hamstrings": 0.35,
+        "forearms": 0.4,
+        "lats": 0.25,
+        "middle back": 0.25
+      },
+      "changes": [],
+      "note": null,
+      "confidence": "low"
+    },
+    {
+      "profile": "deadlift",
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "wilson2019",
+          "berglund2017"
+        ],
+        "measured": [
+          "quadriceps",
+          "lower back"
+        ],
+        "summary": "Deadlift-only training grew rectus femoris/vastus lateralis thickness like squat- or hip-thrust-only training in untrained men (6 wk); in back-pain patients deadlifts changed multifidus thickness no differently from low-load motor-control work. No study measured deadlift glute, hamstring or trap growth."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "escamilla2002",
+          "mcallister2014",
+          "andersen2018",
+          "hanen2025",
+          "lee2018",
+          "collings2026"
+        ],
+        "summary": "Barbell deadlift out-activates hex bar and hip thrust on biceps femoris, matches them on erectors, and is tier 1 for adductor magnus force."
+      },
+      "credits": {
+        "lower back": 0.7,
+        "glutes": 0.6,
+        "hamstrings": 0.5,
+        "adductors": 0.5,
+        "quadriceps": 0.35,
+        "traps": 0.35,
+        "forearms": 0.35,
+        "lats": 0.2,
+        "middle back": 0.2
+      },
+      "changes": [],
+      "note": "Thigh thickness grew in a deadlift-only trial, but in untrained men where even hip thrusts grew quads; quad credit kept modest. Glute and hamstring numbers still rest on EMG.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "back-extension",
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "bourne2017"
+        ],
+        "measured": [
+          "hamstrings"
+        ],
+        "summary": "10 weeks of loaded 45° hip extension grew biceps femoris long head volume more than Nordics and semitendinosus as much (MRI); erectors and glutes not measured."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "bourne2017b",
+          "lariviere2011",
+          "cuthbert2021",
+          "sahinis2025"
+        ],
+        "summary": "45° hip extension selectively activates the long hamstrings; in a Roman chair the glute max fatigues most clearly and the lower back less; reverse hypers produce more EMG than back extensions."
+      },
+      "credits": {
+        "lower back": 0.7,
+        "hamstrings": 0.85,
+        "glutes": 0.6,
+        "adductors": 0.2
+      },
+      "changes": [
+        {
+          "muscle": "hamstrings",
+          "from": 0.55,
+          "to": 0.85,
+          "paper": "bourne2017",
+          "why": "Direct MRI growth study: the 45° hip extension grew BFlh more than Nordics (credited 1.0) and semitendinosus equally; matched to the RDL rather than to Nordics because only one trial exists."
+        },
+        {
+          "muscle": "glutes",
+          "from": 0.5,
+          "to": 0.6,
+          "paper": "lariviere2011",
+          "why": "In Roman-chair back extensions the gluteus maximus showed the clearest EMG fatigue of all muscles recorded."
+        },
+        {
+          "muscle": "lower back",
+          "from": 0.8,
+          "to": 0.7,
+          "paper": "lariviere2011",
+          "why": "Lower-back muscles showed less clear fatigue than the glutes; the authors conclude the Roman chair is not as back-specific as intended. No erector growth data."
+        }
+      ],
+      "note": "Bourne 2017: 10 weeks of 45° back extensions grew the hamstrings (biceps femoris long head) even more than Nordics. The glutes do much of the work; the lower back holds the spine.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "knee-flexion-bw",
+      "applies_to": [
+        "Floor Glute-Ham Raise",
+        "Natural Glute Ham Raise"
+      ],
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "bourne2017",
+          "morin2025",
+          "crawford2025"
+        ],
+        "measured": [
+          "hamstrings"
+        ],
+        "summary": "Nordics grew the hamstrings in three trials (whole hamstrings +11.4%, semitendinosus +24% in Morin; MRI growth in Bourne; +10% ACSA in Crawford)."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "mcallister2014",
+          "bourne2017b",
+          "narouei2018",
+          "stevens2022",
+          "sahinis2025"
+        ],
+        "summary": "The Nordic/glute-ham raise is among the highest hamstring-EMG exercises, favouring semitendinosus; back extensors co-activate."
+      },
+      "credits": {
+        "hamstrings": 1,
+        "calves": 0.1,
+        "glutes": 0.15
+      },
+      "changes": [],
+      "note": "Nordic-type raises are top-tier hamstring work: 11% hamstring growth in 9 weeks (Morin 2025), mostly in the semitendinosus.",
+      "confidence": "high"
+    },
+    {
+      "profile": "NEW:prone-leg-curl",
+      "applies_to": [
+        "Prone Manual Hamstring"
+      ],
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "maeo2021",
+          "cadeo2023"
+        ],
+        "measured": [
+          "hamstrings"
+        ],
+        "summary": "Prone curls grew the hamstrings (+9% MRI volume in Maeo; BFlh thickness in trained adults in Cadeo), but less than seated curls (+14%)."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "vinstrup2017",
+          "sahinis2025"
+        ],
+        "summary": "Prone knee flexion against elastic resistance reached 72-77% of max hamstring EMG; biceps femoris leads in prone curls."
+      },
+      "credits": {
+        "hamstrings": 0.8,
+        "calves": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "hamstrings",
+          "from": 1,
+          "to": 0.8,
+          "paper": "maeo2021",
+          "why": "This is a prone curl (partner resistance), not a Nordic; prone curls grew the hamstrings about two-thirds as much as seated curls (9% vs 14%)."
+        },
+        {
+          "muscle": "glutes",
+          "from": 0.15,
+          "to": null,
+          "paper": "stevens2022",
+          "why": "Leg curls produced the lowest glute max EMG of six hamstring exercises; glutes dropped from the map."
+        }
+      ],
+      "note": "A prone leg curl with a partner as the weight. Lying flat grew the hamstrings less than seated curls (9% vs 14%, Maeo 2021).",
+      "confidence": "medium"
+    },
+    {
+      "profile": "NEW:slider-leg-curl",
+      "applies_to": [
+        "Platform Hamstring Slides"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No training study of supine slider/heel-slide leg curls with muscle size measured."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "ferricaruana2022"
+        ],
+        "summary": "The glider (slider) curl produced low hamstring activity, well below the Nordic."
+      },
+      "searches": [
+        "(\"glute-ham\"[tiab] OR \"glute ham\"[tiab] OR \"Nordic hamstring\"[tiab] OR \"nordic curl\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab]) AND (gluteus[tiab] OR \"leg curl\"[tiab] OR semitendinosus[tiab])",
+        "(\"leg curl\"[tiab] OR \"knee flexion exercise\"[tiab] OR \"hamstring curl\"[tiab]) AND (seated[tiab] OR prone[tiab] OR \"hip flexion\"[tiab] OR \"hip angle\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR hypertrophy[tiab] OR \"muscle volume\"[tiab])"
+      ],
+      "credits": {
+        "hamstrings": 0.5,
+        "glutes": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "hamstrings",
+          "from": 1,
+          "to": 0.5,
+          "paper": "ferricaruana2022",
+          "why": "Slider curls drew low hamstring EMG (26-31% of sprint) vs up to 67% for Nordics; the library version is done lying flat with no hip bridge, so the load is light."
+        },
+        {
+          "muscle": "calves",
+          "from": 0.1,
+          "to": null,
+          "paper": "ferricaruana2022",
+          "why": "Unloaded heel slide; no meaningful calf demand."
+        },
+        {
+          "muscle": "glutes",
+          "from": 0.15,
+          "to": 0.1,
+          "paper": "ferricaruana2022",
+          "why": "Hips stay on the floor in the library description."
+        }
+      ],
+      "note": "Light hamstring work: slider curls drew far less hamstring activity than Nordics. Counts as about half a set.",
+      "confidence": "low"
+    },
+    {
+      "profile": "seated-leg-curl",
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "maeo2021",
+          "kassiano2025"
+        ],
+        "measured": [
+          "hamstrings"
+        ],
+        "summary": "Seated leg curls grew the hamstrings 14% in 12 weeks (MRI), more than prone curls; the library exercise is a seated band curl, so it fits."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "ebben2009",
+          "stevens2022"
+        ],
+        "summary": "Seated leg-curl hamstring EMG was compared with hinges in Ebben 2009 (direction not in abstract); leg curls drew high distal biceps femoris and the least glute max of six exercises."
+      },
+      "credits": {
+        "hamstrings": 1,
+        "calves": 0.1
+      },
+      "changes": [],
+      "note": "A seated curl (hips bent, hamstrings long). Seated curls grew the hamstrings more than lying ones (14% vs 9%, Maeo 2021). Bands go light at the stretched end, so push close to failure.",
+      "confidence": "high"
+    },
+    {
+      "profile": "hip-thrust",
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "plotkin2023",
+          "wilson2019",
+          "barbalho2020",
+          "krauseneto2025"
+        ],
+        "measured": [
+          "glutes",
+          "quadriceps",
+          "adductors",
+          "hamstrings"
+        ],
+        "summary": "MRI: hip thrusts grew the glutes like squats but the hamstrings and glute med/min hardly at all, and the quads/adductors less than squats. One trained-women study found less glute growth than squats (3.7% vs 9.4%)."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "contreras2015",
+          "andersen2018",
+          "delgado2019",
+          "kennedy2024",
+          "selkowitz2013"
+        ],
+        "summary": "Hip thrust gives the highest glute max EMG among barbell hip extensions (16% over hex bar; > squat) but less biceps femoris than a deadlift; the glute bridge out-activates the hip thrust on glute max."
+      },
+      "credits": {
+        "glutes": 1,
+        "hamstrings": 0.1,
+        "adductors": 0.25,
+        "quadriceps": 0.15
+      },
+      "changes": [
+        {
+          "muscle": "hamstrings",
+          "from": 0.2,
+          "to": 0.1,
+          "paper": "plotkin2023",
+          "why": "MRI measured the hamstrings: little to no growth from hip thrusts (rule: measured and not grown ≤ 0.15). Breed 2026 also models hip-thrust hamstring force below walking."
+        }
+      ],
+      "note": "Hip thrusts grew the glutes as much as squats (Plotkin 2023) but barely touched the hamstrings or thighs. Bridges hit the glutes at least as hard by EMG.",
+      "confidence": "high"
+    },
+    {
+      "profile": "glute-kickback",
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "attarieh2026"
+        ],
+        "measured": [
+          "glutes",
+          "abductors"
+        ],
+        "summary": "10 weeks of cable hip extension grew glute max CSA 9% (MRI), with glute med/min only 2%. That was a loaded cable version; the library exercise is a bodyweight quadruped kickback."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "selkowitz2013",
+          "stevens2022",
+          "stien2021"
+        ],
+        "summary": "Quadruped hip extension activates glute max/med far more than TFL; kickbacks draw high biceps femoris activity, more than the RDL or leg press."
+      },
+      "credits": {
+        "glutes": 0.9,
+        "hamstrings": 0.3
+      },
+      "changes": [],
+      "note": "Isolated hip extension grew the glute max 9% in 10 weeks with a cable (Attarieh 2026). Bodyweight-only kickbacks are light: take sets near failure or add a band or cable.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "kneeling-squat",
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No training study of the barbell kneeling squat."
+      },
+      "emg": {
+        "status": "none",
+        "papers": [],
+        "summary": "No EMG study of the kneeling squat found."
+      },
+      "searches": [
+        "(\"kneeling squat\"[tiab] OR \"kneeling squats\"[tiab] OR \"kneeling hip thrust\"[tiab])",
+        "Europe PMC: \"kneeling squat\" AND (EMG OR electromyography OR gluteus)"
+      ],
+      "credits": {
+        "glutes": 0.9,
+        "adductors": 0.4,
+        "hamstrings": 0.2,
+        "lower back": 0.3
+      },
+      "changes": [],
+      "note": null,
+      "confidence": "low"
+    }
+  ],
+  "unresolved": [
+    "barbalho2020 (squat > hip thrust for glute growth in trained women) conflicts with Plotkin 2023 MRI; this author group has had other papers questioned, so hip-thrust glutes kept at 1.0 on Plotkin.",
+    "Morin 2025 J Appl Physiol (PMID 40586278) and Morin 2026 MSSE (PMID 42735209) report the same SLDL/Nordic cohort; only the JSCR paper (morin2025) is cited to avoid double counting.",
+    "Lazarczuk 2024 (PMID 39297348) is a likely re-analysis of the Bourne 2017 hip-extension/Nordic cohort; not added.",
+    "Wilson 2019 reports a pooled time effect and no group interaction; per-group deadlift thickness change not read, so the deadlift quad credit was not raised.",
+    "Ebben 2009 seated leg curl / good morning EMG values are only in the full text (not open access); cited for direction only.",
+    "Changes with to=null mean the muscle is removed from the map (prone and slider splits)."
+  ]
+}

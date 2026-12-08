@@ -1,0 +1,202 @@
+[
+ {
+  "key": "m:kubo2007",
+  "type": "KIND",
+  "severity": "high",
+  "problem": "Cited as growth:direct for vertical-jump and hop, but the study measured tendon stiffness, joint stiffness, jump height and EMG, not muscle size. The finding's claim that its calf-size result is pooled in Arntz 2022 is not in the abstract.",
+  "abstract_says": "Tendon stiffness was measured using ultrasonography during isometric plantar flexion.",
+  "fix": "Remove the growth lines (vertical-jump, hop, single-leg-hop). Keep it only as performance/mechanics support. Finding: '12 wk, unilateral: hopping and drop jumps on one leg vs 80% 1RM weight training on the other; plyometrics raised SJ, CMJ and DJ heights and joint stiffness, weights raised tendon stiffness.'"
+ },
+ {
+  "key": "m:kubo2019",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Lunge is cited as growth:direct, but the study trained back squats only (full vs half squat). Barbell hack squat and step-ups are also not squats.",
+  "abstract_says": "They completed 10 weeks (2 days per week) of squat training.",
+  "fix": "Change lunge to growth:analog."
+ },
+ {
+  "key": "m:acsm2026",
+  "type": "FINDING",
+  "severity": "medium",
+  "problem": "Says hypertrophy was enhanced by one thing in particular (higher volume). The abstract names two variables, higher volume and eccentric overload.",
+  "abstract_says": "Muscle hypertrophy was enhanced by higher volumes (\u226510 sets/wk) and eccentric overload.",
+  "fix": "Overview of 137 systematic reviews (>30,000 people). Hypertrophy was enhanced by higher volumes (\u226510 sets/wk) and eccentric overload; few other prescription variables mattered."
+ },
+ {
+  "key": "m:escamilla2002",
+  "type": "FINDING",
+  "severity": "medium",
+  "problem": "'Hamstring and erector activity were similar' is not in the abstract. It only reports greater quadriceps and tibialis anterior in sumo and greater medial gastrocnemius in conventional. It also says hamstrings were greater at lower knee flexion intervals.",
+  "abstract_says": "Overall EMG activity from the vastus medialis, vastus lateralis, and tibialis anterior were significantly greater in the sumo deadlift, whereas ... medial gastrocnemius was significantly greater in the conventional deadlift.",
+  "fix": "Sumo deadlifts used more vastus medialis/lateralis and tibialis anterior; conventional used more medial gastrocnemius (13 football players, 12RM). Delete the hamstring/erector sentence."
+ },
+ {
+  "key": "m:li2025",
+  "type": "FINDING",
+  "severity": "medium",
+  "problem": "The flexed arm circumference numbers (27.59 to 27.29 cm) and the 'no main effect of time' null result are not in the abstract. The abstract reports no FAC result.",
+  "abstract_says": "Pre- and post-intervention tests included pull-up endurance (number of repetitions), flexed arm circumference (FAC), and lat pull-down maximal voluntary isometric contraction (MVIC) peak force.",
+  "fix": "Unverifiable from abstract; remove the numbers or check the full text."
+ },
+ {
+  "key": "m:li2025",
+  "type": "KIND",
+  "severity": "medium",
+  "problem": "Flexed arm circumference is a girth measure that includes fat and is confounded by tDCS. It is a weak growth measure, and the abstract reports no size result. A growth:direct line for pull-up and chin-up is not supported.",
+  "abstract_says": "flexed arm circumference (FAC)",
+  "fix": "Downgrade or drop the growth lines; at most treat as a weak analog."
+ },
+ {
+  "key": "m:kassiano2024",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "'Roughly twice as fast' overstates a 12.0% vs 6.9% difference (about 1.7x). The 9-set group did not differ from 6 or from 12, so 'the jump happens late' is an inference. The abstract does not say the calf raise was standing.",
+  "abstract_says": "There were no significant differences when comparing 9-SET vs. 6-SET and 12-SET (P\u22650.099).",
+  "fix": "12 sets/wk gave about 1.7x the calf thickness gain of 6 (TSSUM +12.0% vs +6.9%); 9 sets was not significantly different from either. Untrained women, 6 wk."
+ },
+ {
+  "key": "m:andersen2014b",
+  "type": "FINDING",
+  "severity": "medium",
+  "problem": "Several details are not in the abstract: the five-exercise dumbbell program, 3 sets of 8-12RM, 3x/week, 'type II' fibres, 'upper-trapezius', biopsy, and that cycling did not grow fibres. The abstract says only 'muscle fiber hypertrophy' after specific strength training.",
+  "abstract_says": "This was seen along with muscle fiber hypertrophy and increased capillarization.",
+  "fix": "10 weeks of specific strength training in women with trapezius myalgia improved force more than general fitness training or no training, with muscle fibre hypertrophy and increased capillarization."
+ },
+ {
+  "key": "m:caterisano2002",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "No abstract was retrieved, so the specific percentages (16.9, 28.0, 35.4) cannot be verified.",
+  "abstract_says": "(no abstract available)",
+  "fix": "Unverifiable."
+ },
+ {
+  "key": "m:takai2017",
+  "type": "FINDING",
+  "severity": "medium",
+  "problem": "No record or abstract was retrievable. The design details (wheeled platform roll-outs, plank variants, which muscles grew) are unverifiable. It supports 8 profiles, including growth:direct for rollout, plank and side-bridge.",
+  "abstract_says": "[Not Available]",
+  "fix": "Unverifiable. Resolve the PMID before keeping the direct lines."
+ },
+ {
+  "key": "m:farthing2005",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Cited as growth:direct for grip-hold (plate pinch, hand squeeze). The training was isometric ulnar deviation, not gripping. The paper is about cross-education.",
+  "abstract_says": "Strength training was 6 wk of maximal isometric ulnar deviation, 4x wk(-1).",
+  "fix": "Change grip-hold to growth:analog."
+ },
+ {
+  "key": "m:escamilla2010",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Plank is cited emg:direct (plank, dead bug), but no plank was tested. The nearest tasks were the Swiss-ball decline push-up and the ball skier/hip-extension holds.",
+  "abstract_says": "8 Swiss ball exercises (roll-out, pike, knee-up, skier, hip extension right, hip extension left, decline push-up, and sitting march right) and 2 traditional abdominal exercises",
+  "fix": "Change plank to emg:analog."
+ },
+ {
+  "key": "m:park2013",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Cited emg:direct for scapular-retraction (middle back shrug, scapular pull-up, scapular dip). The task was an isometric pull-down at 60/90/120 degrees of shoulder elevation, which is not scapular retraction.",
+  "abstract_says": "isometric pull down exercise on muscle activity with shoulder elevation angles of 60\u00b0, 90\u00b0, and 120\u00b0",
+  "fix": "Change to emg:analog."
+ },
+ {
+  "key": "m:rabello2024",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Cited as the basis for rear-delt raises, but the finding quotes only the middle-deltoid result. For the posterior deltoid the abstract says pull-ups and inverted rows were greatest, not rear-delt raises.",
+  "abstract_says": "For posterior deltoid, pull-ups generated greatest activation, with the standard pull-up and the inverted row with a suspension device requiring the greatest individual exercise activation.",
+  "fix": "Rewrite the finding to say the review ranked pull-ups and inverted rows highest for the posterior deltoid. The review gives no direct support for rear-delt raises."
+ },
+ {
+  "key": "m:mckenzie2022",
+  "type": "FINDING",
+  "severity": "medium",
+  "problem": "The pectoral and anterior-deltoid claims (low in bench dips, raised in bar dips, raised further in ring dips) are not in the abstract. It names only the triceps and says three unnamed muscles rose further on rings.",
+  "abstract_says": "The ring dip had similar peak activations to the bar dip, with three muscles increasing their activation intensities further.",
+  "fix": "Bench dips target the triceps; peak triceps 0.83, 1.04 and 1.05 mV for bench, bar and ring; bar dips had higher peak activations than bench dips, and ring dips were similar to bar dips with three muscles higher still."
+ },
+ {
+  "key": "m:phillips2025",
+  "type": "FINDING",
+  "severity": "medium",
+  "problem": "'Quadriceps' is overstated: only rectus femoris and vastus medialis were significant. 'Overstates the hypertrophic stimulus' is not in the abstract. 'Routinely' rests on 60% of prior drop-jump studies.",
+  "abstract_says": "The MVIC significantly underestimated maximum activation by 71%-140% ... for the rectus femoris, vastus medialis, medial gastrocnemius, lateral gastrocnemius, tibialis anterior, and gluteus maximus.",
+  "fix": "In drop jumps, MVIC underestimated peak EMG by 71-140% (rectus femoris, vastus medialis, gastrocnemii, tibialis anterior, gluteus maximus), so %MVIC values from jumps can exceed 100%. Drop the hypertrophy claim."
+ },
+ {
+  "key": "m:zourdos2016",
+  "type": "USE",
+  "severity": "medium",
+  "problem": "Cited for the lift_press_compound rationale that RIR is judged well at lower reps and that 6-10 reps is a lower-fatigue range. The study tested squats only and compared RPE with velocity. It says nothing about presses or rep ranges.",
+  "abstract_says": "Twenty-nine individuals performed a 1RM squat followed by a single repetition with loads corresponding to 60, 75, and 90% of 1RM and an 8-repetition set at 70% 1RM.",
+  "fix": "Remove it from the press rationale, or reword to 'RIR ratings track bar velocity in squats'."
+ },
+ {
+  "key": "m:schoenfeld2021",
+  "type": "USE",
+  "severity": "low",
+  "problem": "It supports only the load-agnostic hypertrophy clause. Many class rationales rest on practical claims it does not make (bracing, systemic cost, fibre-type review for calves, grip limits, stability).",
+  "abstract_says": "muscular adaptations can be obtained, and in some cases optimized, across a wide spectrum of loading zones.",
+  "fix": "Mark the practical claims as author judgment. Keep the citation only for the load-agnostic clause."
+ },
+ {
+  "key": "r:halperin2022",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Cited for 'Stop at 2-3 RIR, not failure'. The paper measures how accurately people predict reps to failure (underpredict by about 1 rep, better when closer to failure and with heavier loads). It makes no stopping recommendation.",
+  "abstract_says": "participants tended to underpredict the number of repetitions to task failure by 0.95 repetitions",
+  "fix": "Cite it only for RIR estimates being imperfect but usable, with better accuracy close to failure."
+ },
+ {
+  "key": "m:gu2025",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "'Vertical hops loaded the knee most through range' is imprecise. The abstract says vertical hopping had the greatest knee angle. Backward hopping had the greatest knee moment.",
+  "abstract_says": "Vertical hopping showed the greatest knee angle compared to forward and backward hopping.",
+  "fix": "Vertical hops had the greatest knee flexion angle; backward hops had the greatest knee moment."
+ },
+ {
+  "key": "m:kleiber2015",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "The direction ('takes over more of the work when pronated') is not stated. The abstract says only that brachioradialis contribution differed significantly in the pronated position, and biceps did not change.",
+  "abstract_says": "Significant differences in the contribution of brachioradialis were found in pronated hand position compared to supinated and neutral hand position",
+  "fix": "Brachioradialis contribution differed significantly with a pronated grip versus supinated or neutral; biceps activity did not change with hand position."
+ },
+ {
+  "key": "m:padovan2026b",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Seated-row evidence is cited emg:direct for bent-over and supported rows, which are different movements.",
+  "abstract_says": "narrow vs. wide grip seated row exercise",
+  "fix": "Change bent-over-row and supported-row to emg:analog."
+ },
+ {
+  "key": "m:matsuse2011",
+  "type": "USE",
+  "severity": "low",
+  "problem": "Cited growth:direct for wrist curls. The loading was electrically stimulated antagonists resisting wrist flexion/extension, not weighted curls. Flexor and extensor results come from the same protocol.",
+  "abstract_says": "consisting of electrically stimulated antagonists to resist agonist muscle contractions",
+  "fix": "Change wrist-flexion-curl to growth:analog."
+ },
+ {
+  "key": "m:saeterbakken2021",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "'Other muscles (incl. pectoralis) were similar' conflicts with the abstract, which says biceps activity rose with grip width. Pectoralis is not named in the abstract.",
+  "abstract_says": "Biceps brachii activity increased with increasing grip width",
+  "fix": "Wide grip lowered triceps activity vs medium and narrow; medium gave more anterior deltoid than narrow; biceps rose with grip width; other muscles were similar."
+ },
+ {
+  "key": "m:garciacarrillo2023",
+  "type": "FINDING",
+  "severity": "low",
+  "problem": "The low or very low GRADE rating is for the overall recommendation to use upper-body plyometrics for physical fitness. It is not stated for muscle volume specifically.",
+  "abstract_says": "The GRADE analyses provided low or very low certainty for the recommendation of UBPT for improving physical fitness",
+  "fix": "Moderate effect on upper-limb muscle volume (ES 0.64); overall GRADE certainty for physical fitness outcomes was low or very low."
+ }
+]

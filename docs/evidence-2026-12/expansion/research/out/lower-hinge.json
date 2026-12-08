@@ -1,0 +1,701 @@
+{
+ "group": "lower-hinge",
+ "papers": {
+  "martinfuentes2022": {
+   "pmid": "34085847",
+   "doi": "10.1177/19417381211016357",
+   "kind": "emg",
+   "finding": "On an inclined leg press, muscle activation did not differ with foot width or foot rotation, and the vastus medialis was the most active muscle in men and women.",
+   "quote": "Muscle activation presented no differences between conditions regarding feet width stance or feet rotation.",
+   "source_read": "abstract"
+  },
+  "alkner2000": {
+   "pmid": "10694132",
+   "doi": "10.1097/00005768-200002000-00030",
+   "kind": "emg",
+   "finding": "Isometric leg press and single-joint knee extension gave the same maximum surface EMG in vastus lateralis, vastus medialis, rectus femoris and biceps femoris.",
+   "quote": "There were no differences in maximum EMG activity of individual muscles between KE and LP.",
+   "source_read": "abstract"
+  },
+  "matheson2001": {
+   "pmid": "11581557",
+   "doi": "10.1097/00005768-200110000-00016",
+   "kind": "emg",
+   "finding": "Seated knee extension against an ankle weight or elastic tubing was recorded in rectus femoris, vastus lateralis and vastus medialis oblique (normalised to MVIC); none of the resistance types isolated the vastus medialis over the lateralis.",
+   "quote": "None of the exercises selectively isolated the VMO over the VL; however, the VMO/VL ratio was less (P < 0.05) during the concentric phases of the free weight and elastic tubing exercise when compared with the others.",
+   "source_read": "abstract"
+  },
+  "cerny1995": {
+   "pmid": "7644571",
+   "doi": "10.1093/ptj/75.8.672",
+   "kind": "emg",
+   "finding": "Fine-wire EMG during terminal knee extension showed a vastus medialis oblique to vastus lateralis ratio of about 1.2 with the hip medially rotated and 1.0 laterally rotated, so the exercise does not isolate the medial quad.",
+   "quote": "The mean VMO/VL activity ratio for terminal knee extension was 1.2 (SD = 0.5) with the hip medially rotated and 1.0 (SD = 0.4) with the hip laterally rotated.",
+   "source_read": "abstract"
+  },
+  "ayotte2007": {
+   "pmid": "17366959",
+   "doi": "10.2519/jospt.2007.2354",
+   "kind": "emg",
+   "finding": "Across five unilateral weight-bearing exercises, the wall squat gave the highest normalised EMG of gluteus maximus, gluteus medius, vastus medialis oblique and biceps femoris (dynamic wall squat, not a static hold).",
+   "quote": "the wall squat produced the highest levels of activation and should be considered the most efficient for targeting any of the 4 muscles or for training a cooperative effort among the muscles.",
+   "source_read": "abstract"
+  },
+  "noorkoiv2014": {
+   "pmid": "24504427",
+   "doi": "10.1249/MSS.0000000000000269",
+   "kind": "growth",
+   "finding": "Isometric knee-extension training three times a week for six weeks at a short quadriceps length did not change muscle size, whereas training at a long muscle length increased muscle volume and cross-sectional area.",
+   "quote": "The 13.4% ± 9.7% (P = 0.01) force increase around the training angle in SL was related to changes in vastus lateralis and vastus medialis EMG/Mmax around the training angle (r = 0.84-0.88, P < 0.05), without changes in the doublet twitch force-angle relation or muscle size. In LL, muscle volume and CSA increased",
+   "source_read": "abstract"
+  },
+  "oranchuk2019": {
+   "pmid": "30580468",
+   "doi": "10.1111/sms.13375",
+   "kind": "review",
+   "finding": "Systematic review of isometric training: holds at longer muscle lengths produced more hypertrophy per week than equal volumes at shorter lengths.",
+   "quote": "Isometric training at longer muscle lengths (0.86%-1.69%/week, ES = 0.03-0.09/week) produced greater muscular hypertrophy when compared to equal volumes of shorter muscle length training (0.08%-0.83%/week, ES = -0.003 to 0.07/week).",
+   "source_read": "abstract"
+  },
+  "zakaria1997": {
+   "pmid": "9201638",
+   "doi": "10.2519/jospt.1997.26.1.23",
+   "kind": "emg",
+   "finding": "Maximal unilateral quadriceps setting activated the vastus medialis oblique and vastus lateralis equally (no preferential activation); adding ankle dorsiflexion raised their activity by a mean of about 20%.",
+   "quote": "A mean increase of 20% in the VMO and VL myoelectric activity during QS (as demonstrated by the normalized IEMG), by the addition of dorsiflexion, may be clinically significant.",
+   "source_read": "abstract"
+  },
+  "pereira2024": {
+   "pmid": "39214520",
+   "doi": "10.1123/jsr.2023-0431",
+   "kind": "emg",
+   "finding": "The reverse Nordic curl gave eccentric rectus femoris and vastus medialis EMG similar to a single-leg squat, Bulgarian squat and forward lunge, and lower vastus lateralis activity than the single-leg squat, with less knee range of motion.",
+   "quote": "RNC generated a similar rectus femoris and vastus medialis eccentric activation compared with the squat-based exercises (P > .05 for all), and a lower vastus lateralis activation than SLS (P < .001).",
+   "source_read": "abstract"
+  },
+  "dicus2023": {
+   "pmid": "37113509",
+   "doi": "10.70252/ZAOJ6139",
+   "kind": "emg",
+   "finding": "Cable pull-through gave lower EMG than a Romanian deadlift at matched relative load: longissimus 11.0%, multifidus 14.1%, biceps femoris 13.1% and semitendinosus 6.8% lower (%MVIC).",
+   "quote": "Shifting from a gravity-(RDL) to a redirected-resistance (CP) SLH significantly decreased activation in the longissimus (-11.0%), multifidus (-14.1%), biceps femoris (-13.1%), and semitendinosus (-6.8%).",
+   "source_read": "abstract"
+  },
+  "yona2026": {
+   "pmid": "42974576",
+   "doi": "10.26603/001c.172559",
+   "kind": "emg",
+   "finding": "At the same absolute load the Jefferson curl drove upper erector spinae to 62.84 vs 44.52 %MVIC, lower erector spinae 60.07 vs 47.85 and biceps femoris 54.18 vs 41.54 compared with a Romanian deadlift; gluteus maximus did not differ.",
+   "quote": "The Jefferson curl elicited higher mean activation than the RDL in the upper erector spinae (62.84 vs 44.52 %MVIC, adjusted p=0.003, Hedges' g=0.83), lower erector spinae (60.07 vs 47.85 %MVIC, adjusted p=0.035, g=0.49), and biceps femoris (54.18 vs 41.54 %MVIC, adjusted p=0.035, g=0.60). The middle erector spinae and gluteus maximus activation did not differ significantly (adjusted p≥0.45).",
+   "source_read": "abstract"
+  },
+  "martins2022": {
+   "pmid": "35016091",
+   "doi": "10.1016/j.jbiomech.2022.110944",
+   "kind": "emg",
+   "finding": "With the hip flexed to 90 degrees (as in the seated position), tensor fascia latae EMG rose about 90% as medial hip-rotation torque increased from 0 to 7.4 N.m, while gluteus medius showed no systematic change.",
+   "quote": "We found an increase in the myoelectric activity of the TFL (∼90%↑, p = 0.002) at 90° of flexion and of the GMaxS (∼7%↑, p = 0.048) at the extended position with an increase in medial hip torque application (from 0 to 7.4 N.m.). For the GMed (regardless of hip position) and for the 45° position (regardless of muscle), no systematic changes across torque conditions were observed.",
+   "source_read": "abstract"
+  },
+  "stonge2019": {
+   "pmid": "30691756",
+   "doi": "10.1016/j.jbmt.2018.01.013",
+   "kind": "emg",
+   "finding": "Shoulder-muscle EMG during a kettlebell Turkish get-up was highest in the press to elbow support and leg sweep stages; activity was asymmetric between sides.",
+   "quote": "Overall, the greatest muscular demand occurred during the second (press to elbow support) and fifth (leg sweep) stages.",
+   "source_read": "abstract"
+  }
+ },
+ "movements": [
+  {
+   "profile": "NEW:leg-press",
+   "applies_to": [
+    "Alternating Leg Press",
+    "Single-Leg Press",
+    "Wide-Stance Leg Press",
+    "Leg Press",
+    "Narrow Stance Leg Press",
+    "Smith Machine Leg Press"
+   ],
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "kinoshita2026",
+     "kassiano2025",
+     "amanuma2025"
+    ],
+    "measured": [
+     "quadriceps",
+     "glutes",
+     "adductors",
+     "hamstrings"
+    ],
+    "summary": "12-week MRI: leg press grew the vasti and whole quadriceps (+4.9%), glute max +15.4%, adductor magnus +6.2%, hamstrings slightly (+3.1%) but not rectus femoris (+1.1%)."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "kinoshita2026",
+     "martinfuentes2022",
+     "alkner2000"
+    ],
+    "summary": "Leg press EMG: vasti about as active as in knee extension (~35% EMGmax), rectus femoris lower (21.7 vs 38.0), glute max 41.2% EMGmax; foot width/rotation did not change activation."
+   },
+   "searches": [
+    "\"leg press\"[tiab] AND (electromyograph*[tiab] OR EMG[tiab]) AND (gluteus[tiab] OR vastus[tiab])",
+    "\"leg press\"[tiab] AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab]) AND training[tiab]",
+    "\"leg press\"[tiab] AND (stance[tiab] OR \"foot position\"[tiab]) AND (EMG[tiab] OR hypertrophy[tiab])"
+   ],
+   "credits": {
+    "quadriceps": 1.0,
+    "glutes": 0.85,
+    "adductors": 0.7,
+    "hamstrings": 0.2
+   },
+   "changes": [
+    {
+     "muscle": "quadriceps",
+     "from": null,
+     "to": 1.0,
+     "paper": "kinoshita2026",
+     "why": "vasti and whole quad grew; rectus femoris did not (+1.1%)"
+    },
+    {
+     "muscle": "glutes",
+     "from": null,
+     "to": 0.85,
+     "paper": "kinoshita2026",
+     "why": "glute max +15.4% MRI, matched to the squat credit"
+    },
+    {
+     "muscle": "adductors",
+     "from": null,
+     "to": 0.7,
+     "paper": "kinoshita2026",
+     "why": "adductor magnus +6.2%, group +4.1% vs quad +4.9%"
+    },
+    {
+     "muscle": "hamstrings",
+     "from": null,
+     "to": 0.2,
+     "paper": "kinoshita2026",
+     "why": "hamstring group +3.1% (biceps femoris long head +5.3%): small but real; not tag-based 0.5"
+    }
+   ],
+   "note": "A 12-week MRI trial found the leg press grew the quads, glute max (+15%) and adductor magnus about as well as a squat, and hamstrings only slightly. It under-trains the rectus femoris; pair it with leg extensions.",
+   "confidence": "high"
+  },
+  {
+   "profile": "NEW:leg-extension",
+   "applies_to": [
+    "Band Terminal Knee Extension",
+    "Band Leg Extension",
+    "Leg Extensions",
+    "Single-Leg Leg Extension"
+   ],
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "kinoshita2026",
+     "larsen2025b"
+    ],
+    "measured": [
+     "quadriceps",
+     "glutes",
+     "hamstrings",
+     "adductors"
+    ],
+    "summary": "Knee extension grew the whole quadriceps (+7.1%) incl. rectus femoris (+13.2%), with no glute growth (+0.2%); a less-flexed hip grew rectus femoris more."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "kinoshita2026",
+     "matheson2001",
+     "cerny1995"
+    ],
+    "summary": "Rectus femoris 38.0 vs vastus lateralis 36.9 %EMGmax, glutes only 8.8%; band/tubing versions recorded but not growth-tested."
+   },
+   "searches": [],
+   "credits": {
+    "quadriceps": 1.0
+   },
+   "changes": [
+    {
+     "muscle": "quadriceps",
+     "from": null,
+     "to": 1.0,
+     "paper": "kinoshita2026",
+     "why": "direct growth data; isolates all four heads incl. rectus femoris"
+    }
+   ],
+   "note": "Knee extensions are the best-studied quad isolation: 12 weeks grew the whole quadriceps, and the rectus femoris far more than leg presses did (+13% vs +1%). Band versions are lighter; take them near failure.",
+   "confidence": "high"
+  },
+  {
+   "profile": "NEW:wall-sit",
+   "applies_to": [
+    "Quadriceps Set",
+    "Wall Sit",
+    "Wall Sit March"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "noorkoiv2014",
+     "oranchuk2019"
+    ],
+    "summary": "No wall-sit growth study; isometric knee-extension training grew the quads only when done at long muscle length (about 90 degrees), not at short length (near extension)."
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "ayotte2007",
+     "zakaria1997"
+    ],
+    "summary": "Dynamic wall squat gave the highest %MVIC for glute max/med, VMO and biceps femoris of five exercises; maximal quadriceps setting activates VMO and VL equally."
+   },
+   "searches": [
+    "(\"wall sit\"[tiab] OR \"wall squat\"[tiab]) AND (EMG[tiab] OR hypertrophy[tiab] OR \"muscle thickness\"[tiab])",
+    "isometric AND (squat OR \"wall sit\" OR \"leg press\") AND hypertrophy AND training",
+    "(\"quadriceps setting\"[tiab] OR \"quadriceps set\"[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab])"
+   ],
+   "credits": {
+    "quadriceps": 0.45,
+    "glutes": 0.25,
+    "adductors": 0.15
+   },
+   "changes": [
+    {
+     "muscle": "quadriceps",
+     "from": null,
+     "to": 0.45,
+     "paper": "noorkoiv2014",
+     "why": "bodyweight isometric at a long muscle length can grow quads but is a low load and time-limited; quadriceps set is short-length and lighter still"
+    },
+    {
+     "muscle": "glutes",
+     "from": null,
+     "to": 0.25,
+     "paper": "ayotte2007",
+     "why": "EMG-supported helper; no growth data"
+    },
+    {
+     "muscle": "adductors",
+     "from": null,
+     "to": 0.15,
+     "paper": "kubo2019",
+     "why": "small helper"
+    }
+   ],
+   "note": "Wall sits are bodyweight isometrics: long-length holds can grow the quads but no study tested wall sits, so a set counts under half a quad set. A quadriceps set (tensing the thigh lying down) is lighter still.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:reverse-nordic",
+   "applies_to": [
+    "Reverse Nordic Curl"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "Only fitness-performance trials; no study measured quad size after reverse Nordics. Sissy squat / leg extension growth is the analog."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "pereira2024"
+    ],
+    "summary": "Eccentric rectus femoris and vastus medialis EMG similar to squat-based bodyweight exercises, vastus lateralis lower than single-leg squat."
+   },
+   "searches": [
+    "\"reverse nordic\" (PubMed tiab)",
+    "(\"reverse nordic\" OR sissy) AND quadriceps AND (EMG OR hypertrophy)",
+    "Europe PMC \"reverse nordic\" AND (hypertrophy OR \"muscle thickness\")"
+   ],
+   "credits": {
+    "quadriceps": 0.85
+   },
+   "changes": [
+    {
+     "muscle": "quadriceps",
+     "from": null,
+     "to": 0.85,
+     "paper": "pereira2024",
+     "why": "bodyweight knee-extension at long rectus femoris length; EMG matches lunges; slightly under leg extension because load is bodyweight"
+    }
+   ],
+   "note": "A bodyweight, long-hip-extended quad exercise, like a sissy squat. EMG matches lunges and squats; no growth trial exists. Counts just under a leg-extension set.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:pull-through",
+   "applies_to": [
+    "Band Pull-Through",
+    "Dumbbell Sumo Pull-Through",
+    "Pull Through"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "crawford2025",
+     "kassiano2025"
+    ],
+    "summary": "No pull-through growth study; Romanian deadlifts grew the hamstrings (the nearest hinge)."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "dicus2023"
+    ],
+    "summary": "Cable pull-through gave lower hamstring and erector EMG than an RDL (biceps femoris -13.1%, longissimus -11.0%)."
+   },
+   "searches": [
+    "(\"pull-through\" OR \"pull through\") AND (gluteus OR hamstring*) AND (EMG OR electromyograph*)",
+    "(band OR elastic) AND (\"hip hinge\" OR \"pull-through\") AND (EMG OR hypertrophy)"
+   ],
+   "credits": {
+    "hamstrings": 0.6,
+    "glutes": 0.6,
+    "lower back": 0.3,
+    "adductors": 0.25
+   },
+   "changes": [
+    {
+     "muscle": "hamstrings",
+     "from": null,
+     "to": 0.6,
+     "paper": "dicus2023",
+     "why": "about 13% less biceps femoris EMG than an RDL; RDL credit 0.85 reduced"
+    },
+    {
+     "muscle": "glutes",
+     "from": null,
+     "to": 0.6,
+     "paper": "dicus2023",
+     "why": "hinge pattern, glute EMG not significantly lower than RDL (not stated in abstract), RDL 0.65"
+    },
+    {
+     "muscle": "lower back",
+     "from": null,
+     "to": 0.3,
+     "paper": "dicus2023",
+     "why": "erector EMG 11-14% lower than RDL"
+    },
+    {
+     "muscle": "adductors",
+     "from": null,
+     "to": 0.25,
+     "paper": "collings2026",
+     "why": "sumo/hip extension loads adductor magnus"
+    }
+   ],
+   "note": "A hip hinge with cable or band resistance. EMG is a bit below an RDL for the hamstrings and lower back, and no growth study exists, so it counts as roughly two-thirds of an RDL.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:hip-internal-rotation",
+   "applies_to": [
+    "Band Lying Hip Internal Rotation",
+    "Band Seated Hip Internal Rotation"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No training study measured gluteal or TFL size after hip internal-rotation exercise."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "martins2022"
+    ],
+    "summary": "Seated (hip at 90 degrees) medial-rotation torque raised TFL EMG about 90% but not gluteus medius; the extended-hip position barely moved glute max (~7%)."
+   },
+   "searches": [
+    "(\"internal rotation\" OR \"medial rotation\") AND hip AND (\"tensor fasciae latae\" OR \"gluteus medius\") AND EMG",
+    "\"hip abductor\" AND \"internal rotation\" AND (EMG OR \"moment arm\")",
+    "\"hip internal rotation\" AND exercise AND (hypertrophy OR \"muscle thickness\")"
+   ],
+   "credits": {
+    "abductors": 0.3
+   },
+   "changes": [
+    {
+     "muscle": "abductors",
+     "from": null,
+     "to": 0.3,
+     "paper": "martins2022",
+     "why": "TFL (counted under abductors) is the muscle that responds; light band load and no growth data"
+    }
+   ],
+   "note": "Band hip rotation loads mostly the tensor fascia latae (part of the abductors). It is a light rehab-type exercise with no growth evidence, so it counts as a token abductor set.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:hip-flexion",
+   "applies_to": [
+    "Band Hip Flexor March",
+    "Hip Flexion with Band"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No study measured thigh muscle size after hip-flexion training."
+   },
+   "emg": {
+    "status": "none",
+    "papers": [],
+    "summary": "No usable EMG of rectus femoris during band hip flexion found."
+   },
+   "searches": [
+    "(\"hip flexion\" OR \"straight leg raise\" OR \"hip flexor\") AND \"rectus femoris\" AND (EMG OR electromyograph*) AND exercise",
+    "(\"hip flexion\" OR \"hip flexor\" OR iliopsoas) AND training AND (\"muscle volume\" OR \"muscle thickness\" OR hypertrophy)"
+   ],
+   "credits": {
+    "quadriceps": 0.15
+   },
+   "changes": [
+    {
+     "muscle": "quadriceps",
+     "from": null,
+     "to": 0.15,
+     "paper": "larsen2025b",
+     "why": "rectus femoris is the only tracked hip flexor, and is not stretched here; hip flexors proper (iliopsoas) are untracked"
+    }
+   ],
+   "note": "Hip flexion mainly trains the iliopsoas, which the app does not track. Only the rectus femoris part of the quads counts, at a token amount.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:tibialis-raise",
+   "applies_to": [
+    "Tibialis Raise",
+    "Band Single-Leg Reverse Calf Raise",
+    "Smith Machine Reverse Calf Raises"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No human study measured tibialis anterior size after dorsiflexion training."
+   },
+   "emg": {
+    "status": "none",
+    "papers": [],
+    "summary": "No EMG study of loaded tibialis raises found."
+   },
+   "searches": [
+    "(dorsiflexion OR \"tibialis anterior\") AND (\"resistance training\") AND (hypertrophy OR \"muscle thickness\" OR \"cross-sectional area\")"
+   ],
+   "credits": {},
+   "changes": [],
+   "note": "Tibialis raises train the shin muscle, which the app does not track, so they add no volume to any tracked muscle. They are useful for ankle and knee health.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:jefferson-curl",
+   "applies_to": [
+    "Barbell Jefferson Curl"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No training study; Romanian-deadlift hamstring growth is the nearest analog."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "yona2026"
+    ],
+    "summary": "At the same load as an RDL: erector spinae 60-63 vs 45-48 %MVIC and biceps femoris 54.18 vs 41.54; glute max similar."
+   },
+   "searches": [
+    "\"Jefferson curl\"[tiab]",
+    "Europe PMC \"jefferson curl\""
+   ],
+   "credits": {
+    "lower back": 0.5,
+    "hamstrings": 0.45,
+    "glutes": 0.2
+   },
+   "changes": [
+    {
+     "muscle": "lower back",
+     "from": null,
+     "to": 0.5,
+     "paper": "yona2026",
+     "why": "erector EMG higher than RDL at the same load; but loads are light and it is a flexibility drill"
+    },
+    {
+     "muscle": "hamstrings",
+     "from": null,
+     "to": 0.45,
+     "paper": "yona2026",
+     "why": "biceps femoris EMG above RDL, but light load and short range; RDL 0.85 halved"
+    },
+    {
+     "muscle": "glutes",
+     "from": null,
+     "to": 0.2,
+     "paper": "yona2026",
+     "why": "glute max EMG not different from RDL; light load"
+    }
+   ],
+   "note": "Slow loaded spinal flexion from a box. EMG shows more erector and hamstring activity than an RDL at the same light load, but no growth data, so it counts as a partial set.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:turkish-get-up",
+   "applies_to": [
+    "Kettlebell Turkish Get-Up",
+    "Kettlebell Turkish Get-Up (Lunge style)",
+    "Kettlebell Turkish Get-Up (Squat style)"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No study measured muscle size after Turkish get-ups; only fitness-performance trials."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "stonge2019"
+    ],
+    "summary": "Shoulder-muscle EMG highest in the press to elbow support and leg sweep stages; descriptive, no %MVIC."
+   },
+   "searches": [
+    "\"Turkish get-up\" (PubMed tiab)",
+    "Europe PMC \"Turkish get-up\" AND (hypertrophy OR \"muscle thickness\" OR strength)"
+   ],
+   "credits": {
+    "front delt": 0.25,
+    "abdominals": 0.2,
+    "glutes": 0.15,
+    "quadriceps": 0.15,
+    "triceps": 0.1
+   },
+   "changes": [
+    {
+     "muscle": "front delt",
+     "from": null,
+     "to": 0.25,
+     "paper": "stonge2019",
+     "why": "overhead stabilisation with a light bell; EMG descriptive only"
+    }
+   ],
+   "note": "A light, whole-body skill: the overhead arm and trunk work, but the bell is too light to count as a full set for anything. Treated as a small partial set for each muscle.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:kettlebell-windmill",
+   "applies_to": [
+    "Advanced Kettlebell Windmill",
+    "Double Kettlebell Windmill",
+    "Kettlebell Windmill"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No growth study; nearest are side-bend/oblique and RDL work."
+   },
+   "emg": {
+    "status": "none",
+    "papers": [],
+    "summary": "No EMG study of the kettlebell windmill found."
+   },
+   "searches": [
+    "\"kettlebell windmill\"[tiab] OR (windmill[tiab] AND kettlebell[tiab])",
+    "windmill AND kettlebell AND (EMG OR electromyography OR oblique) (Europe PMC)"
+   ],
+   "credits": {
+    "abdominals": 0.3,
+    "glutes": 0.2,
+    "hamstrings": 0.2,
+    "lower back": 0.1,
+    "side delt": 0.1
+   },
+   "changes": [
+    {
+     "muscle": "abdominals",
+     "from": null,
+     "to": 0.3,
+     "paper": "kinney2020",
+     "why": "estimated from the side-bend (oblique) profile at 0.7, scaled down for a light bell"
+    },
+    {
+     "muscle": "glutes",
+     "from": null,
+     "to": 0.2,
+     "paper": "delmonte2020",
+     "why": "hinge-like but light load"
+    },
+    {
+     "muscle": "hamstrings",
+     "from": null,
+     "to": 0.2,
+     "paper": "delmonte2020",
+     "why": "hinge-like but light load"
+    }
+   ],
+   "note": "A light hinge with a side bend and an overhead hold. No studies exist, so it counts as a partial set for the trunk and the hinge muscles.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:thruster",
+   "applies_to": [
+    "Barbell Thruster",
+    "Dumbbell Thruster",
+    "Kettlebell Thruster"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "kubo2019",
+     "plotkin2023"
+    ],
+    "summary": "No thruster study; squat trials grew quads, glutes and adductors (the squat half)."
+   },
+   "emg": {
+    "status": "none",
+    "papers": [],
+    "summary": "No EMG study of the thruster found; front-squat and shoulder-press EMG used as analogs."
+   },
+   "searches": [
+    "thruster AND (EMG OR electromyography OR \"muscle activity\" OR hypertrophy)",
+    "Europe PMC thruster AND (EMG OR electromyography OR \"muscle activation\" OR kinematics)"
+   ],
+   "credits": {
+    "quadriceps": 0.6,
+    "glutes": 0.5,
+    "adductors": 0.4,
+    "front delt": 0.55,
+    "side delt": 0.25,
+    "triceps": 0.3,
+    "lower back": 0.15
+   },
+   "changes": [
+    {
+     "muscle": "quadriceps",
+     "from": null,
+     "to": 0.6,
+     "paper": "kubo2019",
+     "why": "front squat 1.0 times a lighter squat load, limited by the press"
+    },
+    {
+     "muscle": "front delt",
+     "from": null,
+     "to": 0.55,
+     "paper": "campos2020",
+     "why": "overhead press 1.0, scaled for the explosive, assisted press"
+    }
+   ],
+   "note": "A front squat into an overhead press. The press limits the load, so each half counts as a lighter version of its own exercise (quads about 0.6, front delts about 0.55).",
+   "confidence": "low"
+  }
+ ],
+ "unresolved": [
+  "Quadriceps Set shares the NEW:wall-sit profile as instructed; it arguably deserves a lower credit (~0.2) than wall sits (isometric near full extension did not grow quads in Noorkoiv 2014).",
+  "Smith Machine Reverse Calf Raises is tagged 'calves' in the dataset but is a reverse (toe-up) calf raise by name; if the real movement is a heels-on-platform calf raise it belongs under standing-calf. Assigned credits {} with tibialis-raise.",
+  "Dicus 2023 (pull-through): full text not open-access; glute EMG for the pull-through not readable.",
+  "Kinoshita 2026 leg press: glute medius/minimus, abductor changes not read; abductors left uncredited."
+ ]
+}

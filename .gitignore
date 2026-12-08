@@ -1,0 +1,19 @@
+# Runtime data, certificates and machine settings: never commit.
+# (install.sh puts them outside the checkout; these cover the in-repo defaults.)
+/data/
+/tls/
+gymapp.env
+*.db
+*.db-wal
+*.db-shm
+ci/secrets/
+# dependencies, build output, caches
+node_modules/
+web/dist/
+web/dev-dist/
+web/ios/App/Pods/
+web/ios/App/build/
+web/ios/App/App/public/
+.cache/
+*.log
+.DS_Store

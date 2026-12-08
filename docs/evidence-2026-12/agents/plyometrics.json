@@ -1,0 +1,735 @@
+{
+  "group": "plyometrics",
+  "papers": {
+    "arntz2022": {
+      "pmid": "35832484",
+      "doi": "10.3389/fphys.2022.888464",
+      "kind": "review",
+      "finding": "Meta-analysis of controlled trials: jump training grows muscle with a small-to-moderate effect (SMD 0.47), smaller in athletes (0.33) than non-athletes (0.55); knee extensors respond (0.72) but plantar-flexor growth is equivocal (0.65, CI crossing zero). The authors' introduction notes primary calf results conflict (Kyröläinen 2005 and Fouré 2012 no change; Kubo 2007 ~5% volume) and cites the view that jumps grow muscle less than resistance training.",
+      "quote": "plyometric jump training had small to moderate effects [standardised mean difference (SMD) = 0.47 (95% CIs = 0.23–0.71); p < 0.001] on skeletal muscle hypertrophy. Subgroup analyses for training experience revealed trivial to large effects in non-athletes [SMD = 0.55 (95% CIs = 0.18–0.93); p = 0.007] and trivial to moderate effects in athletes [SMD = 0.33 (95% CIs = 0.16–0.51); p = 0.001]. Regarding muscle groups, results showed moderate effects for the knee extensors [SMD = 0.72 (95% CIs = 0.66–0.78), p < 0.001] and equivocal effects for the plantar flexors [SMD = 0.65 (95% CIs = −0.25–1.55); p = 0.143]. ... Kyröläinen et al. (2005) examined the effects of plyometric jump training on fiber CSA of the lateral gastrocnemius muscle in recreationally active males aged 24 years and reported no changes after 15 weeks of training. Likewise, Fouré et al. (2012) studied the effects of 14 weeks of plyometric jump training on the CSA of the gastrocnemius muscles in healthy active males aged 20 years and revealed no significant changes after training. In contrast, Kubo et al. (2007) reported a significant increase in plantar flexor muscle volume (∼5%) following 12 weeks of plyometric jump training ... Markovic and Mikulic (2010) ... concluded that plyometric jump training has the potential to enhance skeletal muscle hypertrophy but to a lesser extent compared with traditional resistance training.",
+      "source_read": "fulltext"
+    },
+    "ramirezcampillo2022": {
+      "pmid": "35309540",
+      "doi": "10.5114/biolsport.2022.104916",
+      "kind": "review",
+      "finding": "Meta-analysis of RCTs in males: jump training increased leg and thigh muscle volume with small effects (ES 0.55 and 0.38) but did not significantly change muscle cross-sectional area.",
+      "quote": "Compared to control, PJT produced significant increases in total leg muscle volume (small ES = 0.55, p = 0.009), thigh muscle volume (small ES = 0.38, p = 0.043) ... However, we did not find significant difference between PJT and control for muscle cross-sectional area, body fat, and skinfold thickness.",
+      "source_read": "abstract"
+    },
+    "vissing2008": {
+      "pmid": "18978625",
+      "doi": "10.1519/JSC.0b013e318185f673",
+      "kind": "growth",
+      "finding": "Untrained men, 12 weeks of plyometric vs conventional resistance training matched for time and effort: MRI whole-muscle CSA of the quadriceps, hamstrings and adductors grew equally (7-10%) in both; only the resistance group grew type I and IIa fibres.",
+      "quote": "Young, untrained men performed 12 weeks of progressive conventional resistance training (CRT, n = 8) or plyometric training (PT, n = 7). ... Quadriceps, hamstring, and adductor whole-muscle cross-sectional area (CSA) increased equally (7-10%) with CRT and PT (p < 0.001). ... Type I and IIa fiber CSA increased in CRT (n = 4) by 32 and 49%, respectively (p < 0.05), whereas no significant changes occurred for PT (n = 5).",
+      "source_read": "abstract"
+    },
+    "monti2020": {
+      "pmid": "32848873",
+      "doi": "10.3389/fphys.2020.00946",
+      "kind": "growth",
+      "finding": "Six weeks of seated sledge-trampoline jumping, three times per week, between 120 and 150 bounces per session,, increased quadriceps volume 5.8% (MRI-type volume measure) by week 6.",
+      "quote": "Eight healthy males (173.6 ± 4.7 cm, 69.7 ± 13.5 kg, 25.3 ± 4.6 years) underwent 6 weeks of bilateral PLT on the tramp-trainer machine. Training was performed three times per week (between 120 and 150 bounces per session). ... QF VOL increased by 4.7% (week 4, p < 0.05) and 5.8% (week 6, p < 0.01)",
+      "source_read": "abstract"
+    },
+    "earp2015": {
+      "pmid": "25811947",
+      "doi": "10.1249/MSS.0000000000000669",
+      "kind": "growth",
+      "finding": "Untrained men, 8 weeks: parallel-depth jump squats grew the quadriceps (vasti) as much as heavy squats overall, with different regional patterns; the rectus femoris did not grow in any group.",
+      "quote": "Thirty-six non-strength-trained men were randomly assigned to four groups and completed 8 wk of parallel-depth heavy squat-lift training (HS-P), parallel-depth jump squat training (JS-P), volitional-depth jump squat training (JS-V), or no training (C). ... Parallel-depth heavy squat-lift training and JS-P elicited similar changes in mid-CSA(QF) as well as summed CSA of the QF, VL, VI, and VM. ... No hypertrophy was observed in RF at any location",
+      "source_read": "abstract"
+    },
+    "blazevich2003": {
+      "pmid": "14652496",
+      "doi": "10.1249/01.MSS.0000099092.83611.20",
+      "kind": "growth",
+      "finding": "In athletes, 5 weeks of sprint/jump training alone increased vastus lateralis and rectus femoris thickness, but only at proximal sites, as did the squat groups.",
+      "quote": "This study examined changes in the muscle size, muscle architecture, strength, and sprint/jump performances of concurrently training athletes during 5 wk of \"altered\" resistance training (RT). ... 3) sprint/jump training only (SJ, N = 8). ... Muscle thickness of VL and RF increased in all training groups (P < 0.05) but only at proximal sites.",
+      "source_read": "abstract"
+    },
+    "isaacs2022": {
+      "pmid": "35885744",
+      "doi": "10.3390/healthcare10071217",
+      "kind": "growth",
+      "finding": "Inactive young men did 1644 squat jumps over 8 weeks (24 sessions): jump height rose 25% but vastus lateralis fibre cross-sectional area did not change.",
+      "quote": "Participants completed 1644 squat jumps over an 8-week training period of 24 sessions with a progressive increase in the number of squat jumps. ... resulting in a 25% improvement in vertical jump height. No muscle morphological changes in terms of the cross-sectional area (CSA) or muscle-fibre-type transition were observed after the plyometric training.",
+      "source_read": "abstract"
+    },
+    "foure2011": {
+      "pmid": "20931220",
+      "doi": "10.1007/s00421-010-1667-4",
+      "kind": "growth",
+      "finding": "Randomised trial: plyometric training changed plantar-flexor tendon/muscle stiffness but did not change triceps surae cross-sectional area (ultrasound).",
+      "quote": "Geometrical parameters of the triceps surae muscles and the Achilles tendon were determined using ultrasonography. ... No significant changes in plantarflexor muscles CSA, architecture and Achilles tendon CSA were seen (p > 0.05).",
+      "source_read": "abstract"
+    },
+    "foure2012": {
+      "pmid": "22131086",
+      "doi": "10.1007/s00421-011-2256-x",
+      "kind": "growth",
+      "finding": "14 weeks of plyometric training stiffened the gastrocnemii but did not change gastrocnemius muscle geometry.",
+      "quote": "The effects of 14 weeks of plyometric training on the passive stiffness of the gastrocnemii muscles and Achilles tendon was determined ... In contrast, no significant change in gastrocnemii tendon stiffness, or in muscle and tendon geometry, was determined (P > 0.05).",
+      "source_read": "abstract"
+    },
+    "kubo2007": {
+      "pmid": "17909408",
+      "doi": "10.1249/mss.0b013e31813e630a",
+      "kind": "growth",
+      "finding": "Within-subject, 12 weeks at 4 days a week: one leg did hopping and drop jumps at 40% of 1RM, the other weight-trained plantar flexors at 80% of 1RM. The abstract reports stiffness and jump outcomes; the plantar-flexor volume gain is reported via Arntz 2022.",
+      "quote": "Ten subjects completed 12 wk (4 d.wk(-1)) of a unilateral training program for plantar flexors. They performed plyometric training on one side (PT; hopping and drop jump using 40% of 1RM) and weight training on the other side (WT; 80% of 1RM).",
+      "source_read": "abstract"
+    },
+    "ebben2008": {
+      "pmid": "18438229",
+      "doi": "10.1519/JSC.0b013e31816a834b",
+      "kind": "emg",
+      "finding": "Quadriceps, hamstring and gastrocnemius EMG across ankle hops, cone hops, tuck/pike/box jumps, vertical jumps, loaded squat jumps and depth jumps: quadriceps and gastrocnemius activity differed between jumps, hamstring activity did not; depth jumps recruited relatively little.",
+      "quote": "Significant main effects were also found for the G muscle group in the analysis of all subjects ... No significant main effects were found for the H muscle group. Pairwise comparisons revealed a variety of differences among plyometric exercises. In some cases, plyometrics previously reported to be of high intensity, such as the depth jump, yielded relatively little motor unit recruitment compared with exercises typically thought to be of low intensity.",
+      "source_read": "abstract"
+    },
+    "struminger2013": {
+      "pmid": "23849979",
+      "doi": "10.1016/j.clinbiomech.2013.06.010",
+      "kind": "emg",
+      "finding": "Of the common plyometric exercises tested, single-leg sagittal-plane hurdle hops produced the greatest gluteal and hamstring EMG during landing; 180° jumps were no higher than the others.",
+      "quote": "The single-leg sagittal plane hurdle hops produced the greatest gluteal and hamstring activity in both phases. The 180° jumps did not produce significantly greater gluteal or hamstring activity than any other exercise.",
+      "source_read": "abstract"
+    },
+    "heick2020": {
+      "pmid": "33344018",
+      "doi": "10.26603/ijspt20201019",
+      "kind": "emg",
+      "finding": "Peak gluteal EMG during jumps: gluteus medius 103% MVIC in crossover jumps, 93.2% in hurdle jumps, 84.7% in V2 lateral jumps; gluteus maximus 76.8% in hurdle jumps and 73.1% in split jumps.",
+      "quote": "In rank order from highest EMG value to lowest, these jumping tasks were: crossover jump (103% MVIC), hurdle jump (93.2% MVIC), and V2 lateral jump (84.7% MVIC). Two of the exercises recruited GMax with values greater than 70% MVIC. In rank order from highest EMG value to lowest, these jumping tasks were: hurdle jump (76.8% MVIC) and split jump (73.1% MVIC).",
+      "source_read": "abstract"
+    },
+    "gu2026": {
+      "pmid": "41586017",
+      "doi": "10.3389/fspor.2025.1733669",
+      "kind": "emg",
+      "finding": "Single-leg hopping: forward hops used more hamstring and less quadriceps activity than vertical or backward hops; vertical hops loaded the knee most through range.",
+      "quote": "Forward hopping demonstrated greater hopping performance, trunk/ankle angles, hip/ankle moments, and hamstring activations, while smaller hip/knee angles, knee moments, and quadriceps activations compared to hopping in other directions. Vertical hopping showed the greatest knee angle compared to forward and backward hopping.",
+      "source_read": "abstract"
+    },
+    "phillips2025": {
+      "pmid": "40491094",
+      "doi": "10.1080/23335432.2025.2518343",
+      "kind": "emg",
+      "finding": "Drop-jump EMG routinely exceeds the isometric maximum: MVIC underestimated peak activation by 71-140% for quadriceps, gastrocnemii and gluteus maximus, so %MVIC from jumps overstates the hypertrophic stimulus.",
+      "quote": "The MVIC significantly underestimated maximum activation by 71%-140% in one-sample t-tests, for the rectus femoris (p = 0.002), vastus medialis (p < 0.001), medial gastrocnemius (p = 0.002), lateral gastrocnemius (p = 0.002), tibialis anterior (p = 0.02), and gluteus maximus (p = 0.03).",
+      "source_read": "abstract"
+    },
+    "earp2016": {
+      "pmid": "26950350",
+      "doi": "10.1519/JSC.0000000000001405",
+      "kind": "emg",
+      "finding": "Vastus lateralis EMG in unloaded jump squats vs heavy (80%) squats did not track the regional hypertrophy the same exercises produced — EMG is a poor predictor of growth for jumps.",
+      "quote": "Ten subjects performed HS with 80% of maximum load and unloaded JS to parallel-depth ... Muscle activity measured using sEMG displayed dissimilar patterns to previously observed regional hypertrophy. ... Thus, regional sEMG appears not to be a viable tool for predicting differences in regional hypertrophy",
+      "source_read": "abstract"
+    },
+    "trowell2022": {
+      "pmid": "34844896",
+      "doi": "10.1016/j.jsams.2021.11.037",
+      "kind": "biomech",
+      "finding": "Simulation from motion capture: A-skips and ankle bounces produced lower plantar-flexor peak force and power than running, while bounding (gastrocnemius, 63.8% more negative work) and hurdle jumps (soleus, 16.5% more) exceeded running.",
+      "quote": "Plantarflexor peak force and power generation and absorption were lower in the A-skip and ankle bounce compared to running. Soleus behaved as a net energy absorber during hurdle jumps, with greater total negative work (16.5%; standardised mean difference 0.92) ... Gastrocnemius lateralis behaved as a net energy absorber during bounding, with greater total negative work (63.8%; standardised mean difference 0.81)",
+      "source_read": "abstract"
+    },
+    "thurlow2025": {
+      "pmid": "40266639",
+      "doi": "10.1519/JSC.0000000000005064",
+      "kind": "growth",
+      "finding": "Rugby players, 6 weeks of repeated-sprint training added to usual training: small increase in biceps femoris long-head thickness (0.12 cm) with a larger fascicle-length gain; no non-sprint control.",
+      "quote": "24 representative U20 players were assigned to either RST or short-bout HIIT for a 6-week intervention delivered alongside usual training. ... the RST group was associated with ... a moderate increase in BFlh fascicle length (1.05 ± 0.46 cm), a small increase in BFlh muscle thickness (0.12 ± 0.16 cm)",
+      "source_read": "abstract"
+    }
+  },
+  "movements": [
+    {
+      "profile": "NEW:vertical-jump",
+      "applies_to": [
+        "Box Jump (Multiple Response)",
+        "Front Box Jump",
+        "Bench Jump",
+        "Dumbbell Seated Box Jump",
+        "Linear Depth Jump",
+        "Depth Jump Leap",
+        "Knee Tuck Jump",
+        "Rocket Jump",
+        "Quick Leap",
+        "Double Leg Butt Kick",
+        "Split Jump",
+        "Scissors Jump",
+        "Star Jump"
+      ],
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "vissing2008",
+          "monti2020",
+          "earp2015",
+          "blazevich2003",
+          "isaacs2022",
+          "foure2011",
+          "foure2012",
+          "kubo2007",
+          "arntz2022",
+          "ramirezcampillo2022"
+        ],
+        "measured": [
+          "quadriceps",
+          "hamstrings",
+          "adductors",
+          "calves"
+        ],
+        "summary": "Jump programmes grow the quadriceps (Monti +5.8% in 6 wk; Earp/Vissing similar to squats in untrained men) but need many contacts per session, calf growth is inconsistent (Fouré none, Kubo ~5%), and the meta-analytic effect is smaller in athletes."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "ebben2008",
+          "heick2020",
+          "phillips2025",
+          "earp2016"
+        ],
+        "summary": "Quadriceps and gastrocnemius EMG vary across jumps while hamstring EMG does not (Ebben); split jumps reach 73.1% MVIC gluteus maximus (Heick); drop-jump EMG exceeds MVIC, so %MVIC overstates growth (Phillips, Earp 2016)."
+      },
+      "credits": {
+        "quadriceps": 0.5,
+        "glutes": 0.3,
+        "adductors": 0.2,
+        "hamstrings": 0.15,
+        "calves": 0.2
+      },
+      "changes": [
+        {
+          "muscle": "quadriceps",
+          "from": null,
+          "to": 0.5,
+          "paper": "vissing2008",
+          "why": "Was 1.0 (primary tag). Jumps do grow the quads, but untrained trials needed 100+ contacts a session to match a squat programme and athletes respond less; a set of ~5-10 jumps is about half a squat set."
+        },
+        {
+          "muscle": "glutes",
+          "from": null,
+          "to": 0.3,
+          "paper": "heick2020",
+          "why": "Was 0.5 (secondary tag). Not measured for growth; hip extension drives the jump and split/hurdle jumps exceed 70% MVIC, discounted because jump EMG overstates growth."
+        },
+        {
+          "muscle": "adductors",
+          "from": null,
+          "to": 0.2,
+          "paper": "vissing2008",
+          "why": "Was 0.5 or absent. Vissing measured adductor growth from plyometrics; scaled to the same per-set discount as the quads."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": null,
+          "to": 0.15,
+          "paper": "ebben2008",
+          "why": "Was 1.0 (primary tag on box jumps/tuck jumps) or 0.5. Vissing saw hamstring CSA grow with mixed plyometrics, but hamstring EMG does not rise with jump intensity (Ebben) and squats do not grow them (Kubo 2019); kept low."
+        },
+        {
+          "muscle": "calves",
+          "from": null,
+          "to": 0.2,
+          "paper": "foure2011",
+          "why": "Was 0.5. Calf growth from jump training is inconsistent: Fouré 2011/2012 found none, Kubo 2007 ~5%; the meta-analytic plantar-flexor effect is not significant."
+        }
+      ],
+      "note": "Jumps build the quads, but a set of 5–10 jumps is far less work than a set of squats, so it counts about half a quad set. Calf growth from jumping is inconsistent.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "NEW:horizontal-jump-bound",
+      "applies_to": [
+        "Standing Long Jump",
+        "Alternate Leg Diagonal Bound",
+        "Box Skip"
+      ],
+      "growth": {
+        "status": "analog",
+        "papers": [
+          "vissing2008",
+          "arntz2022",
+          "blazevich2003"
+        ],
+        "measured": [],
+        "summary": "No trial isolates horizontal jumps; the mixed vertical/horizontal jump programmes in Vissing and the Arntz meta-analysis grew the quadriceps, hamstrings and adductors."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "gu2026",
+          "trowell2022"
+        ],
+        "summary": "Forward hops use more hamstring and less quadriceps activity than vertical hops (Gu); bounding demands more plantar-flexor work than running (Trowell, simulation)."
+      },
+      "credits": {
+        "quadriceps": 0.4,
+        "glutes": 0.35,
+        "hamstrings": 0.25,
+        "adductors": 0.2,
+        "calves": 0.25
+      },
+      "changes": [
+        {
+          "muscle": "quadriceps",
+          "from": null,
+          "to": 0.4,
+          "paper": "gu2026",
+          "why": "Was 1.0 (primary tag). Analog of jump training's quad growth, lowered below vertical jumps because forward jumping uses less quadriceps (Gu)."
+        },
+        {
+          "muscle": "glutes",
+          "from": null,
+          "to": 0.35,
+          "paper": "gu2026",
+          "why": "Was 0.5. Horizontal propulsion relies more on hip extension (greater hip moments, Gu); estimate."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": null,
+          "to": 0.25,
+          "paper": "gu2026",
+          "why": "Was 0.5 (1.0 on Box Skip). Forward hopping raised hamstring EMG over vertical hopping; Vissing measured hamstring growth from mixed jumps."
+        },
+        {
+          "muscle": "adductors",
+          "from": null,
+          "to": 0.2,
+          "paper": "vissing2008",
+          "why": "Was 0.5 or absent. Same per-set discount as vertical jumps (Vissing adductor growth)."
+        },
+        {
+          "muscle": "calves",
+          "from": null,
+          "to": 0.25,
+          "paper": "trowell2022",
+          "why": "Was 0.5. Bounding loads the gastrocnemius eccentrically more than running (Trowell) but jump-training calf growth is inconsistent."
+        }
+      ],
+      "note": "Jumping forward shifts work from the quads toward the hips and hamstrings. Counts as a partial set for each, below a squat or a hinge.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:lateral-jump",
+      "applies_to": [
+        "Lateral Bound",
+        "Lateral Box Jump",
+        "Lateral Cone Hops",
+        "Side Standing Long Jump",
+        "Single-Leg Lateral Hop",
+        "Side to Side Box Shuffle",
+        "Side Hop-Sprint",
+        "Stride Jump Crossover",
+        "Single-Leg Stride Jump"
+      ],
+      "growth": {
+        "status": "analog",
+        "papers": [
+          "vissing2008",
+          "arntz2022"
+        ],
+        "measured": [],
+        "summary": "No growth study of lateral jumps; Arntz includes a lateral box-jump trial within the pooled (mostly knee-extensor) effect, and Vissing's mixed plyometrics grew the quads and adductors."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "heick2020"
+        ],
+        "summary": "Lateral (V2) and crossover jumps drove gluteus medius to 84.7% and 103% peak MVIC (Heick), more than gluteus maximus; peak values from jumps overstate the growth stimulus."
+      },
+      "credits": {
+        "quadriceps": 0.4,
+        "glutes": 0.3,
+        "abductors": 0.3,
+        "adductors": 0.25,
+        "calves": 0.2,
+        "hamstrings": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "quadriceps",
+          "from": null,
+          "to": 0.4,
+          "paper": "vissing2008",
+          "why": "Was 1.0 (primary tag on most) or 0.5. Same jump-training discount as vertical jumps, a little lower because the push is partly frontal-plane."
+        },
+        {
+          "muscle": "glutes",
+          "from": null,
+          "to": 0.3,
+          "paper": "heick2020",
+          "why": "Was 0.5. Gluteus maximus EMG lower than in sagittal jumps (Heick)."
+        },
+        {
+          "muscle": "abductors",
+          "from": null,
+          "to": 0.3,
+          "paper": "heick2020",
+          "why": "Was 0.5. Gluteus medius peaks at 85–103% MVIC in lateral/crossover jumps — the highest of any jump — but EMG alone, so capped at 0.3."
+        },
+        {
+          "muscle": "adductors",
+          "from": null,
+          "to": 0.25,
+          "paper": "vissing2008",
+          "why": "Was 1.0 (primary tag on Lateral Bound/Box Jump/Cone Hops) or 0.5. Adductors decelerate the landing; no EMG or growth data isolates them, so kept near the vertical-jump level."
+        },
+        {
+          "muscle": "calves",
+          "from": null,
+          "to": 0.2,
+          "paper": "foure2011",
+          "why": "Was 0.5. Inconsistent calf growth from jumping (Fouré vs Kubo)."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": null,
+          "to": 0.1,
+          "paper": "heick2020",
+          "why": "Was 0.5. Frontal-plane push gives little knee-flexor/hip-extensor demand; estimate."
+        }
+      ],
+      "note": "Side-to-side jumps work the glute medius hard (85–103% of max in one study), but jumps are a light growth stimulus per set. Counts as a partial set for quads, glutes and hip abductors/adductors.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:hop",
+      "applies_to": [
+        "Front Cone Hops (or hurdle hops)",
+        "Hurdle Hops"
+      ],
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "kubo2007",
+          "foure2011",
+          "foure2012",
+          "arntz2022"
+        ],
+        "measured": [
+          "calves"
+        ],
+        "summary": "Hopping/drop-jump training grew plantar-flexor volume ~5% in Kubo 2007 but not in Fouré 2011/2012 or Kyröläinen; no hop study measured the thigh."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "ebben2008",
+          "struminger2013",
+          "heick2020",
+          "trowell2022"
+        ],
+        "summary": "Cone hops recruited quadriceps and gastrocnemius comparably to 'harder' depth jumps (Ebben); hurdle jumps reached 93.2% MVIC gluteus medius and 76.8% gluteus maximus (Heick) and load the soleus more than running (Trowell)."
+      },
+      "credits": {
+        "quadriceps": 0.35,
+        "calves": 0.3,
+        "glutes": 0.25,
+        "hamstrings": 0.15,
+        "adductors": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "quadriceps",
+          "from": null,
+          "to": 0.35,
+          "paper": "ebben2008",
+          "why": "Was 1.0 (Front Cone Hops) or 0.5 (Hurdle Hops). Short ground contacts and small knee bend: below vertical jumps."
+        },
+        {
+          "muscle": "calves",
+          "from": null,
+          "to": 0.3,
+          "paper": "kubo2007",
+          "why": "Was 0.5. Ankle-dominant hopping is the calf-heaviest jump (Trowell); calf growth evidence conflicts (Kubo ~5% vs Fouré none)."
+        },
+        {
+          "muscle": "glutes",
+          "from": null,
+          "to": 0.25,
+          "paper": "heick2020",
+          "why": "Was 0.5. Hurdle-jump gluteus maximus 76.8% peak MVIC, discounted as jump EMG overstates growth."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": null,
+          "to": 0.15,
+          "paper": "ebben2008",
+          "why": "Was 1.0 (primary tag on Hurdle Hops). No growth data; hamstring EMG does not rise with jump intensity (Ebben)."
+        },
+        {
+          "muscle": "adductors",
+          "from": null,
+          "to": 0.1,
+          "paper": "ebben2008",
+          "why": "Was 0.5. Little evidence; minor stabiliser."
+        }
+      ],
+      "note": "Quick, low hops are mostly ankle and calf work with a light quad stimulus. Hurdle hops do not count as a hamstring set.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:single-leg-hop",
+      "applies_to": [
+        "Single-Leg Hop Progression",
+        "Single Leg Push-off"
+      ],
+      "growth": {
+        "status": "analog",
+        "papers": [
+          "vissing2008",
+          "kubo2007",
+          "arntz2022"
+        ],
+        "measured": [],
+        "summary": "No growth trial of single-leg hops; inferred from bilateral jump training (quads in Vissing/Monti, calves in Kubo, which trained one leg at a time)."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "struminger2013",
+          "gu2026"
+        ],
+        "summary": "Single-leg sagittal hurdle hops produced the greatest gluteal and hamstring EMG of five plyometric exercises (Struminger); forward single-leg hops shift activity toward the hamstrings (Gu)."
+      },
+      "credits": {
+        "quadriceps": 0.45,
+        "glutes": 0.35,
+        "calves": 0.3,
+        "hamstrings": 0.2,
+        "abductors": 0.15,
+        "adductors": 0.15
+      },
+      "changes": [
+        {
+          "muscle": "quadriceps",
+          "from": null,
+          "to": 0.45,
+          "paper": "vissing2008",
+          "why": "Was 1.0 (primary tag). One leg takes the full body mass, so slightly more than a bilateral jump per leg, still well under a squat set."
+        },
+        {
+          "muscle": "glutes",
+          "from": null,
+          "to": 0.35,
+          "paper": "struminger2013",
+          "why": "Was absent/0.5. Single-leg hurdle hops gave the highest gluteal EMG of the plyometrics tested (Struminger)."
+        },
+        {
+          "muscle": "calves",
+          "from": null,
+          "to": 0.3,
+          "paper": "kubo2007",
+          "why": "Was 0.5. Single-leg hopping loads the plantar flexors more per leg; calf growth evidence conflicts."
+        },
+        {
+          "muscle": "hamstrings",
+          "from": null,
+          "to": 0.2,
+          "paper": "struminger2013",
+          "why": "Was 0.5. Highest hamstring EMG among plyometrics (Struminger), but EMG only."
+        },
+        {
+          "muscle": "abductors",
+          "from": null,
+          "to": 0.15,
+          "paper": "struminger2013",
+          "why": "Was 0.5. Single-leg landing requires frontal-plane hip control; estimate."
+        },
+        {
+          "muscle": "adductors",
+          "from": null,
+          "to": 0.15,
+          "paper": "struminger2013",
+          "why": "Was 0.5. Minor stabiliser; estimate."
+        }
+      ],
+      "note": "Single-leg hops load each leg harder than two-leg jumps and drew the highest glute and hamstring activity in one comparison. Still a partial set.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:short-sprint-drill",
+      "applies_to": [
+        "Bench Sprint",
+        "Single-Cone Sprint Drill"
+      ],
+      "growth": {
+        "status": "analog",
+        "papers": [
+          "thurlow2025",
+          "blazevich2003"
+        ],
+        "measured": [],
+        "summary": "Repeated-sprint training added to rugby training gave only a small biceps femoris long-head thickness gain (0.12 cm); sprint/jump training grew proximal quadriceps in athletes. Neither isolates these drills."
+      },
+      "emg": {
+        "status": "none",
+        "papers": [],
+        "summary": "No EMG study of bench-tap sprints or cone sprint drills found."
+      },
+      "searches": [
+        "(sprint*[ti]) AND (electromyograph*[tiab] OR EMG[tiab]) AND (\"biceps femoris\"[tiab] OR hamstring*[tiab]) AND (gluteus[tiab] OR \"vastus\"[tiab])",
+        "(\"sprint training\"[tiab]) AND (hamstring*[tiab] OR quadriceps[tiab] OR psoas[tiab] OR \"gluteus\"[tiab]) AND (MRI[tiab] OR \"magnetic resonance\"[tiab] OR \"muscle volume\"[tiab] OR \"cross-sectional area\"[tiab] OR \"muscle thickness\"[tiab])",
+        "(\"A-skip\"[tiab] OR \"high-knee skip*\"[tiab] OR \"skipping drill*\"[tiab] OR \"running drills\"[tiab] OR \"sprint drills\"[tiab] OR \"wall drill\"[tiab]) AND (sprint*[tiab] OR running[tiab])"
+      ],
+      "credits": {
+        "hamstrings": 0.15,
+        "quadriceps": 0.15,
+        "glutes": 0.15,
+        "calves": 0.15
+      },
+      "changes": [
+        {
+          "muscle": "hamstrings",
+          "from": null,
+          "to": 0.15,
+          "paper": "thurlow2025",
+          "why": "Was 1.0 quadriceps (primary tag) / 0.5 others. Unloaded fast foot contacts; sprint training produced only small hamstring thickness gains (Thurlow), so each is a token credit."
+        },
+        {
+          "muscle": "quadriceps",
+          "from": null,
+          "to": 0.15,
+          "paper": "thurlow2025",
+          "why": "Was 1.0 quadriceps (primary tag) / 0.5 others. Unloaded fast foot contacts; sprint training produced only small hamstring thickness gains (Thurlow), so each is a token credit."
+        },
+        {
+          "muscle": "glutes",
+          "from": null,
+          "to": 0.15,
+          "paper": "thurlow2025",
+          "why": "Was 1.0 quadriceps (primary tag) / 0.5 others. Unloaded fast foot contacts; sprint training produced only small hamstring thickness gains (Thurlow), so each is a token credit."
+        },
+        {
+          "muscle": "calves",
+          "from": null,
+          "to": 0.15,
+          "paper": "thurlow2025",
+          "why": "Was 1.0 quadriceps (primary tag) / 0.5 others. Unloaded fast foot contacts; sprint training produced only small hamstring thickness gains (Thurlow), so each is a token credit."
+        }
+      ],
+      "note": "Fast-feet and short sprint drills train speed, not size. They count as a small fraction of a set for the legs.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:sprint-technique-drill",
+      "applies_to": [
+        "Linear 3-Part Start Technique",
+        "Linear Acceleration Wall Drill",
+        "Moving Claw Series",
+        "Carioca Quick Step",
+        "Single Leg Butt Kick",
+        "Fast Skipping"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No training study measured muscle size after sprint-technique drills, skips or carioca."
+      },
+      "emg": {
+        "status": "none",
+        "papers": [
+          "trowell2022"
+        ],
+        "summary": "No usable EMG found; a simulation study showed A-skips load the plantar flexors less than ordinary running (Trowell), i.e. below a growth-relevant intensity."
+      },
+      "searches": [
+        "(skipping[tiab] OR \"A-skip\"[tiab] OR \"sprint drill*\"[tiab] OR \"butt kick*\"[tiab] OR \"high knee*\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab]) AND (sprint*[tiab] OR hamstring*[tiab])",
+        "Europe PMC: (\"skipping\" OR \"A-skip\" OR \"sprint drills\" OR \"running drills\") AND (electromyography OR EMG) AND (hamstring OR \"biceps femoris\")",
+        "(\"carioca\"[tiab] OR \"lateral shuffle\"[tiab] OR \"side shuffle\"[tiab] OR \"crossover step\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])",
+        "(\"A-skip\"[tiab] OR \"high-knee skip*\"[tiab] OR \"skipping drill*\"[tiab] OR \"running drills\"[tiab] OR \"sprint drills\"[tiab] OR \"wall drill\"[tiab]) AND (sprint*[tiab] OR running[tiab])"
+      ],
+      "credits": {
+        "hamstrings": 0.1,
+        "calves": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "hamstrings",
+          "from": null,
+          "to": 0.1,
+          "paper": "trowell2022",
+          "why": "Was 1.0 (primary tag on start/wall/claw drills) or 0.5. Submaximal running-mechanics drills; token credit for the knee-flexion/hip-extension pattern."
+        },
+        {
+          "muscle": "calves",
+          "from": null,
+          "to": 0.1,
+          "paper": "trowell2022",
+          "why": "Was 0.5. Skips load the plantar flexors less than running (Trowell)."
+        },
+        {
+          "muscle": "quadriceps",
+          "from": null,
+          "to": 0,
+          "paper": "trowell2022",
+          "why": "Was 1.0 (primary on butt kicks/skipping) or 0.5; removed — submaximal running mechanics, not a quad stimulus."
+        },
+        {
+          "muscle": "adductors",
+          "from": null,
+          "to": 0,
+          "paper": null,
+          "why": "Was 1.0 primary on Carioca Quick Step; removed — no evidence a footwork drill loads the adductors meaningfully."
+        }
+      ],
+      "note": "Technique drills teach sprint mechanics and load the muscles less than running does. They count only a token amount for hamstrings and calves.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:arm-drill",
+      "applies_to": [
+        "Kneeling Arm Drill"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No study; an unloaded arm-swing rehearsal."
+      },
+      "emg": {
+        "status": "none",
+        "papers": [],
+        "summary": "No EMG study of the sprint arm-swing drill found."
+      },
+      "searches": [
+        "(\"arm swing\"[tiab] OR \"arm action\"[tiab]) AND sprint*[tiab] AND (electromyograph*[tiab] OR EMG[tiab] OR deltoid[tiab])"
+      ],
+      "credits": {},
+      "changes": [
+        {
+          "muscle": "front delt",
+          "from": null,
+          "to": 0,
+          "paper": null,
+          "why": "Was the shoulders primary tag (split across delt heads). Unloaded arm swing is not a hypertrophy set."
+        },
+        {
+          "muscle": "abdominals",
+          "from": null,
+          "to": 0,
+          "paper": null,
+          "why": "Was 0.5 secondary. Kneeling posture holding, no meaningful load."
+        }
+      ],
+      "note": "A coordination drill for sprint arm action with no load; it does not count toward any muscle's volume.",
+      "confidence": "medium"
+    }
+  ],
+  "unresolved": [
+    "Kubo 2007 (PMID 17909408) plantar-flexor volume gain (~5%) is read only via the Arntz 2022 full text; the Kubo abstract reports stiffness only.",
+    "Calves: Fouré 2011/2012 measured no plantar-flexor growth from jump training, Kubo 2007 ~5%. Credits kept at 0.2–0.3 rather than ≤0.15 because the growth evidence conflicts — owner may prefer 0.15.",
+    "Vissing 2008 matched time/effort, not sets; the ~0.5 per-set quad credit for jumps is inferred from typical contact volumes (Monti: 120–150 bounces/session) — no study gives a per-set ratio.",
+    "Abran 2025 (PMID 39058574) recorded calf EMG during A-skips, B-skips, bounding and heel flicks, but the abstract reports no EMG results and full text was not available.",
+    "Markovic & Mikulic 2010 (PMID 20836583, Sports Med) is the review Arntz cites for 'less hypertrophy than resistance training'; its abstract does not state that, so it is not cited.",
+    "Library name ambiguity: 'Double Leg Butt Kick' treated as a vertical jump (heels to glutes in the air); 'Single Leg Butt Kick' as a running heel-flick drill; 'Box Skip' as a bound. Struminger/Ebben full texts with per-exercise %MVIC were not open access."
+  ]
+}

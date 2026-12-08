@@ -1,0 +1,576 @@
+{
+  "format": "gymapp-program/1",
+  "name": "Example: 4-day upper/lower + optional gap day",
+  "description": "Upper A / Lower A / Upper B / Lower B lifting templates plus an optional off-calendar Gap Day, with a run-friendly weekly schedule (3 lifting days, 3 run days, Sunday off). Side delts and forearms are deliberately prioritized. Notes give progression rules, not weights: the app prefills untrained baselines from your logged body weight and progresses from your own history.",
+  "templates": [
+    {
+      "name": "Upper A",
+      "notes": "Horizontal push/pull + arms & forearms. Stop sets at 2-3 RIR: a session at 2+ RIR is what moves the reps (then the weight) up.",
+      "slots": [
+        {
+          "exercise_id": "Barbell_Bench_Press_-_Medium_Grip",
+          "exercise_name": "Barbell Bench Press - Medium Grip",
+          "sets": 4,
+          "rep_low": 6,
+          "rep_high": 10,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": 1,
+          "notes": "Touch chest, full range. Warm up UNLOGGED — all 4 logged sets at one weight. Range is 6-10: hold the weight while the reps climb (one per set each session at 2+ RIR), then add one increment once all four reach 10. Log one RIR for the exercise."
+        },
+        {
+          "exercise_id": "Bent_Over_Barbell_Row",
+          "exercise_name": "Bent Over Barbell Row",
+          "sets": 4,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 150,
+          "log_mode": "weight_reps",
+          "superset_group": 1,
+          "notes": "Pull to lower ribs; no body english. One weight for all 4 sets, climbing to 12/12/12/12 before the next step."
+        },
+        {
+          "exercise_id": "Side_Lateral_Raise",
+          "exercise_name": "Side Lateral Raise",
+          "sets": 4,
+          "rep_low": 12,
+          "rep_high": 20,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": null,
+          "notes": "Priority work, done fresh. Range is 12-20: one dumbbell on every set until all four reach 20, then the next pair. If the jump costs more than a few reps, go back down for a few more sessions. The lower days run the same weight, so the prefill carries over. Stop at 2 RIR, not 3."
+        },
+        {
+          "exercise_id": "Seated_Bent-Over_Rear_Delt_Raise",
+          "exercise_name": "Seated Bent-Over Rear Delt Raise",
+          "sets": 3,
+          "rep_low": 12,
+          "rep_high": 20,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": null,
+          "notes": "Sit on the bench end, chest toward your thighs, lead with the elbows, 1 s pause at the top. Shares its history with the Upper B slot. 20 on every set before the next dumbbell. Stop at 2 RIR, not 3."
+        },
+        {
+          "exercise_id": "Barbell_Curl",
+          "exercise_name": "Barbell Curl",
+          "sets": 3,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": 2,
+          "notes": "Full stretch at the bottom. Superset with triceps extensions to save time. One weight for all 3 sets; climb to 12/12/12 before adding."
+        },
+        {
+          "exercise_id": "Standing_Dumbbell_Triceps_Extension",
+          "exercise_name": "Standing Dumbbell Triceps Extension",
+          "sets": 3,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": 2,
+          "notes": "Overhead = long-head stretch. Antagonist superset with curls is fine. Hold the dumbbell until 12/12/12, then the next one."
+        },
+        {
+          "exercise_id": "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
+          "exercise_name": "Palms-Up Barbell Wrist Curl Over A Bench",
+          "sets": 3,
+          "rep_low": 10,
+          "rep_high": 15,
+          "rest_seconds": 60,
+          "log_mode": "weight_reps",
+          "superset_group": null,
+          "notes": "Let the bar roll to fingertips for full range. Hold the weight until all 3 sets reach 15."
+        },
+        {
+          "exercise_id": "Custom_Standing_Hip_Abduction",
+          "exercise_name": "Standing Hip Abduction",
+          "sets": 3,
+          "rep_low": 10,
+          "rep_high": 15,
+          "rest_seconds": 45,
+          "log_mode": "weight_reps",
+          "superset_group": 3,
+          "notes": "Pelvis stays level — the standing leg is working too. Paired with the lateral lunge; log it at body weight so it counts."
+        },
+        {
+          "exercise_id": "Custom_Dumbbell_Lateral_Lunge",
+          "exercise_name": "Dumbbell Lateral Lunge",
+          "sets": 3,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 75,
+          "log_mode": "weight_reps",
+          "superset_group": 3,
+          "notes": "Step wide and sit back into the hip; trailing leg stays straight. Climb to 12/12/12 before the next pair."
+        },
+        {
+          "exercise_id": "Farmers_Walk",
+          "exercise_name": "Farmer's Walk",
+          "sets": 3,
+          "rep_low": null,
+          "rep_high": null,
+          "rest_seconds": 120,
+          "log_mode": "weight_time",
+          "superset_group": null,
+          "notes": "Carry the same dumbbells for time: each session at 2+ RIR adds 5 s per carry (the weight only changes if you change it). Log one RIR for the exercise."
+        }
+      ]
+    },
+    {
+      "name": "Lower A",
+      "notes": "Squat focus. Optional easy treadmill run after.",
+      "slots": [
+        {
+          "exercise_id": "Barbell_Squat",
+          "exercise_name": "Barbell Squat",
+          "sets": 4,
+          "rep_low": 6,
+          "rep_high": 10,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": null,
+          "notes": "As deep as mobility allows. Warm up UNLOGGED — all 4 logged sets at the working weight. Range is 6-10: the reps climb one per set each session at 2+ RIR, one increment once every set reaches 10. Log one RIR for the exercise."
+        },
+        {
+          "exercise_id": "Romanian_Deadlift",
+          "exercise_name": "Romanian Deadlift",
+          "sets": 3,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 150,
+          "log_mode": "weight_reps",
+          "superset_group": null,
+          "notes": "Big hamstring stretch; bar close to legs. All 3 sets at one weight — hold it until every set reaches 12, then add weight."
+        },
+        {
+          "exercise_id": "Dumbbell_Lunges",
+          "exercise_name": "Dumbbell Lunges",
+          "sets": 3,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 120,
+          "log_mode": "weight_reps",
+          "superset_group": 1,
+          "notes": "Walking style; reps per leg, weight is PER HAND. Pick one pair and keep it for all 3 sets; climb to 12/leg before the next pair."
+        },
+        {
+          "exercise_id": "Standing_Dumbbell_Calf_Raise",
+          "exercise_name": "Standing Dumbbell Calf Raise",
+          "sets": 4,
+          "rep_low": 10,
+          "rep_high": 15,
+          "rest_seconds": 60,
+          "log_mode": "weight_reps",
+          "superset_group": 1,
+          "notes": "2 s pause at the bottom stretch. Hold the pair until all 4 sets reach 15 reps, then the next pair."
+        },
+        {
+          "exercise_id": "3_4_Sit-Up",
+          "exercise_name": "3/4 Sit-Up",
+          "sets": 3,
+          "rep_low": 10,
+          "rep_high": 15,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": 2,
+          "notes": "Once 15 is easy on all 3 sets, hug a plate and log it as the weight."
+        },
+        {
+          "exercise_id": "Side_Lateral_Raise",
+          "exercise_name": "Side Lateral Raise",
+          "sets": 4,
+          "rep_low": 12,
+          "rep_high": 20,
+          "rest_seconds": 60,
+          "log_mode": "weight_reps",
+          "superset_group": 2,
+          "notes": "Full side-delt slot, not a light bolt-on: 4 sets at the SAME weight as Upper A (history is shared, so each day sets up the next). One dumbbell on every set until all four reach 20, then the next pair. Stop at 2 RIR, not 3."
+        },
+        {
+          "exercise_id": "Custom_Side_Lying_Hip_Abduction",
+          "exercise_name": "Side-Lying Hip Abduction",
+          "sets": 3,
+          "rep_low": 10,
+          "rep_high": 15,
+          "rest_seconds": 45,
+          "log_mode": "weight_reps",
+          "superset_group": 3,
+          "notes": "Toes rotated slightly down so glute medius leads, not TFL."
+        },
+        {
+          "exercise_id": "Custom_Dumbbell_Cossack_Squat",
+          "exercise_name": "Dumbbell Cossack Squat",
+          "sets": 3,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": 3,
+          "notes": "Deep stretch on the straight leg’s inner thigh; heels down."
+        },
+        {
+          "exercise_id": "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
+          "exercise_name": "Palms-Up Barbell Wrist Curl Over A Bench",
+          "sets": 3,
+          "rep_low": 10,
+          "rep_high": 15,
+          "rest_seconds": 60,
+          "log_mode": "weight_reps",
+          "superset_group": 4,
+          "notes": "Second wrist-flexor day — Upper A has the other one and the history is shared. Let the bar roll to the fingertips for full range. Stop at 2 RIR and log it so the reps climb; 15 on all 3 sets before adding weight. Superset with the palms-down curls."
+        },
+        {
+          "exercise_id": "Palms-Down_Wrist_Curl_Over_A_Bench",
+          "exercise_name": "Palms-Down Wrist Curl Over A Bench",
+          "sets": 3,
+          "rep_low": 10,
+          "rep_high": 15,
+          "rest_seconds": 60,
+          "log_mode": "weight_reps",
+          "superset_group": 4,
+          "notes": "Second wrist-extensor day — Upper B has the other one and the history is shared. Extensors are small: keep it strict, 15 on all 3 sets before adding weight. Stop at 2 RIR and log it. Elbow sore on the inside or outside? Drop this pair to 2 sets for a week."
+        }
+      ]
+    },
+    {
+      "name": "Upper B",
+      "notes": "Vertical push/pull + arms & forearms. Stop sets at 2-3 RIR: a session at 2+ RIR is what moves the reps (then the weight) up. Short on time? Cut a set of reverse curls or wrist curls — never the shoulder work.",
+      "slots": [
+        {
+          "exercise_id": "Standing_Military_Press",
+          "exercise_name": "Standing Military Press",
+          "sets": 4,
+          "rep_low": 6,
+          "rep_high": 10,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": 1,
+          "notes": "Ramp in warm-ups — all 4 LOGGED sets at the working weight. Hold it until it's 10/10/10/10."
+        },
+        {
+          "exercise_id": "Band_Assisted_Pull-Up",
+          "exercise_name": "Band Assisted Pull-Up",
+          "sets": 4,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 150,
+          "log_mode": "weight_reps",
+          "superset_group": 1,
+          "notes": ""
+        },
+        {
+          "exercise_id": "Chin-Up",
+          "exercise_name": "Chin-Up",
+          "sets": 3,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 150,
+          "log_mode": "weight_reps",
+          "superset_group": null,
+          "notes": "Second vertical pull (biceps, mid-back, grip). Can't do 3 clean? Do NEGATIVES — jump to the top, 3-5 s lower — and log those as reps. Log added weight only once you clear 12."
+        },
+        {
+          "exercise_id": "One-Arm_Incline_Lateral_Raise",
+          "exercise_name": "One-Arm Incline Lateral Raise",
+          "sets": 4,
+          "rep_low": 12,
+          "rep_high": 20,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": null,
+          "notes": "Lie sideways on the incline bench — loads the stretch position. Reps per arm. Stalled for three sessions? Stop at 2 RIR, not 3, and log the RIR — the reps only move when you do. 20 on every set before the next dumbbell."
+        },
+        {
+          "exercise_id": "Incline_Dumbbell_Press",
+          "exercise_name": "Incline Dumbbell Press",
+          "sets": 3,
+          "rep_low": 6,
+          "rep_high": 10,
+          "rest_seconds": 120,
+          "log_mode": "weight_reps",
+          "superset_group": null,
+          "notes": "4th hard movement of the day, so the shoulders are already tired. Hold the weight and stop at 8 clean reps rather than grinding to failure."
+        },
+        {
+          "exercise_id": "Hammer_Curls",
+          "exercise_name": "Hammer Curls",
+          "sets": 3,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": 2,
+          "notes": "Neutral grip is your strongest curl position. It works the brachioradialis no harder than a palms-up curl (Coratella 2023), but every curl grows it. Skip feel-out sets; start at the working weight."
+        },
+        {
+          "exercise_id": "Seated_Bent-Over_Rear_Delt_Raise",
+          "exercise_name": "Seated Bent-Over Rear Delt Raise",
+          "sets": 4,
+          "rep_low": 12,
+          "rep_high": 20,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": 2,
+          "notes": "Second rear-delt day — Upper A has 3 sets of this same raise and the history is shared. Stalled? Stop at 2 RIR, not 3, and log the RIR so the reps climb. 20 on every set before the next dumbbell. Superset with the curls to keep it tight."
+        },
+        {
+          "exercise_id": "Custom_Dead_Hang",
+          "exercise_name": "Dead Hang",
+          "sets": 2,
+          "rep_low": null,
+          "rep_high": null,
+          "rest_seconds": 90,
+          "log_mode": "weight_time",
+          "superset_group": null,
+          "notes": "Hang for time and stop with a little left (2+ RIR) — each such session adds 5 s. Done before the forearm curls so a tired grip doesn't cut it short."
+        },
+        {
+          "exercise_id": "Reverse_Barbell_Curl",
+          "exercise_name": "Reverse Barbell Curl",
+          "sets": 3,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": 3,
+          "notes": "Slow eccentric. Push to 12 reps on every set, then add weight. Superset with the triceps extensions."
+        },
+        {
+          "exercise_id": "Standing_Dumbbell_Triceps_Extension",
+          "exercise_name": "Standing Dumbbell Triceps Extension",
+          "sets": 3,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": 3,
+          "notes": "Second triceps day (Upper A is the first; history is shared). Overhead = long-head stretch, the position that grows the triceps most. Antagonist superset with the reverse curls."
+        },
+        {
+          "exercise_id": "Palms-Down_Wrist_Curl_Over_A_Bench",
+          "exercise_name": "Palms-Down Wrist Curl Over A Bench",
+          "sets": 3,
+          "rep_low": 10,
+          "rep_high": 15,
+          "rest_seconds": 60,
+          "log_mode": "weight_reps",
+          "superset_group": null,
+          "notes": "Wrist extensors - balances the flexor work. Range is 10-15: extensors are small, so start light."
+        }
+      ]
+    },
+    {
+      "name": "Lower B",
+      "notes": "Hinge + single-leg.",
+      "slots": [
+        {
+          "exercise_id": "Barbell_Deadlift",
+          "exercise_name": "Barbell Deadlift",
+          "sets": 3,
+          "rep_low": 6,
+          "rep_high": 10,
+          "rest_seconds": 210,
+          "log_mode": "weight_reps",
+          "superset_group": null,
+          "notes": "Crushing grip, no straps = free forearm work."
+        },
+        {
+          "exercise_id": "Split_Squat_with_Dumbbells",
+          "exercise_name": "Split Squat with Dumbbells",
+          "sets": 3,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 120,
+          "log_mode": "weight_reps",
+          "superset_group": null,
+          "notes": "Rear foot on bench (Bulgarian). Deep. Reps per leg."
+        },
+        {
+          "exercise_id": "Barbell_Hip_Thrust",
+          "exercise_name": "Barbell Hip Thrust",
+          "sets": 3,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 120,
+          "log_mode": "weight_reps",
+          "superset_group": 1,
+          "notes": "Shoulders on bench; full lockout squeeze."
+        },
+        {
+          "exercise_id": "Standing_Dumbbell_Calf_Raise",
+          "exercise_name": "Standing Dumbbell Calf Raise",
+          "sets": 4,
+          "rep_low": 10,
+          "rep_high": 15,
+          "rest_seconds": 60,
+          "log_mode": "weight_reps",
+          "superset_group": 1,
+          "notes": ""
+        },
+        {
+          "exercise_id": "Side_Lateral_Raise",
+          "exercise_name": "Side Lateral Raise",
+          "sets": 4,
+          "rep_low": 12,
+          "rep_high": 20,
+          "rest_seconds": 60,
+          "log_mode": "weight_reps",
+          "superset_group": null,
+          "notes": "Same slot as Lower A, so the lower-day delt work survives whichever lower day runs: 4 sets at the Upper A weight. One dumbbell on every set until all four reach 20, then the next pair. Stop at 2 RIR, not 3."
+        },
+        {
+          "exercise_id": "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
+          "exercise_name": "Palms-Up Barbell Wrist Curl Over A Bench",
+          "sets": 3,
+          "rep_low": 10,
+          "rep_high": 15,
+          "rest_seconds": 60,
+          "log_mode": "weight_reps",
+          "superset_group": 2,
+          "notes": "Second wrist-flexor day — Upper A has the other one and the history is shared. Let the bar roll to the fingertips for full range. Stop at 2 RIR and log it so the reps climb; 15 on all 3 sets before adding weight. Superset with the palms-down curls."
+        },
+        {
+          "exercise_id": "Palms-Down_Wrist_Curl_Over_A_Bench",
+          "exercise_name": "Palms-Down Wrist Curl Over A Bench",
+          "sets": 3,
+          "rep_low": 10,
+          "rep_high": 15,
+          "rest_seconds": 60,
+          "log_mode": "weight_reps",
+          "superset_group": 2,
+          "notes": "Second wrist-extensor day — Upper B has the other one and the history is shared. Extensors are small: keep it strict, 15 on all 3 sets before adding weight. Stop at 2 RIR and log it. Elbow sore on the inside or outside? Drop this pair to 2 sets for a week."
+        }
+      ]
+    },
+    {
+      "name": "Gap Day",
+      "notes": "Optional 5th day — not on the calendar; start it from Today when you want it. Fills what the four main days leave under band: chest, hamstrings, calves, abs, triceps, abductors. No lateral raises or forearm work on purpose — this is the day the shoulders, wrists and elbows get off. Stop sets at 2-3 RIR and log one RIR per exercise.",
+      "slots": [
+        {
+          "exercise_id": "Dumbbell_Bench_Press",
+          "exercise_name": "Dumbbell Bench Press",
+          "sets": 4,
+          "rep_low": 6,
+          "rep_high": 10,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": 1,
+          "notes": "Second chest day. Full stretch at the bottom, dumbbells travel slightly in at the top. No history yet, so the first prefill is the untrained baseline — pick the pair that leaves 2-3 RIR at 8 and the app takes it from there. One weight for all 4 sets; +1 rep a session at 2+ RIR, next pair once all four reach 10. Superset with the rows."
+        },
+        {
+          "exercise_id": "One-Arm_Dumbbell_Row",
+          "exercise_name": "One-Arm Dumbbell Row",
+          "sets": 3,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 120,
+          "log_mode": "weight_reps",
+          "superset_group": 1,
+          "notes": "Hand and knee on the bench, pull the elbow to the hip, full stretch at the bottom, no torso twist. Reps per arm. First session: pick the dumbbell that leaves 2-3 RIR at 10. Climb to 12/12/12 before the next dumbbell."
+        },
+        {
+          "exercise_id": "Natural_Glute_Ham_Raise",
+          "exercise_name": "Natural Glute Ham Raise",
+          "sets": 4,
+          "rep_low": 3,
+          "rep_high": 8,
+          "rest_seconds": 120,
+          "log_mode": "weight_reps",
+          "superset_group": 2,
+          "notes": "Nordic curl — the only knee-flexion hamstring work in the program. Kneel on a pad with your heels hooked under a loaded barbell (or a bench), hips straight, and lower as slowly as you can; catch yourself with your hands and push back up. Only the lowering counts. First two weeks: 2 sets of 3-5 and stop there — these make you very sore — then build to 4 sets. Body weight, so a session at 2+ RIR adds a rep. Keep this at least two days away from the long run. Superset with the calf raises."
+        },
+        {
+          "exercise_id": "Standing_Dumbbell_Calf_Raise",
+          "exercise_name": "Standing Dumbbell Calf Raise",
+          "sets": 4,
+          "rep_low": 10,
+          "rep_high": 15,
+          "rest_seconds": 60,
+          "log_mode": "weight_reps",
+          "superset_group": 2,
+          "notes": "Third calf day — same exercise as the lower days, so the weight and history carry over. 2 s pause in the bottom stretch, full lockout at the top."
+        },
+        {
+          "exercise_id": "EZ-Bar_Skullcrusher",
+          "exercise_name": "EZ-Bar Skullcrusher",
+          "sets": 3,
+          "rep_low": 8,
+          "rep_high": 12,
+          "rest_seconds": 90,
+          "log_mode": "weight_reps",
+          "superset_group": 3,
+          "notes": "Lying extension — the other two triceps days are both overhead, so this is the different angle. Upper arms tipped slightly back toward your head and kept still; lower the bar to the forehead or just behind it. Weight includes the 20 lb bar. Climb to 12/12/12 before adding. Elbows complaining? Lower it behind the head instead. Superset with the rollouts."
+        },
+        {
+          "exercise_id": "Barbell_Ab_Rollout_-_On_Knees",
+          "exercise_name": "Barbell Ab Rollout - On Knees",
+          "sets": 4,
+          "rep_low": 10,
+          "rep_high": 15,
+          "rest_seconds": 60,
+          "log_mode": "weight_reps",
+          "superset_group": 3,
+          "notes": "Bar with a small round plate on each side as the roller. Knees on a pad, ribs down, roll out only as far as you can without the lower back sagging, then pull back with the abs. The logged weight is just the roller — leave it where it is and ignore a suggested weight jump: when all 4 sets reach 15, roll further out or slow the lowering instead."
+        },
+        {
+          "exercise_id": "Custom_Side_Lying_Hip_Abduction",
+          "exercise_name": "Side-Lying Hip Abduction",
+          "sets": 3,
+          "rep_low": 10,
+          "rep_high": 15,
+          "rest_seconds": 45,
+          "log_mode": "weight_reps",
+          "superset_group": null,
+          "notes": "Second abductor day; history is shared with Lower A. Toes turned slightly down, pelvis stacked, stop just short of resting the leg between reps. Reps per side."
+        }
+      ]
+    }
+  ],
+  "schedule": [
+    {
+      "day_of_week": 0,
+      "kind": "rest",
+      "template": null,
+      "note": "Full rest day. Sunday is never a running day at any point in the plan."
+    },
+    {
+      "day_of_week": 1,
+      "kind": "run",
+      "template": null,
+      "note": "Run plan — easy run."
+    },
+    {
+      "day_of_week": 2,
+      "kind": "lift",
+      "template": "Lower A",
+      "note": "Lower day. Lower B can replace Lower A any week."
+    },
+    {
+      "day_of_week": 3,
+      "kind": "run",
+      "template": null,
+      "note": "Run plan — quality run (tempo or intervals)."
+    },
+    {
+      "day_of_week": 4,
+      "kind": "lift",
+      "template": "Upper A",
+      "note": ""
+    },
+    {
+      "day_of_week": 5,
+      "kind": "lift",
+      "template": "Upper B",
+      "note": ""
+    },
+    {
+      "day_of_week": 6,
+      "kind": "run",
+      "template": null,
+      "note": "Run plan — long run."
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "group": "triceps-biceps",
+  "papers": {
+    "kobayashi2026": {
+      "pmid": "42829982",
+      "doi": "10.1080/02640414.2026.2741751",
+      "kind": "growth",
+      "finding": "MRI, 12 weeks, one arm incline curls vs the other preacher curls: biceps grew more with incline (+22.1% vs +18.9%), brachialis (+17.1% vs +21.1%) and brachioradialis (+13.5% vs +17.6%) more with preacher, and total elbow flexor growth did not differ (+17.6% vs +19.2%).",
+      "quote": "BB hypertrophy was greater after incline than preacher training (+22.1% vs. +18.9%, Hedges' g = 0.33), whereas BRC (+17.1% vs. +21.1%, g = 0.50) and BRR (+13.5% vs. +17.6%, g = 0.47) hypertrophy was greater after preacher training (P ≤ 0.046; incline vs. preacher). Total elbow flexor hypertrophy did not differ (+17.6% vs. +19.2%, g = 0.22, P = 0.134).",
+      "source_read": "abstract"
+    },
+    "nunes2020": {
+      "pmid": "32823490",
+      "doi": "10.3390/ijerph17165859",
+      "kind": "growth",
+      "finding": "10 weeks of cable vs barbell preacher curls (torque emphasis at short vs long muscle length) grew biceps thickness alike, 7% vs 8%.",
+      "quote": "biceps brachii thickness (CAB: 7%; BAR = 8%; p = 0.346). In conclusion, gains in muscular strength were greater for BAR only at longer muscle length, whereas hypertrophy was similar regardless of whether torque emphasis was carried out in the final (CAB) or initial (BAR) degrees of the range of motion of the preacher curl",
+      "source_read": "abstract"
+    },
+    "attarieh2025": {
+      "pmid": "40082069",
+      "doi": "10.1002/ejsc.12279",
+      "kind": "growth",
+      "finding": "Within-subject, 10 weeks: cable preacher curls (shoulder flexed) and Bayesian cable curls (shoulder extended) grew biceps (6-9%) and brachialis (8-10%) thickness with no significant difference.",
+      "quote": "Both conditions showed significant increases in muscle thickness (p < 0.05) with no significant differences between them (p > 0.05) across the biceps brachii proximal, mid, and distal regions (relative change [Hedges' g effect size]; PREA: 6%[0.51], 7%[0.49], 7%[0.53]; BAYE: 9%[0.73], 9%[0.62], 9%[0.62]) and brachialis (PREA: 10%[0.72]; BAYE: 8%[0.65]).",
+      "source_read": "abstract"
+    },
+    "larsen2026": {
+      "pmid": "41988507",
+      "doi": "10.3389/fphys.2026.1750722",
+      "kind": "growth",
+      "finding": "Within-participant, 10 weeks of cable curls with the shoulder neutral vs maximally extended: both grew elbow flexor thickness about 7%-9%, with no meaningful difference.",
+      "quote": "Both conditions produced increases in muscle thickness of approximately 7%-9%. Posterior distributions of the ATE were centered close to zero",
+      "source_read": "abstract"
+    },
+    "zabaletakorta2023": {
+      "pmid": "37559762",
+      "doi": "10.5114/jhk/163561",
+      "kind": "growth",
+      "finding": "Recreationally trained women, 9 weeks: preacher curls grew the distal (70%) biceps site; incline curls grew no region significantly, but group differences were not significant.",
+      "quote": "No region of the INC group grew when comparing pre- to post-intervention. The 70% region of the PREA group grew significantly (muscle thickness increased from 2.7 ± 0.43 cm to 2.94 ± 0.44 cm). We found no growth differences between regions when analysing per group (p = 0.274), region (p = 0.571) or group*region (p = 0.367).",
+      "source_read": "abstract"
+    },
+    "coratella2023": {
+      "pmid": "36976950",
+      "doi": "10.3390/sports11030064",
+      "kind": "emg",
+      "finding": "In competitive bodybuilders, the supinated curl drew more biceps excitation than pronated (+19%) or neutral (+12%) grips, and also slightly more brachioradialis; the anterior deltoid worked more with pronated/neutral grips.",
+      "quote": "During the ascending phase, (i) biceps brachii excitation was greater with the supinated compared to the pronated [+19(7)%, ES: 2.60] and neutral handgrip [+12(9)%, ES: 1.24], (ii) the brachioradialis showed greater excitation with the supinated compared to the pronated [+5(4)%, ES: 1.01] and neutral handgrip [+6(5)%, ES: 1.10], (iii) the anterior deltoid excitation was greater with the pronated and neutral handgrip compared to the supinated condition",
+      "source_read": "abstract"
+    },
+    "croskery2026": {
+      "pmid": "42874306",
+      "doi": "10.1016/j.jelekin.2026.103220",
+      "kind": "emg",
+      "finding": "Across four curl variants, biceps EMG ranked concentration curl first, dumbbell and incline curls tied, and hammer curl lowest, stably across sessions.",
+      "quote": "Concentration produced significantly greater amplitudes than hammer, while isometric normalization was more reliable. Kendall's W showed a stable rank order across sessions (W = 0.90, permutation p = 0.0013), with hammer lowest, dumbbell/incline tied, and concentration first.",
+      "source_read": "abstract"
+    },
+    "kholinne2018": {
+      "pmid": "29503079",
+      "doi": "10.1016/j.aott.2018.02.005",
+      "kind": "emg",
+      "finding": "Surface EMG plus musculoskeletal modelling of elbow extension at five shoulder elevation angles: the three triceps heads work differently by arm position; the long head contributes more as the shoulder elevates, the medial head dominates at 90° and above.",
+      "quote": "Each head of the triceps brachii has a different pattern of force and activity during different shoulder elevations. The long head contributes to elbow extension more at shoulder elevation and the medial head takes over at 90° and above of shoulder elevation.",
+      "source_read": "abstract"
+    },
+    "davidson2010": {
+      "pmid": "20740626",
+      "doi": "10.1002/mus.21717",
+      "kind": "emg",
+      "finding": "Fine-wire EMG of all three triceps heads: in a fatiguing elbow-extension hold, long-head activity was greater with the shoulder flexed to 90° than at 0°, while the other heads did not change with shoulder angle.",
+      "quote": "EMG activity of the long head during the final 10% of the fatiguing contraction was significantly greater at 90° versus 0° with no effect of shoulder angle on any other muscle portions.",
+      "source_read": "abstract"
+    },
+    "serbest2026": {
+      "pmid": "41222890",
+      "doi": "10.1007/s13246-025-01672-5",
+      "kind": "emg",
+      "finding": "Triceps EMG during rest-pause dumbbell kickbacks in 14 women did not rise linearly with dumbbell weight; it does not compare the kickback with other triceps exercises.",
+      "quote": "Results revealed no linear correlation between increasing exercise force and muscle contraction intensity.",
+      "source_read": "abstract"
+    },
+    "mckenzie2022": {
+      "pmid": "36293792",
+      "doi": "10.3390/ijerph192013211",
+      "kind": "emg",
+      "finding": "Bench dips are triceps-dominant with relatively low pectoral and anterior-deltoid activity; bar dips raised pec, anterior delt and triceps activity, and ring dips raised the pec further (peak triceps 0.83, 1.04, 1.05 mV for bench, bar, ring).",
+      "quote": "The bench dip predominantly targets the triceps brachii but requires greater shoulder extension range. The mean peak triceps brachii activation was 0.83 ± 0.34 mV on the bench, 1.04 ± 0.27 mV on the bar, and 1.05 ± 0.40 mV on the ring. [...] Six muscles (PM, AD, TB, UT, SA, and LD) exhibited significantly greater peak activation on the bar dip compared to the bench dip [...] Only three muscles displayed significantly different peak activations between the bar and ring dips (PM, LD and BB), all exhibiting their greatest activation during the ring dip [...] the bench does target the TB relatively well when considering the reduced resistance through the upper limb, the overall movement complexity, and the relatively low activation of other prime movers (PM and AD).",
+      "source_read": "fulltext"
+    },
+    "saeterbakken2017": {
+      "pmid": "28713459",
+      "doi": "10.1515/hukin-2017-0047",
+      "kind": "emg",
+      "finding": "In competitive bench pressers at 6RM, narrow, medium and wide grips did not differ in pectoralis, deltoid or triceps activation; only biceps was lower with a narrow grip, and 6RM loads were 5.8-11.1% higher with medium/wide grips.",
+      "quote": "Comparing the three grip widths, non-significant differences in activations were observed, with the exception of 25.9-30.5% lower EMG activity in the biceps brachii using a narrow grip, compared to the medium and wide grip conditions. The 6-RM loads were 5.8-11.1% greater using a medium and wide grip compared to narrow grip width",
+      "source_read": "abstract"
+    },
+    "saeterbakken2021": {
+      "pmid": "34198674",
+      "doi": "10.3390/ijerph18126444",
+      "kind": "emg",
+      "finding": "At 6RM, a wide grip gave lower triceps activation than medium or narrow grips, a medium grip gave more anterior-deltoid activity than narrow, and other muscles (incl. pectoralis) were similar across widths.",
+      "quote": "Biceps brachii activity increased with increasing grip width, whereas wide grip displayed lower triceps brachii activation than medium and narrow. In the anterior deltoid, greater activity was observed using a medium compared to narrow grip. Similar muscle activities were observed between the grip widths for the other muscles.",
+      "source_read": "abstract"
+    },
+    "tanimoto2023": {
+      "pmid": "37624134",
+      "doi": "10.3390/sports11080154",
+      "kind": "emg",
+      "finding": "At 10RM, the pectoralis-to-triceps EMG ratio was almost unchanged between a narrow (40 cm) and wide (81 cm) bench grip in trained and untrained men.",
+      "quote": "The EMG contribution ratio PM/TB shows no significant differences between narrow and wide grip in all evaluated conditions except in non-trained subjects' muscle fatigue eccentric phase. [...] the EMG PM/TB was almost unchanged by hand width.",
+      "source_read": "abstract"
+    },
+    "larsen2021": {
+      "pmid": "33554113",
+      "doi": "10.3389/fspor.2020.637066",
+      "kind": "emg",
+      "finding": "At 1RM bench press, triceps (medial) activity around the sticking region was greater with medium and narrow grips than with a wide grip.",
+      "quote": "triceps medialis muscle activity was greater for the medium and narrow grip widths than the wide grip width.",
+      "source_read": "abstract"
+    },
+    "cogley2005": {
+      "pmid": "16095413",
+      "doi": "10.1519/15094.1",
+      "kind": "emg",
+      "finding": "Narrow-base push-ups produced more pectoralis major and triceps EMG than wide-base push-ups.",
+      "quote": "The EMG activity was greater in both muscle groups during push-ups performed from the narrow base hand position compared with the wide base position (p < 0.05).",
+      "source_read": "abstract"
+    },
+    "intziegianni2026": {
+      "pmid": "41892990",
+      "doi": "10.3390/muscles5010018",
+      "kind": "emg",
+      "finding": "Diamond push-ups gave the highest relative activation of both pectoralis major and triceps, with triceps above pectoralis, compared with standard and wide push-ups.",
+      "quote": "TB demonstrated statistically significantly higher RMS (mV) and normalized RMS (%) than PM (p < 0.05), in diamond, followed by standard and wide push-ups. [...] Diamond push-ups elicited the highest relative activation for both the PM and TB.",
+      "source_read": "abstract"
+    }
+  },
+  "movements": [
+    {
+      "profile": "overhead-triceps",
+      "growth": {
+        "status": "direct",
+        "papers": ["maeo2023"],
+        "measured": ["triceps"],
+        "summary": "Maeo 2023 (MRI, 12 wk, cable overhead vs neutral-arm extensions): whole triceps +19.9% vs +13.9%, long head +28.5% vs +19.6%, lateral+medial +14.6% vs +10.5% — overhead is the best-evidenced triceps isolation."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": ["davidson2010", "kholinne2018"],
+        "summary": "Fine-wire EMG: long-head activity rises with the shoulder flexed to 90° while the other heads are unchanged (Davidson 2010); surface EMG + modelling shows the long head contributes more as the shoulder elevates (Kholinne 2018). Both are elbow-extension tasks at overhead-like shoulder angles, not a free-weight set."
+      },
+      "searches": [
+        "(triceps[tiab]) AND (electromyograph*[tiab] OR EMG[tiab]) AND (extension[tiab] OR pushdown[tiab] OR kickback[tiab] OR overhead[tiab])",
+        "(\"elbow extension\"[tiab] OR \"elbow extensors\"[tiab]) AND (\"shoulder flexion\"[tiab] OR \"shoulder position\"[tiab] OR \"arm position\"[tiab] OR \"shoulder angle\"[tiab] OR \"shoulder elevation\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab]) AND (\"long head\"[tiab])",
+        "(triceps[tiab]) AND (nonuniform[tiab] OR regional[tiab] OR \"fascicle length\"[tiab] OR \"long head\"[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"cross-sectional\"[tiab] OR thickness[tiab])"
+      ],
+      "credits": { "triceps": 1 },
+      "changes": [],
+      "note": "Overhead extensions grew the triceps about 1.4x as much as the same work with the arm at your side (Maeo 2023), most of all the long head; EMG agrees the long head works harder with the arm raised.",
+      "confidence": "high"
+    },
+    {
+      "profile": "triceps-extension",
+      "growth": {
+        "status": "direct",
+        "papers": ["brandao2020", "maeo2023"],
+        "measured": ["triceps"],
+        "summary": "Brandão 2020: lying barbell triceps press alone grew triceps CSA and grew the long head more than bench pressing did (direct). Maeo 2023's neutral-arm cable extension (analog, arm at side) grew the triceps 0.7x as much as overhead; lying extensions sit between those shoulder angles."
+      },
+      "emg": {
+        "status": "analog",
+        "papers": ["kholinne2018", "davidson2010"],
+        "summary": "No EMG study of skull crushers / lying extensions found; shoulder-angle EMG of elbow extension (90° flexion ≈ lying position) shows the long head more active at 90° than at the side."
+      },
+      "searches": [
+        "(triceps[tiab]) AND (kickback[tiab] OR \"push-down\"[tiab] OR pushdown[tiab] OR \"skull crusher\"[tiab] OR \"lying triceps\"[tiab] OR \"French press\"[tiab] OR \"overhead extension\"[tiab] OR \"overhead triceps\"[tiab])",
+        "Europe PMC: \"triceps\" AND (\"kickback\" OR \"pushdown\" OR \"push-down\" OR \"French press\" OR \"overhead extension\") AND (electromyography OR EMG)"
+      ],
+      "credits": { "triceps": 0.9 },
+      "changes": [],
+      "note": "Lying extensions alone grew the triceps, including the long head that bench pressing missed (Brandão 2020). A full triceps set, a touch below overhead work, which grew it most (Maeo 2023).",
+      "confidence": "high"
+    },
+    {
+      "profile": "kickback",
+      "growth": {
+        "status": "analog",
+        "papers": ["maeo2023"],
+        "measured": [],
+        "summary": "No kickback training study found. Analog: Maeo 2023's neutral-arm cable extension grew the whole triceps +13.9% vs +19.9% overhead (~0.7x); the kickback holds the shoulder extended, shortening the long head even further, so it should sit at or below that."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": ["serbest2026"],
+        "summary": "Only one peer-reviewed EMG study of the kickback itself (Serbest 2026): triceps activity did not rise linearly with dumbbell weight. No normalized comparison with other triceps exercises was found (the often-cited ACE comparison is not peer-reviewed)."
+      },
+      "searches": [
+        "(triceps[tiab]) AND (kickback[tiab] OR \"push-down\"[tiab] OR pushdown[tiab] OR \"skull crusher\"[tiab] OR \"lying triceps\"[tiab] OR \"French press\"[tiab] OR \"overhead extension\"[tiab] OR \"overhead triceps\"[tiab])",
+        "(triceps[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab]) AND (extension[tiab] OR pushdown[tiab] OR kickback[tiab]) AND (training[tiab])",
+        "Europe PMC: \"triceps\" AND (\"kickback\" OR \"pushdown\" OR \"push-down\" OR \"French press\" OR \"overhead extension\") AND (electromyography OR EMG)"
+      ],
+      "credits": { "triceps": 0.8, "rear delt": 0.1 },
+      "changes": [],
+      "note": "No kickback training study exists. Arm-at-side extensions grew the triceps about 0.7x as much as overhead work (Maeo 2023), and the kickback shortens the long head further — a discounted triceps set.",
+      "confidence": "low"
+    },
+    {
+      "profile": "close-grip-press",
+      "growth": {
+        "status": "analog",
+        "papers": ["ogasawara2013", "brandao2020"],
+        "measured": [],
+        "summary": "No close-grip bench or close push-up training study measured muscle size. Analog: regular bench press grew the pecs and (mainly lateral-head) triceps; Brandão 2020 found whole-triceps growth from bench alone not significant."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": ["saeterbakken2017", "saeterbakken2021", "tanimoto2023", "larsen2021", "cogley2005", "intziegianni2026"],
+        "summary": "Grip width barely changes pec activity (Saeterbakken 2017/2021; Tanimoto 2023: PM/TB ratio almost unchanged); triceps activity is lower only with a WIDE grip — narrow ≈ medium (Saeterbakken 2017/2021, Larsen 2021). Front delt slightly lower narrow vs medium (Saeterbakken 2021). Narrow/diamond push-ups raise both pec and triceps vs wide (Cogley 2005, Intziegianni 2026)."
+      },
+      "searches": [
+        "(\"bench press\"[tiab]) AND (\"grip width\"[tiab] OR \"close grip\"[tiab] OR \"close-grip\"[tiab] OR \"narrow grip\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR hypertrophy[tiab] OR thickness[tiab])",
+        "(\"close-grip\"[tiab] OR \"close grip\"[tiab] OR \"narrow grip\"[tiab] OR \"parallel bar dip\"[tiab] OR \"bar dip\"[tiab] OR \"dips\"[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR \"muscle volume\"[tiab])"
+      ],
+      "credits": { "chest": 0.85, "triceps": 0.6, "front delt": 0.45, "side delt": 0.05 },
+      "changes": [
+        { "muscle": "chest", "from": 0.7, "to": 0.85, "paper": "tanimoto2023", "why": "Pec EMG and the pec/triceps ratio are essentially unchanged by grip width (also Saeterbakken 2017, 2021); kept a little under the bench's 1.0 because narrow-grip loads are 5.8-11.1% lower." },
+        { "muscle": "triceps", "from": 0.85, "to": 0.6, "paper": "saeterbakken2017", "why": "Triceps EMG did not differ between narrow and medium grips (only a wide grip lowered it), and bench-only training barely grew the whole triceps (Brandão 2020, bench credit 0.4) — a modest nudge above the bench, not near a direct set." }
+      ],
+      "note": "Narrowing the grip barely changes chest or triceps activity versus a normal bench — only a wide grip lowers triceps (Saeterbakken 2017/2021). Treat it as a bench press with a little extra triceps.",
+      "confidence": "low"
+    },
+    {
+      "profile": "triceps-dip",
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No training study of bench or bar dips with triceps or pec size measured was found."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": ["mckenzie2022"],
+        "summary": "Bench dips: triceps-dominant with relatively low pec and anterior-delt activity, but lower peak triceps (0.83 mV) than bar dips (1.04 mV); values are not %MVIC-normalized."
+      },
+      "searches": [
+        "(dip[tiab] OR dips[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional\"[tiab]) AND (triceps[tiab] OR pectoralis[tiab])",
+        "(\"close-grip\"[tiab] OR \"close grip\"[tiab] OR \"narrow grip\"[tiab] OR \"parallel bar dip\"[tiab] OR \"bar dip\"[tiab] OR \"dips\"[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR \"muscle volume\"[tiab])"
+      ],
+      "credits": { "triceps": 1, "front delt": 0.35, "chest": 0.3 },
+      "changes": [],
+      "note": "Bench dips are triceps-dominant with little chest or front-delt work (McKenzie 2022 EMG); bar dips work everything harder. No training study has measured growth from dips.",
+      "confidence": "low"
+    },
+    {
+      "profile": "chest-dip",
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No training study of bar or ring dips with pec or triceps size measured was found."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": ["mckenzie2022"],
+        "summary": "Bar dips raised pec, anterior-delt and triceps activity over bench dips; ring dips matched bar dips and further raised pec (plus lat and biceps) activity. Raw mV, not normalized, so it ranks variants rather than muscles."
+      },
+      "searches": [
+        "(dip[tiab] OR dips[tiab]) AND (training[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional\"[tiab]) AND (triceps[tiab] OR pectoralis[tiab])",
+        "(\"triceps brachii\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab]) AND (\"resistance exercise\"[tiab] OR \"strength exercise\"[tiab] OR \"elbow extension exercise\"[tiab] OR \"triceps extension\"[tiab] OR pushdown[tiab] OR \"push-down\"[tiab] OR \"close-grip\"[tiab] OR dip[tiab] OR dips[tiab])"
+      ],
+      "credits": { "chest": 0.9, "triceps": 0.8, "front delt": 0.45 },
+      "changes": [],
+      "note": "Bar and ring dips load the chest, front delts and triceps more than bench dips; rings add the most chest (McKenzie 2022 EMG). No growth study yet, so these numbers are estimates.",
+      "confidence": "low"
+    },
+    {
+      "profile": "curl",
+      "growth": {
+        "status": "direct",
+        "papers": ["mannarino2021", "pedrosa2023", "kobayashi2026", "nunes2020", "attarieh2025", "larsen2026", "zabaletakorta2023"],
+        "measured": ["biceps", "forearms"],
+        "summary": "Every curl variant tested grows the elbow flexors well, and variants differ little: incline vs preacher dumbbell curls (MRI) total elbow flexors +17.6% vs +19.2% (n.s.), incline favouring biceps and preacher favouring brachialis/brachioradialis (Kobayashi 2026); cable vs barbell preacher 7% vs 8% (Nunes 2020); shoulder flexed vs extended cable curls equal (Attarieh 2025, Larsen 2026). Brachioradialis grew 13.5-17.6% from curls (Kobayashi 2026)."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": ["coratella2023", "croskery2026"],
+        "summary": "Supinated curls give the most biceps excitation (+19% vs pronated, +12% vs neutral) and slightly more brachioradialis (Coratella 2023); biceps EMG ranks concentration > dumbbell = incline > hammer (Croskery 2026)."
+      },
+      "credits": { "biceps": 1, "forearms": 0.2 },
+      "changes": [],
+      "note": "All curl styles grow the arm flexors about equally (incline vs preacher +17.6% vs +19.2%, Kobayashi 2026); incline leans slightly to biceps, preacher to brachialis. One profile, no split.",
+      "confidence": "high"
+    }
+  ],
+  "unresolved": [
+    "Curl forearm credit left at 0.2 per instructions, but Kobayashi 2026 (MRI) found the brachioradialis — counted under 'forearms' here — grew +13.5% (incline) / +17.6% (preacher) from curls, close to the biceps' +18.9-22.1%. The forearms researcher may want to raise curl forearms modestly (brachioradialis is only part of that group).",
+    "Stasinaki et al. 2018, J Funct Morphol Kinesiol 3(2):28, doi 10.3390/jfmk3020028 ('Triceps brachii ... resistance training exercises at short or long fascicle length') — DOI confirmed via Crossref but no abstract readable through PubMed/Europe PMC, so not cited; likely relevant to overhead vs short-length triceps work.",
+    "Oliveira et al. 2009, J Sports Sci Med (PMID 24150552): biceps long-head EMG across dumbbell, incline and preacher curls (incline/standing high through the whole range, preacher only early range) — no DOI in PubMed or Crossref, so not cited.",
+    "Wakahara 2013 (MSSE, doi 10.1249/MSS.0b013e3182995349) trained the elbow extensors with an unnamed 'multijoint resistance exercise' for 12 wk (MRI triceps CSA grew, mid-regions most) — could be close-grip bench/dips, but the abstract does not name the exercise and no open full text, so not used for close-grip-press.",
+    "No normalized (%MVIC) EMG comparing kickbacks, pushdowns, overhead and lying extensions was found in peer-reviewed literature; the frequently cited comparison (bench dip / diamond push-up / kickback top triceps EMG) is an ACE-commissioned report, not peer-reviewed.",
+    "No pushdown profile exists in activation.mjs (pushdowns fall back to tags = triceps 1.0); Maeo 2023's neutral-arm condition is effectively a pushdown and grew the triceps ~0.7x as much as overhead — worth a pushdown profile at ~0.8 if pushdowns are in another group's assignment."
+  ]
+}

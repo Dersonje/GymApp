@@ -1,0 +1,460 @@
+ab-wheel-rollout	DUP	Ab Roller
+alternating-leg-press	NEW
+archer-pull-up	NEW
+archer-push-up	NEW
+back-extension	NEW
+backward-sled-drag	DUP	Backward Drag
+band-assisted-dip	NEW
+band-bulgarian-split-squat	NEW
+band-close-grip-pulldown	NEW
+band-front-raise	NEW
+band-lateral-walk	NEW
+band-lying-hip-internal-rotation	NEW
+band-monster-walk	DUP	Monster Walk
+band-overhead-triceps-extension	DUP	Speed Band Overhead Triceps
+band-row	NEW
+band-seated-curl	NEW
+band-seated-hip-internal-rotation	NEW
+band-seated-shoulder-press	NEW
+band-single-leg-calf-raise	NEW
+band-single-leg-reverse-calf-raise	NEW
+band-spanish-squat	NEW
+band-squat-to-row	NEW
+band-standing-calf-raise	DUP	Calf Raises - With Bands
+band-stiff-leg-deadlift	NEW
+band-y-raise	NEW
+barbell-behind-the-back-wrist-curl	DUP	Standing Palms-Up Barbell Behind The Back Wrist Curl
+barbell-behind-the-neck-press	DUP	Standing Barbell Press Behind Neck
+barbell-bench-press	NEW
+barbell-bradford-press	DUP	Standing Bradford Press
+barbell-bulgarian-split-squat	NEW
+barbell-clean	NEW
+barbell-close-grip-curl	DUP	Close-Grip Standing Barbell Curl
+barbell-close-grip-overhead-press	NEW
+barbell-concentration-curl	NEW
+barbell-decline-pullover	NEW
+barbell-decline-reverse-grip-bench-press	NEW
+barbell-feet-elevated-glute-bridge	NEW
+barbell-finger-curl	DUP	Finger Curls
+barbell-frankenstein-squat	NEW
+barbell-front-box-squat	DUP	Front Barbell Squat To A Bench
+barbell-front-raise	NEW
+barbell-incline-close-grip-bench-press	NEW
+barbell-incline-reverse-grip-bench-press	NEW
+barbell-jefferson-curl	NEW
+barbell-jefferson-squat	DUP	Jefferson Squats
+barbell-jump-squat	NEW
+barbell-kneeling-jump-squat	NEW
+barbell-kneeling-squat	DUP	Kneeling Squat
+barbell-landmine-press	NEW
+barbell-landmine-rotation	DUP	Landmine 180's
+barbell-landmine-squat	NEW
+barbell-lateral-lunge	NEW
+barbell-lying-behind-the-head-triceps-extension	NEW
+barbell-narrow-stance-squat	DUP	Narrow Stance Squats
+barbell-overhead-press	DUP	Standing Military Press
+barbell-overhead-squat	NEW
+barbell-overhead-triceps-extension	DUP	Standing Overhead Barbell Triceps Extension
+barbell-pause-bench-press	NEW
+barbell-pause-deadlift	NEW
+barbell-pause-squat	NEW
+barbell-pendlay-row	NEW
+barbell-pin-press	DUP	Pin Presses
+barbell-preacher-curl	DUP	Preacher Curl
+barbell-press-sit-up	DUP	Press Sit-Up
+barbell-pullover	DUP	Bent-Arm Barbell Pullover
+barbell-pullover-to-press	NEW
+barbell-push-press	NEW
+barbell-rear-delt-raise	NEW
+barbell-reverse-grip-bench-press	NEW
+barbell-reverse-grip-bent-over-row	DUP	Reverse Grip Bent-Over Rows
+barbell-reverse-grip-close-grip-bench-press	NEW
+barbell-reverse-grip-lying-triceps-extension	NEW
+barbell-reverse-grip-preacher-curl	NEW
+barbell-reverse-lunge	NEW
+barbell-reverse-wrist-curl	NEW
+barbell-rollout	DUP	Barbell Ab Rollout
+barbell-romanian-deadlift	DUP	Romanian Deadlift
+barbell-seal-row	NEW
+barbell-seated-alternating-leg-raise	NEW
+barbell-seated-behind-the-neck-press	NEW
+barbell-seated-bradford-press	NEW
+barbell-seated-good-morning	NEW
+barbell-seated-overhead-press	DUP	Seated Barbell Military Press
+barbell-seated-overhead-triceps-extension	NEW
+barbell-single-arm-floor-press	DUP	One Arm Floor Press
+barbell-single-leg-deadlift	NEW
+barbell-snatch	NEW
+barbell-snatch-grip-deadlift	NEW
+barbell-spider-curl	NEW
+barbell-split-squat	NEW
+barbell-spoto-press	NEW
+barbell-standing-rollout	DUP	Barbell Ab Rollout
+barbell-standing-twist	NEW
+barbell-stiff-leg-deadlift	DUP	Stiff-Legged Barbell Deadlift
+barbell-suitcase-deadlift	NEW
+barbell-sumo-squat	NEW
+barbell-wide-grip-curl	DUP	Wide-Grip Standing Barbell Curl
+barbell-wide-grip-overhead-press	NEW
+barbell-wide-grip-upright-row	NEW
+barbell-wrist-curl	NEW
+barbell-z-press	NEW
+bear-plank	NEW
+behind-the-neck-lat-pulldown	NEW
+belt-squat	NEW
+bench-dip	DUP	Bench Dips
+bench-knee-tuck	NEW
+bench-lying-leg-raise	DUP	Flat Bench Lying Leg Raise
+bent-knee-inverted-row	NEW
+bicycle-crunch	NEW
+bodyweight-standing-row	NEW
+bodyweight-sumo-squat	NEW
+bosu-ball-push-up	NEW
+box-jump	NEW
+cable-alternating-triceps-extension	NEW
+cable-bayesian-curl	NEW
+cable-behind-the-back-wrist-curl	NEW
+cable-concentration-triceps-extension	NEW
+cable-cross-body-triceps-extension	NEW
+cable-crossover-lat-pulldown	NEW
+cable-curl	NEW
+cable-face-pull	DUP	Face Pull
+cable-hammer-curl	NEW
+cable-hammer-preacher-curl	NEW
+cable-high-pulley-curl	DUP	High Cable Curls
+cable-high-to-low-fly	DUP	Cable Crossover
+cable-hip-abduction	NEW
+cable-incline-bench-press	DUP	Incline Cable Chest Press
+cable-incline-curl	NEW
+cable-incline-overhead-triceps-extension	NEW
+cable-incline-row	NEW
+cable-incline-straight-arm-pulldown	NEW
+cable-kayak-row	NEW
+cable-kneeling-crunch	DUP	Cable Crunch
+cable-kneeling-overhead-triceps-extension	DUP	Kneeling Cable Triceps Extension
+cable-kneeling-rear-delt-row	NEW
+cable-lateral-raise	NEW
+cable-lying-fly	NEW
+cable-lying-pullover	NEW
+cable-overhead-triceps-extension	NEW
+cable-pallof-press	DUP	Pallof Press
+cable-pull-through	DUP	Pull Through
+cable-rear-delt-row	NEW
+cable-reverse-grip-preacher-curl	NEW
+cable-reverse-grip-triceps-pushdown	DUP	Reverse Grip Triceps Pushdown
+cable-reverse-wrist-curl	NEW
+cable-rope-triceps-pushdown	DUP	Triceps Pushdown - Rope Attachment
+cable-seated-alternating-row	NEW
+cable-seated-chest-press	NEW
+cable-seated-curl	NEW
+cable-seated-high-row	NEW
+cable-seated-reverse-grip-high-row	NEW
+cable-seated-shoulder-internal-rotation	NEW
+cable-seated-twist	NEW
+cable-seated-wide-grip-row	NEW
+cable-single-arm-bent-over-row	NEW
+cable-single-arm-curl	DUP	Standing One-Arm Cable Curl
+cable-single-arm-decline-fly	NEW
+cable-single-arm-hammer-preacher-curl	NEW
+cable-single-arm-lat-pulldown	DUP	One Arm Lat Pulldown
+cable-single-arm-lateral-raise	NEW
+cable-single-arm-overhead-triceps-extension	NEW
+cable-single-arm-preacher-curl	NEW
+cable-single-arm-rear-delt-row	NEW
+cable-single-arm-reverse-curl	NEW
+cable-single-arm-rotational-row	NEW
+cable-single-arm-triceps-kickback	NEW
+cable-single-arm-triceps-pushdown	NEW
+cable-squat-to-row	NEW
+cable-stability-ball-chest-press	NEW
+cable-stability-ball-incline-fly	NEW
+cable-standing-crunch	NEW
+cable-standing-row	NEW
+cable-standing-shoulder-external-rotation	DUP	External Rotation with Cable
+cable-straight-arm-pulldown	DUP	Straight-Arm Pulldown
+cable-torso-rotation	NEW
+cable-triceps-pushdown	DUP	Triceps Pushdown
+cable-y-raise	NEW
+captains-chair-knee-raise	NEW
+chest-to-bar-pull-up	NEW
+clap-push-up	NEW
+close-grip-push-up	NEW
+close-stance-hack-squat	DUP	Narrow Stance Hack Squats
+decline-sit-up	NEW
+depth-jump	NEW
+diamond-push-up	NEW
+donkey-kick	NEW
+dumbbell-alternating-curl	NEW
+dumbbell-alternating-hammer-curl-to-press	NEW
+dumbbell-alternating-lateral-raise	NEW
+dumbbell-alternating-preacher-curl	NEW
+dumbbell-alternating-shoulder-press	NEW
+dumbbell-bent-over-row	DUP	Bent Over Two-Dumbbell Row
+dumbbell-bulgarian-split-squat	NEW
+dumbbell-close-grip-bench-press	DUP	Close-Grip Dumbbell Press
+dumbbell-close-grip-push-up	NEW
+dumbbell-concentration-curl	DUP	Concentration Curls
+dumbbell-contralateral-forward-lunge	NEW
+dumbbell-cross-body-hammer-curl	DUP	Cross Body Hammer Curl
+dumbbell-cuban-press	DUP	Cuban Press
+dumbbell-curl	DUP	Dumbbell Bicep Curl
+dumbbell-curtsy-lunge	NEW
+dumbbell-deadlift	NEW
+dumbbell-decline-neutral-grip-bench-press	NEW
+dumbbell-decline-shrug	NEW
+dumbbell-devil-press	NEW
+dumbbell-farmers-walk	NEW
+dumbbell-floor-fly	NEW
+dumbbell-forearm-pronation	NEW
+dumbbell-forearm-supination	NEW
+dumbbell-forward-lunge	DUP	Dumbbell Lunges
+dumbbell-front-squat	NEW
+dumbbell-hammer-curl	DUP	Hammer Curls
+dumbbell-hammer-spider-curl	NEW
+dumbbell-incline-alternating-bench-press	NEW
+dumbbell-incline-bench-press	DUP	Incline Dumbbell Press
+dumbbell-incline-bench-single-arm-preacher-curl	NEW
+dumbbell-incline-hammer-curl	DUP	Incline Hammer Curls
+dumbbell-incline-neutral-grip-bench-press	DUP	Hammer Grip Incline DB Bench Press
+dumbbell-incline-reverse-fly	NEW
+dumbbell-incline-reverse-grip-row	NEW
+dumbbell-incline-scapular-press	NEW
+dumbbell-incline-shrug	NEW
+dumbbell-incline-single-arm-lateral-raise	DUP	One-Arm Incline Lateral Raise
+dumbbell-incline-y-raise	NEW
+dumbbell-jump-squat	NEW
+dumbbell-lateral-raise	NEW
+dumbbell-lateral-to-front-raise	NEW
+dumbbell-lunge-to-curl	NEW
+dumbbell-lying-curl	DUP	Lying Supine Dumbbell Curl
+dumbbell-lying-reverse-fly	NEW
+dumbbell-lying-single-arm-triceps-extension	NEW
+dumbbell-neutral-grip-shoulder-press	NEW
+dumbbell-overhead-front-raise	NEW
+dumbbell-overhead-triceps-extension	DUP	Standing Dumbbell Triceps Extension
+dumbbell-pistol-squat	NEW
+dumbbell-preacher-curl	NEW
+dumbbell-pullover	DUP	Bent-Arm Dumbbell Pullover
+dumbbell-push-press	NEW
+dumbbell-reverse-curl	DUP	Standing Dumbbell Reverse Curl
+dumbbell-reverse-fly	DUP	Reverse Flyes
+dumbbell-reverse-grip-bench-press	NEW
+dumbbell-reverse-grip-concentration-curl	NEW
+dumbbell-reverse-grip-preacher-curl	NEW
+dumbbell-reverse-lunge	DUP	Dumbbell Rear Lunge
+dumbbell-reverse-spider-curl	NEW
+dumbbell-reverse-wrist-curl	NEW
+dumbbell-scaption-raise	DUP	Dumbbell Scaption
+dumbbell-seated-alternating-front-raise	NEW
+dumbbell-seated-alternating-hammer-curl	NEW
+dumbbell-seated-alternating-shoulder-press	NEW
+dumbbell-seated-calf-raise	NEW
+dumbbell-seated-curl-to-press	NEW
+dumbbell-seated-front-raise	NEW
+dumbbell-seated-hammer-curl	NEW
+dumbbell-seated-neutral-grip-shoulder-press	NEW
+dumbbell-seated-overhead-triceps-extension	NEW
+dumbbell-seated-shoulder-press	DUP	Seated Dumbbell Press
+dumbbell-seated-single-leg-calf-raise	DUP	Dumbbell Seated One-Leg Calf Raise
+dumbbell-side-lying-lateral-raise	NEW
+dumbbell-single-arm-curl	NEW
+dumbbell-single-arm-decline-bench-press	NEW
+dumbbell-single-arm-decline-fly	NEW
+dumbbell-single-arm-fly	DUP	One-Arm Flat Bench Dumbbell Flye
+dumbbell-single-arm-hammer-curl	NEW
+dumbbell-single-arm-hammer-preacher-curl	NEW
+dumbbell-single-arm-incline-bench-press	NEW
+dumbbell-single-arm-incline-fly	NEW
+dumbbell-single-arm-lateral-raise	NEW
+dumbbell-single-arm-neutral-grip-shoulder-press	NEW
+dumbbell-single-arm-overhead-triceps-extension	NEW
+dumbbell-single-arm-reverse-curl	NEW
+dumbbell-single-arm-reverse-fly	NEW
+dumbbell-single-arm-reverse-grip-bench-press	NEW
+dumbbell-single-arm-reverse-grip-preacher-curl	NEW
+dumbbell-single-arm-reverse-wrist-curl	NEW
+dumbbell-single-arm-shoulder-press	DUP	Dumbbell One-Arm Shoulder Press
+dumbbell-single-arm-snatch	NEW
+dumbbell-single-arm-spider-curl	NEW
+dumbbell-single-arm-triceps-kickback	NEW
+dumbbell-single-arm-wrist-curl	NEW
+dumbbell-single-leg-calf-raise	NEW
+dumbbell-squat-to-curl	NEW
+dumbbell-stability-ball-chest-press	NEW
+dumbbell-stability-ball-fly	NEW
+dumbbell-stability-ball-side-bend	NEW
+dumbbell-stability-ball-single-arm-chest-press	NEW
+dumbbell-stability-ball-single-arm-fly	NEW
+dumbbell-standing-external-rotation	DUP	External Rotation
+dumbbell-step-up-to-curl	NEW
+dumbbell-stiff-leg-deadlift	DUP	Stiff-Legged Dumbbell Deadlift
+dumbbell-thruster	NEW
+dumbbell-triceps-kickback	DUP	Tricep Dumbbell Kickback
+dumbbell-waiter-curl	NEW
+dumbbell-walking-lunge	NEW
+dumbbell-wrist-curl	DUP	Seated Dumbbell Palms-Up Wrist Curl
+ez-bar-close-grip-bench-press	DUP	Close-Grip EZ-Bar Press
+ez-bar-preacher-curl	NEW
+ez-bar-reverse-curl	NEW
+ez-bar-seated-curl	NEW
+ez-bar-spider-curl	DUP	Spider Curl
+fire-hydrant	NEW
+floor-back-extension	NEW
+forward-lunge	NEW
+forward-sled-drag	DUP	Sled Drag - Harness
+frog-crunch	NEW
+ghd-sit-up	NEW
+gorilla-chin-up	DUP	Gorilla Chin/Crunch
+hack-squat-calf-raise	NEW
+handstand	NEW
+hanging-knee-raise	NEW
+hanging-twisting-leg-raise	NEW
+high-plank	NEW
+hindu-push-up	NEW
+incline-scapular-push-up	NEW
+incline-side-plank	NEW
+jump-squat	DUP	Freehand Jump Squat
+kettlebell-alternating-floor-press	DUP	Alternating Floor Press
+kettlebell-alternating-hang-clean	DUP	Alternating Hang Clean
+kettlebell-bottoms-up-hang-clean	DUP	Bottoms-Up Clean From The Hang Position
+kettlebell-deadlift	NEW
+kettlebell-double-clean-and-jerk	NEW
+kettlebell-double-overhead-press	NEW
+kettlebell-farmers-walk	NEW
+kettlebell-front-squat	DUP	Front Squats With Two Kettlebells
+kettlebell-goblet-squat	DUP	Goblet Squat
+kettlebell-gorilla-row	NEW
+kettlebell-lunge-pass-through	DUP	Lunge Pass Through
+kettlebell-renegade-row	DUP	Alternating Renegade Row
+kettlebell-seated-overhead-press	DUP	Kettlebell Seated Press
+kettlebell-single-arm-clean-and-press	NEW
+kettlebell-single-arm-overhead-press	NEW
+kettlebell-single-arm-swing	NEW
+kettlebell-single-leg-deadlift	DUP	Kettlebell One-Legged Deadlift
+kettlebell-turkish-get-up	NEW
+kipping-pull-up	NEW
+kneeling-close-grip-push-up	NEW
+kneeling-plank	NEW
+kneeling-push-up	NEW
+kneeling-side-plank	NEW
+l-sit-pull-up	NEW
+lat-pulldown	NEW
+leg-press-calf-raise	DUP	Calf Press On The Leg Press Machine
+lying-leg-raise	NEW
+machine-back-extension	NEW
+machine-biceps-curl	DUP	Machine Bicep Curl
+machine-calf-press	DUP	Calf Press
+machine-donkey-calf-raise	NEW
+machine-gripless-shrug	DUP	Leverage Shrug
+machine-hammer-preacher-curl	NEW
+machine-reverse-grip-high-row	NEW
+machine-reverse-grip-preacher-curl	NEW
+machine-seated-row	DUP	Leverage Iso Row
+machine-single-arm-high-row	NEW
+machine-standing-calf-raise	DUP	Standing Calf Raises
+machine-standing-chest-press	NEW
+machine-t-bar-row	NEW
+machine-triceps-dip	DUP	Dip Machine
+medicine-ball-lying-chest-throw	DUP	Supine Chest Throw
+medicine-ball-overhead-backward-throw	DUP	Backward Medicine Ball Throw
+medicine-ball-overhead-throw	NEW
+medicine-ball-rotational-slam	NEW
+medicine-ball-rotational-throw	DUP	Medicine Ball Scoop Throw
+medicine-ball-russian-twist	NEW
+medicine-ball-slam	DUP	Overhead Slam
+medicine-ball-squat-throw-to-wall	NEW
+mixed-grip-pull-up	NEW
+negative-pull-up	NEW
+neutral-grip-lat-pulldown	DUP	V-Bar Pulldown
+partner-resisted-overhead-triceps-extension	NEW
+pec-deck-fly	DUP	Butterfly
+pendulum-squat	NEW
+pike-push-up	NEW
+planche-push-up	NEW
+plank-rotation	NEW
+plank-shoulder-tap	NEW
+plank-up-down	NEW
+plate-neck-curl	NEW
+push-up-plus	NEW
+reverse-grip-lat-pulldown	NEW
+reverse-lunge	NEW
+reverse-plank	NEW
+reverse-plank-with-leg-lift	NEW
+ring-face-pull	NEW
+ring-fallout	NEW
+ring-muscle-up	DUP	Muscle Up
+ring-pull-up	NEW
+ring-push-up	NEW
+ring-row	NEW
+ring-triceps-extension	NEW
+sandbag-walking-lunge	NEW
+scapular-push-up	NEW
+scissor-jump	DUP	Split Jump
+seated-knee-tuck	NEW
+shrimp-squat	NEW
+side-lying-hip-adduction	NEW
+side-lying-triceps-push-up	NEW
+side-plank-dip	NEW
+side-plank-hip-abduction	NEW
+side-plank-hip-adduction	NEW
+side-plank-rotation	NEW
+single-arm-pull-up	NEW
+single-leg-box-jump	NEW
+single-leg-donkey-calf-raise	NEW
+single-leg-hop	NEW
+single-leg-leg-press-calf-raise	NEW
+single-leg-press	NEW
+skater-hop	NEW
+smith-machine-behind-the-back-wrist-curl	NEW
+smith-machine-bulgarian-split-squat	NEW
+smith-machine-close-grip-bent-over-row	NEW
+smith-machine-deadlift	NEW
+smith-machine-decline-bench-press	DUP	Decline Smith Press
+smith-machine-decline-close-grip-bench-press	NEW
+smith-machine-decline-reverse-grip-bench-press	NEW
+smith-machine-front-squat	NEW
+smith-machine-hack-squat	NEW
+smith-machine-incline-reverse-grip-bench-press	NEW
+smith-machine-reverse-grip-bench-press	NEW
+smith-machine-shrug	NEW
+smith-machine-single-arm-row	NEW
+smith-machine-single-leg-calf-raise	NEW
+smith-machine-sprinter-lunge	DUP	Lunge Sprint
+smith-machine-standing-shoulder-press	DUP	Smith Machine Overhead Shoulder Press
+smith-machine-sumo-squat	NEW
+smith-machine-wide-grip-bench-press	NEW
+spiderman-push-up	NEW
+stability-ball-back-extension	NEW
+stability-ball-hamstring-curl	DUP	Ball Leg Curl
+stability-ball-push-up	DUP	Push-Ups With Feet On An Exercise Ball
+stability-ball-single-leg-hamstring-curl	NEW
+sternum-chin-up	NEW
+straight-bar-dip	NEW
+superman-push-up	NEW
+suspension-face-pull	NEW
+suspension-fallout	DUP	Suspended Fallout
+suspension-hamstring-curl	NEW
+suspension-knee-tuck	NEW
+suspension-pistol-squat	NEW
+suspension-row	DUP	Suspended Row
+suspension-triceps-extension	NEW
+trap-bar-farmers-walk	NEW
+trap-bar-jump	NEW
+trap-bar-shrug	NEW
+wall-push-up	NEW
+wall-seated-side-crunch	NEW
+weighted-back-extension	NEW
+weighted-chest-dip	NEW
+weighted-chin-up	NEW
+weighted-decline-sit-up	NEW
+weighted-donkey-calf-raise	NEW
+weighted-muscle-up	NEW
+weighted-plank	NEW
+weighted-push-up	NEW
+weighted-russian-twist	DUP	Plate Twist
+weighted-single-arm-pull-up	NEW
+weighted-sit-up	NEW
+weighted-stability-ball-seated-twist	NEW
+weighted-triceps-dip	NEW
+wide-grip-pull-up	NEW
+wide-stance-leg-press	NEW

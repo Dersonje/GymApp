@@ -1,0 +1,652 @@
+{
+  "group": "shoulder-raises",
+  "papers": {
+    "reinold2004": {
+      "pmid": "15296366",
+      "doi": "10.2519/jospt.2004.34.7.385",
+      "kind": "emg",
+      "finding": "Fine-wire EMG in 10 healthy subjects: prone horizontal abduction at 100 degrees with full external rotation produced the highest middle deltoid (87% MVIC) and posterior deltoid (88% MVIC) activity of the seven exercises tested; the side delt worked as hard as the rear delt.",
+      "quote": "The greatest amount of activity of the supraspinatus (82% MVIC), middle deltoid (87% MVIC), and posterior deltoid (88% MVIC) was observed during prone horizontal abduction at 100 degrees with full ER.",
+      "source_read": "abstract"
+    },
+    "rabello2024": {
+      "pmid": "39593452",
+      "doi": "10.1016/j.jbmt.2022.12.002",
+      "kind": "review",
+      "finding": "Systematic review of 33 deltoid EMG studies: for the middle deltoid, abductions AND horizontal abductions (rear-delt raises / reverse flyes) produced the greatest activation.",
+      "quote": "for middle deltoid, abductions and horizontal abductions presented the greatest activation, with lateral raises associated with internal rotation being the exercise producing greatest activation.",
+      "source_read": "abstract"
+    },
+    "schoenfeld2013": {
+      "pmid": "23302754",
+      "doi": "10.1519/JSC.0b013e318281e1e9",
+      "kind": "emg",
+      "finding": "Nineteen trained men on the reverse fly machine: a neutral grip produced more posterior deltoid and infraspinatus activity than a pronated grip; the middle deltoid was also recorded.",
+      "quote": "Surface electromyography was used to record both mean and peak muscle activity of the posterior deltoid, middle deltoid, and infraspinatus. Results showed that mean electromyography activity for the posterior deltoid was significantly greater in NEU compared with PRO (p = 0.046; 95% CI = 0.1-7.4% maximal voluntary isometric contraction).",
+      "source_read": "abstract"
+    },
+    "kumar2018": {
+      "pmid": "30010102",
+      "doi": "10.3233/BMR-171020",
+      "kind": "emg",
+      "finding": "In six rehab exercises, prone horizontal abduction at 90 degrees with external rotation gave the highest posterior deltoid, middle trapezius and lower trapezius activity.",
+      "quote": "Middle trapezius and lower trapezius show highest activation in exercise 1 (prone horizontal abduction at 90∘ with full external rotation with thumb right up). Also, posterior deltoid, infraspinatus, and teres minor have the highest iEMG activity in this exercise.",
+      "source_read": "abstract"
+    },
+    "coratella2020": {
+      "pmid": "32824894",
+      "doi": "10.3390/ijerph17176015",
+      "kind": "emg",
+      "finding": "Ten competitive bodybuilders: the neutral lateral raise drove the medial deltoid hardest; internally rotating the humerus raised posterior deltoid and upper trapezius activity; the frontal raise mainly worked the anterior deltoid and clavicular pec.",
+      "quote": "When humerus rotates internally, greater activation of posterior deltoid, triceps brachii, and upper trapezius occurs. Humerus external rotation increases the activation of anterior and medial deltoid. Frontal raise mainly activates anterior deltoid and pectoralis major.",
+      "source_read": "abstract"
+    },
+    "andersen2008": {
+      "pmid": "18339796",
+      "doi": "10.2522/ptj.20070304",
+      "kind": "emg",
+      "finding": "In women with trapezius myalgia, the upper trapezius was about as active in lateral raises (97% MVC) and upright rows (85% MVC) as in shrugs (102% MVC), at much lighter loads.",
+      "quote": "For the trapezius muscle, the highest level of muscle activation was found during the shrug (102+/-11% of MVC), lateral raise (97+/-6% of MVC), and upright row (85+/-5% of MVC) exercises, but the latter 2 exercises required smaller training loads (3-10 kg) compared with the shrug exercise (20-30 kg).",
+      "source_read": "abstract"
+    },
+    "ekstrom2003": {
+      "pmid": "12774999",
+      "doi": "10.2519/jospt.2003.33.5.247",
+      "kind": "emg",
+      "finding": "Of 10 exercises, the shrug gave the most upper-trapezius EMG; the prone overhead arm raise gave the most lower-trapezius EMG and, with prone horizontal extension, the most middle-trapezius EMG.",
+      "quote": "The unilateral shoulder shrug exercise was found to produce the greatest EMG activity in the upper trapezius. For the middle trapezius, the greatest EMG amplitudes were generated with 2 exercises: shoulder horizontal extension with external rotation and the overhead arm raise in line with the lower trapezius muscle in the prone position. The arm raise overhead exercise in the prone position produced the maximum EMG activity in the lower trapezius.",
+      "source_read": "abstract"
+    },
+    "andersen2014": {
+      "pmid": "24707475",
+      "doi": "10.1155/2014/187324",
+      "kind": "growth",
+      "finding": "Ten weeks of five-exercise dumbbell training (lateral raise, shrug, one-arm row, reverse flyes, upright row; 3 per session, 3 sets of 8-12RM, 3x/week) in women with trapezius myalgia increased upper-trapezius type II fibre cross-sectional area (biopsy); cycling did not.",
+      "quote": "The specific strength training group (SST, n = 18) performed five dumbbell exercises specifically for the shoulder and neck muscles (shoulder abduction, shoulder elevation, 1-arm row, reverse flyes, and upright row) for 20 min three times a week. ... Three of the five exercises were performed during each session for three sets of each exercise using relative loadings of 8–12 repetitions maximum (RM). ... Capillarization per fiber as well as muscle fiber cross-sectional area increased significantly in the SST group for type II fibers (P < 0.05) and tended to increase for type I fibers (P < 0.10).",
+      "source_read": "fulltext"
+    },
+    "alizadehkhaiyat2015": {
+      "pmid": "26740950",
+      "doi": "10.1177/2325967115613988",
+      "kind": "emg",
+      "finding": "Of five external-rotation exercises, side-lying ER with a towel under the arm produced the most posterior deltoid, middle trapezius and rhomboid activity.",
+      "quote": "The greatest activation for anterior and middle deltoid, supraspinatus, upper trapezius, and serratus anterior occurred during standing ER at 90° of abduction; for posterior deltoid, middle trapezius, and rhomboid during side-lying ER with underarm towel",
+      "source_read": "abstract"
+    },
+    "intelangelo2022": {
+      "pmid": "35124534",
+      "doi": "10.1016/j.clinbiomech.2022.105583",
+      "kind": "emg",
+      "finding": "The supine scapular punch (protracting the shoulder blades with straight arms) gave moderate-to-high serratus anterior activity (28.94% to 44.3%) with very low upper trapezius (< 6%) and infraspinatus activity.",
+      "quote": "During P2 and P3, no statistically significant differences in serratus anterior and upper trapezius muscle activity were found between groups, with moderate to high serratus anterior activity (28.94% to 44.3%) and very low upper trapezius activity (< 6%).",
+      "source_read": "abstract"
+    },
+    "padovan2025": {
+      "pmid": "43081124",
+      "doi": "10.5114/jhk/209550",
+      "kind": "emg",
+      "finding": "HD-sEMG in 14 trained men: a wide-grip seated row excited the upper, middle and lower trapezius and the lateral deltoid more than a narrow grip, which favoured the latissimus.",
+      "quote": "While the wide-SR appears more appropriate to emphasize the entire trapezius and lateral deltoid, the narrow-SR seems better suited for prioritizing the latissimus dorsi.",
+      "source_read": "abstract"
+    }
+  },
+  "movements": [
+    {
+      "profile": "rear-delt-raise",
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No longitudinal study measured muscle size after rear-delt raises or reverse flyes."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "reinold2004",
+          "schoenfeld2013",
+          "kumar2018",
+          "rabello2024"
+        ],
+        "summary": "Prone horizontal abduction drives the posterior deltoid hardest, and the middle deltoid works almost as hard (87% vs 88% MVIC, fine-wire); a systematic review ranks horizontal abductions with abductions as the top middle-deltoid exercises."
+      },
+      "searches": [
+        "(\"reverse fly\"[tiab] OR \"reverse flye\"[tiab] OR \"rear delt*\"[tiab] OR \"reverse butterfly\"[tiab] OR \"rear lateral raise\"[tiab] OR \"bent-over lateral\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])",
+        "(deltoid[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab]) AND (\"posterior deltoid\"[tiab] OR \"rear delt*\"[tiab] OR \"reverse fl*\"[tiab] OR \"lateral raise*\"[tiab] OR \"horizontal abduction\"[tiab])",
+        "epmc: (deltoid) AND (\"muscle thickness\" OR hypertrophy) AND (\"lateral raise\" OR \"reverse fly\" OR \"rear delt\" OR \"posterior deltoid\") AND (training OR weeks)"
+      ],
+      "credits": {
+        "rear delt": 1.0,
+        "side delt": 0.5,
+        "middle back": 0.35,
+        "traps": 0.15
+      },
+      "changes": [
+        {
+          "muscle": "side delt",
+          "from": 0.2,
+          "to": 0.5,
+          "paper": "reinold2004",
+          "why": "Middle deltoid EMG during prone horizontal abduction (87% MVIC) matched the posterior deltoid (88%); review (rabello2024) ranks horizontal abduction among the best middle-deltoid exercises. Capped at 0.5 because it is EMG only."
+        }
+      ],
+      "note": "The rear delt drives the arm out to the side from a bent-over position, but EMG shows the side delt works nearly as hard (87% vs 88% of max). Counts as a full rear-delt set and half a side-delt set.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "lying-lateral-raise",
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No growth study of prone (chest-down) lateral raises; larsen2025 trained standing/cable lateral raises, a different plane."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "reinold2004",
+          "kumar2018",
+          "rabello2024"
+        ],
+        "summary": "Chest-down on a flat bench, arm raised to the side to shoulder height is prone horizontal abduction — the exact movement in the rehab EMG studies, where the posterior deltoid is the top mover and the middle deltoid nearly matches it."
+      },
+      "searches": [
+        "(\"prone horizontal abduction\"[tiab]) AND (deltoid[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])",
+        "(prone[tiab]) AND (\"horizontal abduction\"[tiab]) AND (\"posterior deltoid\"[tiab]) AND (\"middle deltoid\"[tiab])",
+        "(lateral raise[tiab] OR lateral raises[tiab] OR \"side-lying lateral\"[tiab] OR \"lying lateral\"[tiab]) AND (deltoid[tiab])"
+      ],
+      "credits": {
+        "rear delt": 1.0,
+        "side delt": 0.5,
+        "middle back": 0.35,
+        "traps": 0.15
+      },
+      "changes": [
+        {
+          "muscle": "rear delt",
+          "from": 0.35,
+          "to": 1.0,
+          "paper": "reinold2004",
+          "why": "Same joint action as rear-delt-raise (prone horizontal abduction); posterior deltoid is the prime mover (88% MVIC, highest of all exercises tested; kumar2018 likewise)."
+        },
+        {
+          "muscle": "side delt",
+          "from": 1.0,
+          "to": 0.5,
+          "paper": "reinold2004",
+          "why": "Middle deltoid nearly matches the rear delt in prone horizontal abduction but this is not a lateral raise in the frontal plane; no growth study supports a full side-delt set. Matches rear-delt-raise."
+        },
+        {
+          "muscle": "front delt",
+          "from": 0.1,
+          "to": null,
+          "paper": "reinold2004",
+          "why": "Anterior deltoid opposes horizontal abduction; removed to match rear-delt-raise (no study measured it here)."
+        },
+        {
+          "muscle": "middle back",
+          "from": null,
+          "to": 0.35,
+          "paper": "kumar2018",
+          "why": "Middle and lower trapezius peaked in prone horizontal abduction; matches rear-delt-raise."
+        }
+      ],
+      "note": "Chest-down on a bench with the arm raised to the side is a rear-delt raise, not a lateral raise: EMG puts the rear delt first and the side delt close behind. Could simply be merged into rear-delt-raise.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "lateral-raise",
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "larsen2025"
+        ],
+        "measured": [
+          "side delt"
+        ],
+        "summary": "Eight weeks of dumbbell or cable lateral raises grew lateral deltoid thickness 3.3-4.6%; only the lateral head was measured — no study measured front or rear delt growth from raises."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "campos2020",
+          "coratella2020",
+          "andersen2008"
+        ],
+        "summary": "Lateral raise: front 21% / side 30% / rear 24% MVIC (campos2020); internal rotation (pinky-up) shifts work to the rear delt and upper traps (coratella2020); upper-trap EMG in lateral raises (97% MVC) was close to that of shrugs (andersen2008)."
+      },
+      "searches": [
+        "(lateral raise[tiab] OR lateral raises[tiab] OR \"side-lying lateral\"[tiab] OR \"lying lateral\"[tiab]) AND (deltoid[tiab])",
+        "(\"side-lying\"[tiab] OR sidelying[tiab] OR \"side lying\"[tiab] OR incline[tiab]) AND (abduction[tiab] OR \"lateral raise\"[tiab]) AND (\"middle deltoid\"[tiab] OR \"medial deltoid\"[tiab] OR \"lateral deltoid\"[tiab])",
+        "(deltoid[tiab]) AND (\"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR \"muscle volume\"[tiab]) AND (training[tiab]) AND (healthy[tiab] OR trained[tiab] OR untrained[tiab] OR men[tiab])"
+      ],
+      "credits": {
+        "side delt": 1.0,
+        "front delt": 0.25,
+        "rear delt": 0.25,
+        "traps": 0.3
+      },
+      "changes": [
+        {
+          "muscle": "traps",
+          "from": 0.15,
+          "to": 0.3,
+          "paper": "andersen2008",
+          "why": "Upper trapezius EMG in lateral raises (97% MVC) was near the shrug (102%); coratella2020 also found substantial upper-trap work, more with internal rotation. EMG only and in women with neck pain, so a modest nudge, not toward 1.0."
+        }
+      ],
+      "note": "Lateral raises alone grew the side delt 3.3–4.6% in 8 weeks (Larsen 2025). The upper traps work hard too — about as hard as in a shrug by EMG — so they get a small credit.",
+      "confidence": "high"
+    },
+    {
+      "profile": "rear-delt-row",
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No growth study of a wide-elbow rear-delt row."
+      },
+      "emg": {
+        "status": "analog",
+        "papers": [
+          "padovan2025",
+          "lehman2004"
+        ],
+        "summary": "Analog (wide- vs narrow-grip seated row): the wide grip raised all three trapezius regions and the lateral deltoid; rows give the highest mid-trap/rhomboid activity (lehman2004)."
+      },
+      "searches": [
+        "(\"rear delt*\"[tiab] OR \"face pull\"[tiab] OR \"high row\"[tiab] OR \"wide-grip row\"[tiab] OR \"row\"[tiab]) AND (\"posterior deltoid\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab]) AND (trained[tiab] OR resistance[tiab])",
+        "(\"front raise*\"[tiab] OR \"frontal raise*\"[tiab] OR \"upright row*\"[tiab] OR \"shrug*\"[tiab] OR \"rear delt*\"[tiab] OR \"face pull*\"[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR ultrasound[tiab] OR MRI[tiab])"
+      ],
+      "credits": {
+        "rear delt": 1.0,
+        "middle back": 0.7,
+        "lats": 0.3,
+        "traps": 0.3,
+        "biceps": 0.3,
+        "side delt": 0.15,
+        "forearms": 0.15
+      },
+      "changes": [
+        {
+          "muscle": "side delt",
+          "from": null,
+          "to": 0.15,
+          "paper": "padovan2025",
+          "why": "Widening the row grip raised lateral deltoid excitation (ES 1.03 concentric); consistent with the side delt co-working in horizontal abduction (reinold2004)."
+        }
+      ],
+      "note": null,
+      "confidence": "low"
+    },
+    {
+      "profile": "upright-row",
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No growth study of upright rows."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "mcallister2013",
+          "andersen2008"
+        ],
+        "summary": "Upright rows load the lateral deltoid and upper trapezius together (mcallister2013); upper-trap EMG 85% MVC vs 102% in shrugs (andersen2008), supporting the existing 0.6 trap credit."
+      },
+      "searches": [
+        "(\"front raise*\"[tiab] OR \"frontal raise*\"[tiab] OR \"upright row*\"[tiab] OR \"shrug*\"[tiab] OR \"rear delt*\"[tiab] OR \"face pull*\"[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR ultrasound[tiab] OR MRI[tiab])"
+      ],
+      "credits": {
+        "side delt": 0.75,
+        "traps": 0.6,
+        "front delt": 0.4,
+        "biceps": 0.2,
+        "forearms": 0.1
+      },
+      "changes": [],
+      "note": null,
+      "confidence": "low"
+    },
+    {
+      "profile": "scaption",
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No growth study of scaption raises."
+      },
+      "emg": {
+        "status": "none",
+        "papers": [],
+        "summary": "Campos 2020 (currently cited) did not test scaption. Reinold 2007 (full can: middle 52%, posterior 38% MVIC) and Tsuruike 2019 measured it but have no DOI, so they cannot be cited."
+      },
+      "searches": [
+        "(scaption[tiab] OR \"scapular plane elevation\"[tiab] OR \"full can\"[tiab] OR \"scapular plane abduction\"[tiab]) AND (\"anterior deltoid\"[tiab]) AND (\"middle deltoid\"[tiab] OR \"medial deltoid\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])",
+        "(\"prone\"[tiab]) AND (\"arm raise\"[tiab] OR \"Y exercise\"[tiab] OR \"Y-raise\"[tiab] OR \"overhead\"[tiab] OR \"flexion\"[tiab]) AND (\"lower trapezius\"[tiab]) AND (deltoid[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])"
+      ],
+      "credits": {
+        "side delt": 0.85,
+        "front delt": 0.6,
+        "traps": 0.15
+      },
+      "changes": [],
+      "note": null,
+      "confidence": "low"
+    },
+    {
+      "profile": "front-raise",
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No growth study of front raises."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "coratella2020"
+        ],
+        "summary": "In bodybuilders the frontal raise produced the greatest anterior deltoid and clavicular pec activity of five raise variants, and much less medial deltoid than a lateral raise. (campos2020, currently cited, did not test a front raise.)"
+      },
+      "searches": [
+        "(\"front raise*\"[tiab] OR \"frontal raise*\"[tiab] OR \"upright row*\"[tiab] OR \"shrug*\"[tiab] OR \"rear delt*\"[tiab] OR \"face pull*\"[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR ultrasound[tiab] OR MRI[tiab])"
+      ],
+      "credits": {
+        "front delt": 1.0,
+        "side delt": 0.3,
+        "chest": 0.15,
+        "traps": 0.1
+      },
+      "changes": [],
+      "note": null,
+      "confidence": "low"
+    },
+    {
+      "profile": "external-rotation",
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No growth study of the deltoid from external-rotation work; the prime movers (infraspinatus, teres minor) are not tracked muscles."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "alizadehkhaiyat2015",
+          "reinold2004"
+        ],
+        "summary": "Side-lying ER (the library's External Rotation) produced the most posterior deltoid, middle trapezius and rhomboid activity of five ER exercises; Reinold 2004 found it the best infraspinatus/teres minor exercise. Values only in figures, so the 0.6 estimate is kept."
+      },
+      "searches": [
+        "(\"side-lying\"[tiab] OR sidelying[tiab] OR \"side lying\"[tiab] OR incline[tiab]) AND (abduction[tiab] OR \"lateral raise\"[tiab]) AND (\"middle deltoid\"[tiab] OR \"medial deltoid\"[tiab] OR \"lateral deltoid\"[tiab])"
+      ],
+      "credits": {
+        "rear delt": 0.6,
+        "middle back": 0.2
+      },
+      "changes": [],
+      "note": null,
+      "confidence": "low"
+    },
+    {
+      "profile": "shrug",
+      "growth": {
+        "status": "analog",
+        "papers": [
+          "andersen2014"
+        ],
+        "measured": [],
+        "summary": "A 10-week programme of lateral raises, shrugs, rows, reverse flyes and upright rows grew upper-trapezius type II fibre area (biopsy); shrugs were one of five exercises, so it is analog, but it shows trap-loading raises/shrugs do grow the upper traps."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "ekstrom2003",
+          "andersen2008"
+        ],
+        "summary": "The shrug gave the highest upper-trapezius EMG of 10 exercises (ekstrom2003) and 102% MVC (andersen2008)."
+      },
+      "searches": [
+        "(trapezius[tiab]) AND (shrug*[tiab] OR \"specific strength training\"[tiab] OR \"lateral raise*\"[tiab]) AND (hypertrophy[tiab] OR \"fiber size\"[tiab] OR \"fibre size\"[tiab] OR \"cross-sectional area\"[tiab] OR thickness[tiab])",
+        "(shrug*[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])"
+      ],
+      "credits": {
+        "traps": 1.0,
+        "forearms": 0.25
+      },
+      "changes": [],
+      "note": null,
+      "confidence": "medium"
+    },
+    {
+      "profile": "NEW:scapular-protraction",
+      "applies_to": [
+        "Barbell Incline Shoulder Raise",
+        "Dumbbell Incline Shoulder Raise",
+        "Smith Incline Shoulder Raise"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No growth study of loaded scapular protraction (supine/incline 'shoulder raise' or punch)."
+      },
+      "emg": {
+        "status": "analog",
+        "papers": [
+          "intelangelo2022"
+        ],
+        "summary": "Supine scapular punch (same straight-arm protraction, flat instead of incline): serratus anterior 29-44% MVIC, upper trapezius under 6%. The serratus is not a tracked muscle; no delt or pec data."
+      },
+      "searches": [
+        "(\"serratus anterior\"[tiab]) AND (protraction[tiab] OR \"push-up plus\"[tiab] OR punch[tiab]) AND (supine[tiab] OR incline[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])"
+      ],
+      "credits": {
+        "front delt": 0.1,
+        "chest": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "front delt",
+          "from": null,
+          "to": 0.1,
+          "paper": "intelangelo2022",
+          "why": "New profile. Straight-arm protraction is serratus anterior work (untracked) with little else active; today's tag fallback gives 1.0 shoulders + 0.5 chest/triceps, which overstates it. Small estimated delt/pec credit."
+        },
+        {
+          "muscle": "chest",
+          "from": null,
+          "to": 0.1,
+          "paper": "intelangelo2022",
+          "why": "New profile; pec minor/major assist protraction but no study measured them here. Estimate."
+        }
+      ],
+      "note": "Lifting the shoulder blades off the bench with straight arms trains the serratus anterior, which the app does not track. Delts and chest barely work, so it counts for little volume.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:prone-incline-front-raise",
+      "applies_to": [
+        "Straight Raises on Incline Bench"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No growth study."
+      },
+      "emg": {
+        "status": "analog",
+        "papers": [
+          "ekstrom2003",
+          "coratella2020"
+        ],
+        "summary": "Chest-down on an incline, raising a straight-arm bar forward/overhead: a front raise (anterior delt, coratella2020) combined with the prone overhead arm raise that maximises lower- and middle-trapezius EMG (ekstrom2003)."
+      },
+      "searches": [
+        "(\"prone\"[tiab]) AND (\"arm raise\"[tiab] OR \"Y exercise\"[tiab] OR \"Y-raise\"[tiab] OR \"overhead\"[tiab] OR \"flexion\"[tiab]) AND (\"lower trapezius\"[tiab]) AND (deltoid[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])"
+      ],
+      "credits": {
+        "front delt": 0.8,
+        "side delt": 0.3,
+        "middle back": 0.5,
+        "traps": 0.2
+      },
+      "changes": [
+        {
+          "muscle": "front delt",
+          "from": null,
+          "to": 0.8,
+          "paper": "coratella2020",
+          "why": "New profile; shoulder flexion is front-delt work (frontal raise had the highest anterior delt EMG). Below 1.0 because the prone incline limits load."
+        },
+        {
+          "muscle": "side delt",
+          "from": null,
+          "to": 0.3,
+          "paper": "coratella2020",
+          "why": "New profile; same as front-raise side delt."
+        },
+        {
+          "muscle": "middle back",
+          "from": null,
+          "to": 0.5,
+          "paper": "ekstrom2003",
+          "why": "New profile; prone overhead arm raise gave the highest lower- and middle-trapezius EMG."
+        },
+        {
+          "muscle": "traps",
+          "from": null,
+          "to": 0.2,
+          "paper": "ekstrom2003",
+          "why": "New profile; upper traps assist upward rotation; estimate."
+        }
+      ],
+      "note": "Face-down on an incline, raising a bar forward and up works the front delts and the lower/middle traps that hold the shoulder blades.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:car-drivers",
+      "applies_to": [
+        "Car Drivers"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No study of the exercise."
+      },
+      "emg": {
+        "status": "none",
+        "papers": [],
+        "summary": "No EMG of a plate 'steering wheel' hold; it is an isometric front-raise hold at shoulder height with small rotations."
+      },
+      "searches": [
+        "(\"front raise*\"[tiab] OR \"frontal raise*\"[tiab] OR \"upright row*\"[tiab] OR \"shrug*\"[tiab] OR \"rear delt*\"[tiab] OR \"face pull*\"[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR ultrasound[tiab] OR MRI[tiab])",
+        "(lateral raise[tiab] OR lateral raises[tiab] OR \"side-lying lateral\"[tiab] OR \"lying lateral\"[tiab]) AND (deltoid[tiab])"
+      ],
+      "credits": {
+        "front delt": 0.5,
+        "side delt": 0.15,
+        "forearms": 0.2,
+        "traps": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "front delt",
+          "from": null,
+          "to": 0.5,
+          "paper": "coratella2020",
+          "why": "New profile; the arms are held in a front-raise position (anterior delt), but as an isometric hold with light plates it is a weak per-set stimulus. Estimate."
+        },
+        {
+          "muscle": "side delt",
+          "from": null,
+          "to": 0.15,
+          "paper": "coratella2020",
+          "why": "New profile; frontal raise involves little medial deltoid. Estimate."
+        },
+        {
+          "muscle": "forearms",
+          "from": null,
+          "to": 0.2,
+          "paper": "coratella2020",
+          "why": "New profile; plate grip and rotation. Estimate, not measured."
+        },
+        {
+          "muscle": "traps",
+          "from": null,
+          "to": 0.1,
+          "paper": "coratella2020",
+          "why": "New profile; matches front-raise. Estimate."
+        }
+      ],
+      "note": "Holding a plate out front and turning it like a steering wheel is mainly a front-delt hold. As a static hold it counts as about half a set.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:around-the-world",
+      "applies_to": [
+        "Around The Worlds"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No study of the exercise."
+      },
+      "emg": {
+        "status": "analog",
+        "papers": [
+          "campos2020",
+          "marchetti2011"
+        ],
+        "summary": "Lying on a bench, sweeping dumbbells from the thighs to overhead with arms held level: a fly-type hold for the pecs and front delt (fly: front delt 18.8% MVIC, side 3.4%) finishing in a pullover position (pec > lat)."
+      },
+      "searches": [
+        "(\"front raise*\"[tiab] OR \"frontal raise*\"[tiab] OR \"upright row*\"[tiab] OR \"shrug*\"[tiab] OR \"rear delt*\"[tiab] OR \"face pull*\"[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR ultrasound[tiab] OR MRI[tiab])"
+      ],
+      "credits": {
+        "chest": 0.6,
+        "front delt": 0.35,
+        "lats": 0.15
+      },
+      "changes": [
+        {
+          "muscle": "chest",
+          "from": null,
+          "to": 0.6,
+          "paper": "campos2020",
+          "why": "New profile; analog to a light dumbbell fly/pullover; load is limited by the long lever, so less than a fly. Estimate."
+        },
+        {
+          "muscle": "front delt",
+          "from": null,
+          "to": 0.35,
+          "paper": "campos2020",
+          "why": "New profile; dumbbell fly front-delt EMG (18.8% MVIC), same as the fly profile's 0.35."
+        },
+        {
+          "muscle": "lats",
+          "from": null,
+          "to": 0.15,
+          "paper": "marchetti2011",
+          "why": "New profile; the overhead end resembles a pullover, where the pec dominated the lat. Estimate."
+        }
+      ],
+      "note": "A light fly-and-pullover sweep: mostly chest, some front delt. Lever length keeps the weight light.",
+      "confidence": "low"
+    }
+  ],
+  "unresolved": [
+    "Reinold et al. 2007 J Athl Train 42(4):464-9 (PMID 18174934, PMC2140071) directly supports the rear-delt finding (prone full can: posterior 87%, middle 63% MVIC; empty can middle 77%; full can middle 52%, posterior 38%) but has no DOI in PubMed, Europe PMC or Crossref, so it is not cited.",
+    "Tsuruike & Ellenbecker 2019 (PMID 31803526) scaption in standing/quadruped/prone with deltoid EMG: no DOI found, not cited.",
+    "Townsend 1991 (PMID 1867334, doi 10.1177/036354659101900309) recorded all three deltoid heads during prone horizontal abduction, but the abstract gives no head-specific numbers; full text not open access.",
+    "Schoenfeld 2013 middle-deltoid values on the reverse fly machine are only in the paywalled results.",
+    "campos2020 is currently cited on front-raise, scaption and rear-delt-raise but it only tested bench press, dumbbell fly, shoulder press and lateral raise — it is not direct EMG for those three profiles.",
+    "One-Arm Incline Lateral Raise (side-lying on an incline): no EMG or growth study found for the side-lying lateral raise; kept under lateral-raise. Tsuruike 2023 (side-lying isometric abduction) measured middle deltoid but its numbers are for scapular positioning, not usable for credits.",
+    "No study measured front or rear delt growth from lateral raises; the 0.25/0.25 helper credits remain EMG-based.",
+    "Andersen 2014 measured fibre CSA by biopsy (not whole-muscle size) after a mixed programme; no whole-muscle trapezius growth study of shrugs alone was found."
+  ]
+}

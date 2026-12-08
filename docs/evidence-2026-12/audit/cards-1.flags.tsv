@@ -1,0 +1,26 @@
+OED_back-lever	TAGS	Back lever tagged chest and shoulders as primary; lats and lower traps are the working muscles, chest is stretched not trained.	tags lats+middle back / biceps+abdominals+forearms+shoulders
+Bench_Press_-_Powerlifting	TAGS	Bench press tagged triceps as primary and chest as secondary; chest is the primary mover of a bench press.	tags chest / triceps+shoulders
+Bench_Press_with_Chains	TAGS	Bench press tagged triceps as primary and chest as secondary; chest is the primary mover of a bench press.	tags chest / triceps+shoulders
+Board_Press	TAGS	Partial-range bench press tagged triceps as primary and chest as secondary; chest is the primary mover.	tags chest / triceps+shoulders
+Pin_Presses	TAGS	Pin press (bench variant) tagged triceps as primary and chest as secondary; chest is the primary mover.	tags chest / triceps+shoulders
+Reverse_Band_Bench_Press	TAGS	Bench press tagged triceps as primary and chest as secondary; chest is the primary mover of a bench press.	tags chest / triceps+shoulders
+Iron_Cross	TAGS	Fly-profile Iron Cross tagged shoulders primary with glutes, hamstrings, quadriceps and lower back as secondaries; none fit a chest fly.	tags chest / shoulders+traps
+Cable_Hip_Adduction	TAGS	Cable hip adduction tagged quadriceps as the only primary; adductors are the prime movers.	tags adductors / abdominals
+Smith_Machine_Hip_Raise	TAGS	Smith Machine Hip Raise tagged abdominals as primary; a hip raise is a glute exercise.	tags glutes / hamstrings
+Lunge_Pass_Through	TAGS	Lunge tagged hamstrings as primary; quadriceps and glutes are the primary movers of a lunge.	tags quadriceps+glutes / calves+hamstrings
+Flutter_Kicks	TAGS	Flutter kick tagged glutes as primary with hamstrings secondary; the abdominals are the target (profile credits abs 0.7).	tags abdominals / quadriceps
+Leg_Lift	TAGS	Lying leg lift tagged glutes as primary; the lift targets the abdominals, which the profile credits.	tags abdominals / quadriceps
+Mountain_Climbers	TAGS	Mountain climbers tagged quadriceps as the only primary with no abdominals; the moving-plank profile credits abs as the main target.	tags abdominals+shoulders / quadriceps+chest+hamstrings
+Cable_Deadlifts	TAGS	Cable deadlift is a hip hinge but tagged quadriceps as primary; glutes and hamstrings are the primary movers.	tags glutes+hamstrings / quadriceps+lower back+forearms
+Leverage_Deadlift	TAGS	Machine deadlift is a hip hinge but tagged quadriceps as primary; glutes and hamstrings are the primary movers.	tags glutes+hamstrings / quadriceps+lower back+forearms
+Band_Hip_Adductions	REPS	Band hip adduction is a rep-based isolation, given a timed hold instead of reps.	iso_lower: hyp 10–15 / str 6–10
+Cable_Hip_Adduction	REPS	Cable hip adduction is a rep-based isolation, given a timed hold instead of reps.	iso_lower: hyp 10–15 / str 6–10
+OED_machine-hip-adduction	REPS	Machine hip adduction is a machine isolation, given a timed hold instead of reps.	iso_lower: hyp 10–15 / str 6–10
+OED_side-lying-hip-adduction	REPS	Side-lying hip adduction is a rep-based isolation, given a timed hold instead of reps.	iso_lower: hyp 10–15 / str 6–10
+Thigh_Adductor	REPS	Machine thigh adductor is a machine isolation, given a timed hold instead of reps.	iso_lower: hyp 10–15 / str 6–10
+Neck_Press	PROFILE	Neck press is an overhead shoulder press variant, but it is credited as a bench press (chest 1, front delt 0.5).	shoulder/overhead press profile (front delt primary), not bench-press
+Gorilla_Chin_Crunch	PROFILE	Crunch-style abdominal move credited with the chin-up profile (lats 1, biceps 0.6); it should credit abdominals.	crunch profile (abdominals 1)
+Front_Raise_And_Pullover	PROFILE	A pullover trains chest and lats, but it is credited as a front raise (front delt 1, chest 0.15).	pullover / chest-and-lats profile, not front-raise
+Wind_Sprints	PROFILE	Sprint conditioning credited to the leg-raise profile with abdominals 0.85; sprints load the legs, not the abs.	a sprint or plyometric profile (leg muscles), not leg-raise
+Close-Grip_EZ_Bar_Curl	EQUIPMENT	Name says EZ bar but equipment is listed as barbell.	e-z curl bar
+Bodyweight_Flyes	EQUIPMENT	Name says bodyweight but equipment is listed as e-z curl bar.	body only

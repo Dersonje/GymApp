@@ -1,0 +1,3653 @@
+{
+ "searched": "Dec 2026",
+ "profiles": {
+  "rollout": {
+   "credits": {
+    "abdominals": 1,
+    "lats": 0.2,
+    "triceps": 0.1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "takai2017"
+    ],
+    "measured": [
+     "abdominals"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "escamilla2010",
+     "escamilla2006b",
+     "escamilla2006",
+     "youdas2008",
+     "cugliari2017",
+     "calatayud2017"
+    ]
+   },
+   "note": "Roll-outs were the only core training shown to thicken the rectus abdominis in athletes (Takai 2017), and they top abdominal EMG rankings. Lats and triceps hold the arms overhead."
+  },
+  "dead-hang": {
+   "credits": {
+    "forearms": 0.6,
+    "lats": 0.1
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "andersen2026",
+     "boyes2017",
+     "wong2024"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "koukoubis1995",
+     "exel2023",
+     "ferreruris2023"
+    ]
+   },
+   "note": "A timed grip hold: the finger flexors run near two-thirds of maximum (Koukoubis 1995), but held grip grows the forearm less reliably than dynamic wrist work (Wong 2024), so a hang is 0.6 of a set."
+  },
+  "loaded-carry": {
+   "credits": {
+    "forearms": 0.6,
+    "traps": 0.6,
+    "abdominals": 0.3,
+    "lower back": 0.25,
+    "glutes": 0.1,
+    "quadriceps": 0.1,
+    "calves": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "ellestad2024",
+     "mcgill2009"
+    ]
+   },
+   "basis": [
+    "wong2024"
+   ],
+   "note": "A timed grip-and-brace set. Walking raises trunk muscle activity above standing with the same load (Ellestad 2024); grip is a held squeeze, so forearms count 0.6. No study has measured the traps during a carry."
+  },
+  "hammer-curl": {
+   "credits": {
+    "biceps": 0.9,
+    "forearms": 0.35
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "kobayashi2026"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "coratella2023",
+     "kleiber2015",
+     "chen2026"
+    ]
+   },
+   "note": "Still an elbow-flexor set. The neutral grip is the strongest position, but it does not work the brachioradialis harder than a palms-up curl (Coratella 2023); curls of any grip grow it (Kobayashi 2026)."
+  },
+  "reverse-curl": {
+   "credits": {
+    "biceps": 0.7,
+    "forearms": 0.45
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "kobayashi2026"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "coratella2023",
+     "kleiber2015",
+     "chen2026"
+    ]
+   },
+   "note": "Palms-down weakens the biceps (19% less activity, Coratella 2023), so the brachioradialis carries a bigger share of a lighter load; its own activity is not higher. The wrist extensors also hold the wrist straight."
+  },
+  "romanian-deadlift": {
+   "credits": {
+    "hamstrings": 0.85,
+    "glutes": 0.65,
+    "adductors": 0.45,
+    "lower back": 0.45,
+    "forearms": 0.25,
+    "traps": 0.15
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "crawford2025",
+     "morin2025",
+     "kassiano2025"
+    ],
+    "measured": [
+     "hamstrings"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "mcallister2014",
+     "delgado2019",
+     "mccurdy2018",
+     "coratella2022b",
+     "lee2018"
+    ]
+   },
+   "basis": [
+    "bourne2017",
+    "breed2026",
+    "collings2023"
+   ],
+   "note": "Direct trials: RDL/stiff-leg deadlifts grew the hamstrings about as much as Nordics (Crawford 2025, Morin 2025). Glutes work hard by EMG but their growth wasn't measured."
+  },
+  "good-morning": {
+   "credits": {
+    "hamstrings": 0.7,
+    "lower back": 0.6,
+    "glutes": 0.45,
+    "adductors": 0.35
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "mcallister2014",
+     "vigotsky2015",
+     "ebben2009"
+    ]
+   },
+   "note": "Same hinge as the RDL with the bar on the back. No growth study; EMG puts its hamstring work a step below the RDL."
+  },
+  "sumo-deadlift": {
+   "credits": {
+    "glutes": 0.65,
+    "adductors": 0.6,
+    "quadriceps": 0.5,
+    "hamstrings": 0.45,
+    "lower back": 0.6,
+    "traps": 0.35,
+    "forearms": 0.35,
+    "lats": 0.2
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "escamilla2002",
+     "hanen2025"
+    ]
+   },
+   "basis": [
+    "gundersen2025",
+    "collings2026"
+   ],
+   "note": "Wide stance moves work toward the quads and adductors and away from the hamstrings compared with a conventional pull (EMG only)."
+  },
+  "trap-bar-deadlift": {
+   "credits": {
+    "quadriceps": 0.6,
+    "glutes": 0.6,
+    "hamstrings": 0.4,
+    "adductors": 0.45,
+    "lower back": 0.55,
+    "traps": 0.4,
+    "forearms": 0.35
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "hagerupsen2024"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "andersen2018",
+     "jo2022"
+    ]
+   },
+   "basis": [
+    "gundersen2025"
+   ],
+   "note": "Trap-bar pulls are more knee-dominant than straight-bar deadlifts: less hamstring, more quad, and they matched half squats for leg lean mass over 8 weeks."
+  },
+  "rack-pull": {
+   "credits": {
+    "lower back": 0.7,
+    "traps": 0.55,
+    "glutes": 0.5,
+    "hamstrings": 0.35,
+    "forearms": 0.4,
+    "lats": 0.25,
+    "middle back": 0.25
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   }
+  },
+  "deadlift": {
+   "credits": {
+    "lower back": 0.7,
+    "glutes": 0.6,
+    "hamstrings": 0.5,
+    "adductors": 0.5,
+    "quadriceps": 0.35,
+    "traps": 0.35,
+    "forearms": 0.35,
+    "lats": 0.2,
+    "middle back": 0.2
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "wilson2019",
+     "berglund2017"
+    ],
+    "measured": [
+     "quadriceps",
+     "lower back"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "escamilla2002",
+     "mcallister2014",
+     "andersen2018",
+     "hanen2025",
+     "lee2018"
+    ]
+   },
+   "basis": [
+    "pratt2020",
+    "collings2026"
+   ],
+   "note": "Thigh thickness grew in a deadlift-only trial, but in untrained men where even hip thrusts grew quads; quad credit kept modest. Glute and hamstring numbers still rest on EMG. A double-overhand or hook grip works the forearm more than a mixed grip (Pratt 2020)."
+  },
+  "back-extension": {
+   "credits": {
+    "lower back": 0.7,
+    "hamstrings": 0.85,
+    "glutes": 0.6,
+    "adductors": 0.2
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "bourne2017"
+    ],
+    "measured": [
+     "hamstrings"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "bourne2017b",
+     "lariviere2011",
+     "cuthbert2021"
+    ]
+   },
+   "basis": [
+    "sahinis2025"
+   ],
+   "note": "Bourne 2017: 10 weeks of 45° back extensions grew the hamstrings (biceps femoris long head) even more than Nordics. The glutes do much of the work; the lower back holds the spine."
+  },
+  "seated-leg-curl": {
+   "credits": {
+    "hamstrings": 1,
+    "calves": 0.1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "maeo2021",
+     "kassiano2025"
+    ],
+    "measured": [
+     "hamstrings"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "ebben2009",
+     "stevens2022"
+    ]
+   },
+   "note": "A seated curl (hips bent, hamstrings long). Seated curls grew the hamstrings more than lying ones (14% vs 9%, Maeo 2021). Bands go light at the stretched end, so push close to failure."
+  },
+  "hip-thrust": {
+   "credits": {
+    "glutes": 1,
+    "hamstrings": 0.1,
+    "adductors": 0.25,
+    "quadriceps": 0.15
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "plotkin2023",
+     "wilson2019"
+    ],
+    "measured": [
+     "glutes",
+     "quadriceps",
+     "adductors",
+     "hamstrings"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "contreras2015",
+     "andersen2018",
+     "delgado2019",
+     "kennedy2024",
+     "selkowitz2013"
+    ]
+   },
+   "basis": [
+    "krauseneto2025"
+   ],
+   "note": "Hip thrusts grew the glutes as much as squats (Plotkin 2023) but barely touched the hamstrings or thighs. Bridges hit the glutes at least as hard by EMG."
+  },
+  "glute-kickback": {
+   "credits": {
+    "glutes": 0.9,
+    "hamstrings": 0.3
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "attarieh2026"
+    ],
+    "measured": [
+     "glutes"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "selkowitz2013",
+     "stevens2022",
+     "stien2021"
+    ]
+   },
+   "note": "Isolated hip extension grew the glute max 9% in 10 weeks with a cable (Attarieh 2026). Bodyweight-only kickbacks are light: take sets near failure or add a band or cable."
+  },
+  "kneeling-squat": {
+   "credits": {
+    "glutes": 0.9,
+    "adductors": 0.4,
+    "hamstrings": 0.2,
+    "lower back": 0.3
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   }
+  },
+  "bench-press": {
+   "credits": {
+    "chest": 1,
+    "triceps": 0.4,
+    "front delt": 0.5,
+    "side delt": 0.05
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "ogasawara2013",
+     "ogasawara2012",
+     "brandao2020",
+     "lanza2024",
+     "kikuchi2017"
+    ],
+    "measured": [
+     "chest",
+     "triceps",
+     "front delt",
+     "side delt"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "campos2020",
+     "welsch2005",
+     "lauver2016",
+     "christian2023",
+     "gottschall2018"
+    ]
+   },
+   "note": "MRI shows bench-only training grows the chest most, plus triceps and front delt; the side delt barely grew (Lanza 2024). Barbell and dumbbell versions activate the chest alike."
+  },
+  "incline-press": {
+   "credits": {
+    "chest": 1,
+    "front delt": 0.65,
+    "triceps": 0.5,
+    "side delt": 0.1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "chaves2020"
+    ],
+    "measured": [
+     "chest"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "rodriguezridao2020",
+     "lauver2016",
+     "luczak2013",
+     "christian2023",
+     "campos2020"
+    ]
+   },
+   "note": "Incline pressing grew the upper chest more than flat (Chaves 2020). Front-delt work rises with the bench angle — dumbbell incline sits between flat bench and shoulder press (Luczak 2013)."
+  },
+  "decline-press": {
+   "credits": {
+    "chest": 1,
+    "triceps": 0.5,
+    "front delt": 0.3
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "lauver2016",
+     "christian2023"
+    ]
+   },
+   "note": "EMG only: a decline press works the lower chest as hard as a flat bench and uses less front delt than an incline press. No growth study of decline pressing exists."
+  },
+  "fly": {
+   "credits": {
+    "chest": 1,
+    "front delt": 0.35,
+    "biceps": 0.05
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "pinto2025"
+    ],
+    "measured": [
+     "chest"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "welsch2005",
+     "campos2020"
+    ]
+   },
+   "note": "Pec-deck flyes alone grew the whole chest (Pinto 2025); dumbbell flyes activate the chest about as much as a bench press, over a shorter part of each rep (Welsch 2005)."
+  },
+  "handstand-push-up": {
+   "credits": {
+    "front delt": 1,
+    "triceps": 0.6,
+    "side delt": 0.45,
+    "traps": 0.25,
+    "chest": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   }
+  },
+  "press-behind-neck": {
+   "credits": {
+    "front delt": 0.85,
+    "side delt": 0.65,
+    "triceps": 0.5,
+    "rear delt": 0.2,
+    "traps": 0.25
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "coratella2022",
+     "padovan2026",
+     "campos2020"
+    ]
+   },
+   "note": "EMG only: pressing from behind the head shifts work from the front delt and chest toward the rear delt, upper traps and triceps (Coratella 2022; Padovan 2025)."
+  },
+  "arnold-press": {
+   "credits": {
+    "front delt": 1,
+    "side delt": 0.55,
+    "triceps": 0.4,
+    "traps": 0.2
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   }
+  },
+  "overhead-press": {
+   "credits": {
+    "front delt": 1,
+    "side delt": 0.5,
+    "triceps": 0.5,
+    "traps": 0.25,
+    "rear delt": 0.1,
+    "abdominals": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "campos2020",
+     "coratella2022",
+     "saeterbakken2013",
+     "luczak2013",
+     "padovan2026"
+    ]
+   },
+   "basis": [
+    "lanza2024"
+   ],
+   "note": "EMG only: the front delt does most of the work, the side delt about half. Standing and dumbbell versions activate the delts more than seated barbell (Saeterbakken 2013)."
+  },
+  "pullover": {
+   "credits": {
+    "chest": 0.55,
+    "lats": 0.5,
+    "triceps": 0.3,
+    "front delt": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "marchetti2011",
+     "teixeira2022"
+    ]
+   },
+   "note": "EMG only: the pullover works the chest at least as much as the lats, and which one depends on shoulder angle (Marchetti 2011; Teixeira 2022)."
+  },
+  "supported-row": {
+   "credits": {
+    "middle back": 1,
+    "lats": 0.8,
+    "biceps": 0.45,
+    "rear delt": 0.45,
+    "traps": 0.3,
+    "forearms": 0.2
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "mannarino2021"
+    ],
+    "measured": [
+     "biceps"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "fischer2025",
+     "lehman2004",
+     "padovan2026b"
+    ]
+   },
+   "note": "The chest pad removes the lower-back work, leaving mid-back, lats and rear delts. The biceps share is measured growth; the back numbers come from muscle-activity studies."
+  },
+  "one-arm-row": {
+   "credits": {
+    "lats": 0.9,
+    "middle back": 0.9,
+    "biceps": 0.5,
+    "rear delt": 0.35,
+    "traps": 0.25,
+    "forearms": 0.2
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "mannarino2021"
+    ],
+    "measured": [
+     "biceps"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "andersen2012",
+     "lehman2004",
+     "saeterbakken2015",
+     "fenwick2009"
+    ]
+   },
+   "note": "Mid and lower traps work harder than the upper traps here. The biceps share is measured growth (about half a curl); the back credits are from muscle-activity studies."
+  },
+  "inverted-row": {
+   "credits": {
+    "middle back": 1,
+    "lats": 0.8,
+    "biceps": 0.5,
+    "rear delt": 0.4,
+    "traps": 0.25,
+    "forearms": 0.2,
+    "lower back": 0.15,
+    "abdominals": 0.1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "mannarino2021"
+    ],
+    "measured": [
+     "biceps"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "youdas2016",
+     "youdas2020",
+     "fenwick2009"
+    ]
+   },
+   "basis": [
+    "difonza2026"
+   ],
+   "note": "Among the rows tested, this one produced the most lat activity and loaded the lower back least, though the body still braces like a plank. The biceps share is measured growth; the back numbers come from muscle-activity studies."
+  },
+  "bent-over-row": {
+   "credits": {
+    "middle back": 1,
+    "lats": 0.8,
+    "biceps": 0.45,
+    "rear delt": 0.45,
+    "traps": 0.3,
+    "lower back": 0.4,
+    "forearms": 0.25
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "mannarino2021"
+    ],
+    "measured": [
+     "biceps"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "fenwick2009",
+     "saeterbakken2015",
+     "lehman2004",
+     "padovan2026b"
+    ]
+   },
+   "basis": [
+    "paoli2016",
+    "zhu2025"
+   ],
+   "note": "The biceps share is measured growth (about half a curl). The back credits come from muscle-activity studies, since no trial has measured back growth from rows. The lower back works hard holding the hinge: 34% more than a machine row."
+  },
+  "scapular-retraction": {
+   "credits": {
+    "middle back": 0.8,
+    "traps": 0.4,
+    "lats": 0.2
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "kara2021",
+     "park2013"
+    ]
+   },
+   "note": "A short-range blade squeeze. The mid-traps do most of the work, and the upper traps join in more as the arms rise. The credits are based on muscle activity only."
+  },
+  "rear-delt-raise": {
+   "credits": {
+    "rear delt": 1,
+    "side delt": 0.5,
+    "middle back": 0.35,
+    "traps": 0.15
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "reinold2004",
+     "schoenfeld2013",
+     "kumar2018"
+    ]
+   },
+   "basis": [
+    "rabello2024"
+   ],
+   "note": "The rear delt drives the arm out to the side from a bent-over position, but EMG shows the side delt works nearly as hard (87% vs 88% of max). Counts as a full rear-delt set and half a side-delt set."
+  },
+  "lying-lateral-raise": {
+   "credits": {
+    "rear delt": 1,
+    "side delt": 0.5,
+    "middle back": 0.35,
+    "traps": 0.15
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "reinold2004",
+     "kumar2018"
+    ]
+   },
+   "basis": [
+    "rabello2024"
+   ],
+   "note": "Chest-down on a bench with the arm raised to the side is a rear-delt raise, not a lateral raise: EMG puts the rear delt first and the side delt close behind (Reinold 2004)."
+  },
+  "lateral-raise": {
+   "credits": {
+    "side delt": 1,
+    "front delt": 0.25,
+    "rear delt": 0.25,
+    "traps": 0.3
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "larsen2025"
+    ],
+    "measured": [
+     "side delt"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "campos2020",
+     "coratella2020",
+     "andersen2008"
+    ]
+   },
+   "note": "Lateral raises alone grew the side delt 3.3–4.6% in 8 weeks (Larsen 2025). The upper traps work hard too — about as hard as in a shrug by EMG — so they get a small credit."
+  },
+  "rear-delt-row": {
+   "credits": {
+    "rear delt": 1,
+    "middle back": 0.7,
+    "lats": 0.3,
+    "traps": 0.3,
+    "biceps": 0.3,
+    "side delt": 0.15,
+    "forearms": 0.15
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "padovan2026b",
+     "lehman2004"
+    ]
+   }
+  },
+  "upright-row": {
+   "credits": {
+    "side delt": 0.75,
+    "traps": 0.6,
+    "front delt": 0.4,
+    "biceps": 0.2,
+    "forearms": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "mcallister2013",
+     "andersen2008"
+    ]
+   }
+  },
+  "scaption": {
+   "credits": {
+    "side delt": 0.85,
+    "front delt": 0.6,
+    "traps": 0.15
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   }
+  },
+  "front-raise": {
+   "credits": {
+    "front delt": 1,
+    "side delt": 0.3,
+    "chest": 0.15,
+    "traps": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "coratella2020"
+    ]
+   }
+  },
+  "external-rotation": {
+   "credits": {
+    "rear delt": 0.6,
+    "middle back": 0.2
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "alizadehkhaiyat2015",
+     "reinold2004"
+    ]
+   }
+  },
+  "shrug": {
+   "credits": {
+    "traps": 1,
+    "forearms": 0.25
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "andersen2014b"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "ekstrom2003",
+     "andersen2008"
+    ]
+   }
+  },
+  "front-squat": {
+   "credits": {
+    "quadriceps": 1,
+    "glutes": 0.85,
+    "adductors": 0.75,
+    "lower back": 0.3,
+    "abdominals": 0.2,
+    "hamstrings": 0.1
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "kubo2019",
+     "bloomquist2013"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "gullett2009",
+     "contreras2016",
+     "yavuz2015",
+     "coratella2021"
+    ]
+   },
+   "note": "Front and back squats activate the legs alike in EMG studies; the front squat leans more on the vastus medialis and upper-back/erector bracing and less on the hamstrings."
+  },
+  "wide-squat": {
+   "credits": {
+    "quadriceps": 0.9,
+    "adductors": 0.9,
+    "glutes": 0.85,
+    "lower back": 0.3,
+    "hamstrings": 0.1
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "kubo2019",
+     "plotkin2023"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "mccaw1999",
+     "coratella2021",
+     "larsen2021",
+     "lee2026"
+    ]
+   },
+   "note": "Widening the stance raises adductor and glute activity in EMG studies without isolating any part of the quads. No growth trial has compared stance widths."
+  },
+  "lunge": {
+   "credits": {
+    "quadriceps": 1,
+    "glutes": 0.8,
+    "adductors": 0.55,
+    "hamstrings": 0.15,
+    "calves": 0.05
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "amanuma2025",
+     "kubo2019"
+    ],
+    "measured": [
+     "quadriceps"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "mausehund2019",
+     "mccurdy2021",
+     "escamilla2025",
+     "muyor2020"
+    ]
+   },
+   "basis": [
+    "collings2023",
+    "arakawa2023",
+    "collings2026"
+   ],
+   "note": "Lunges grew the quads (including rectus femoris) as much as a leg press. Per leg, split squats load the hip extensors more than back squats. Variants differ in EMG, not in measured growth."
+  },
+  "lateral-lunge": {
+   "credits": {
+    "quadriceps": 0.8,
+    "adductors": 0.9,
+    "glutes": 0.6,
+    "hamstrings": 0.1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "nunez2018"
+    ],
+    "measured": [
+     "quadriceps",
+     "adductors"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "lopezdecelis2024"
+    ]
+   },
+   "note": "MRI: lateral lunges grew the adductor magnus (+11%) and vastus medialis more than half squats, but the outer quad less. Glutes were not measured."
+  },
+  "sissy-squat": {
+   "credits": {
+    "quadriceps": 1
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "larsen2025b",
+     "kinoshita2026"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "note": "A sissy squat is a knee extension with the hip open. Leg-extension studies show that hip position grows the rectus femoris best; no study has tested the sissy squat itself."
+  },
+  "hip-adduction": {
+   "credits": {
+    "adductors": 1,
+    "abdominals": 0.3
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "alonsofernandez2022",
+     "alonsocalvete2021"
+    ],
+    "measured": [
+     "adductors"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "serner2014"
+    ]
+   },
+   "basis": [
+    "collings2026"
+   ],
+   "note": "The Copenhagen adduction loads every adductor harder than any other exercise tested and grew adductor thickness ~18% in 8 weeks. The abs and glutes work, but only lightly."
+  },
+  "standing-calf": {
+   "credits": {
+    "calves": 1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "kinoshita2023",
+     "kassiano2024",
+     "nunes2020"
+    ],
+    "measured": [
+     "calves"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "gentil2020",
+     "riemann2011",
+     "hebertlosier2012",
+     "kovacs2024"
+    ]
+   },
+   "note": "Straight-knee raises train all three calf muscles. Toes-out grew the inner gastrocnemius more and toes-in the outer head, so varying foot position spreads the growth."
+  },
+  "seated-calf": {
+   "credits": {
+    "calves": 0.4
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "kinoshita2023"
+    ],
+    "measured": [
+     "calves"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "kovacs2024",
+     "hebertlosier2012"
+    ]
+   },
+   "note": "Knee bent at 90 degrees, the gastrocnemius is switched off (EMG −35%) and barely grows; this is a soleus exercise and counts as under half a calf set."
+  },
+  "overhead-triceps": {
+   "credits": {
+    "triceps": 1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "maeo2023"
+    ],
+    "measured": [
+     "triceps"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "davidson2010",
+     "kholinne2018"
+    ]
+   },
+   "note": "Overhead extensions grew the triceps about 1.4x as much as the same work with the arm at your side (Maeo 2023), most of all the long head; EMG agrees the long head works harder with the arm raised."
+  },
+  "triceps-extension": {
+   "credits": {
+    "triceps": 0.9
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "brandao2020",
+     "maeo2023"
+    ],
+    "measured": [
+     "triceps"
+    ]
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "kholinne2018",
+     "davidson2010"
+    ]
+   },
+   "note": "Lying extensions alone grew the triceps, including the long head that bench pressing missed (Brandão 2020). A full triceps set, a touch below overhead work, which grew it most (Maeo 2023)."
+  },
+  "kickback": {
+   "credits": {
+    "triceps": 0.8,
+    "rear delt": 0.1
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "maeo2023"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "serbest2026"
+    ]
+   },
+   "note": "No kickback training study exists. Arm-at-side extensions grew the triceps about 0.7x as much as overhead work (Maeo 2023), and the kickback shortens the long head further — a discounted triceps set."
+  },
+  "close-grip-press": {
+   "credits": {
+    "chest": 0.85,
+    "triceps": 0.6,
+    "front delt": 0.45,
+    "side delt": 0.05
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "ogasawara2013",
+     "brandao2020"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "saeterbakken2017",
+     "saeterbakken2021",
+     "tanimoto2023",
+     "larsen2020",
+     "cogley2005",
+     "intziegianni2026"
+    ]
+   },
+   "note": "Narrowing the grip barely changes chest or triceps activity versus a normal bench — only a wide grip lowers triceps (Saeterbakken 2017/2021). Treat it as a bench press with a little extra triceps."
+  },
+  "triceps-dip": {
+   "credits": {
+    "triceps": 1,
+    "front delt": 0.35,
+    "chest": 0.3
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "mckenzie2022"
+    ]
+   },
+   "note": "Bench dips are triceps-dominant with little chest or front-delt work (McKenzie 2022 EMG); bar dips work everything harder. No training study has measured growth from dips."
+  },
+  "chest-dip": {
+   "credits": {
+    "chest": 0.9,
+    "triceps": 0.8,
+    "front delt": 0.45
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "mckenzie2022"
+    ]
+   },
+   "note": "Bar and ring dips load the chest, front delts and triceps more than bench dips; rings add the most chest (McKenzie 2022 EMG). No growth study yet, so these numbers are estimates."
+  },
+  "curl": {
+   "credits": {
+    "biceps": 1,
+    "forearms": 0.35
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "mannarino2021",
+     "pedrosa2023",
+     "kobayashi2026",
+     "nunes2020b",
+     "attarieh2025",
+     "larsen2026",
+     "zabaletakorta2023"
+    ],
+    "measured": [
+     "biceps",
+     "forearms"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "coratella2023",
+     "croskery2026"
+    ]
+   },
+   "note": "All curl styles grow the arm flexors about equally (incline vs preacher +17.6% vs +19.2%, Kobayashi 2026); incline leans slightly to biceps, preacher to brachialis. The same MRI study found curls grow the brachioradialis too, hence the forearm credit."
+  },
+  "leg-raise": {
+   "credits": {
+    "abdominals": 0.85,
+    "forearms": 0.15,
+    "lats": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "escamilla2006b"
+    ]
+   },
+   "note": "Hanging knee/leg raises rank among the strongest abdominal EMG exercises (Escamilla 2006), but much of the lift is hip flexion, which the app does not track. No growth study yet."
+  },
+  "crunch": {
+   "credits": {
+    "abdominals": 1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "rutkowskakucharska2018"
+    ],
+    "measured": [
+     "abdominals"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "escamilla2006",
+     "escamilla2010",
+     "clark2003",
+     "burden2013",
+     "juker1998",
+     "pereira2017",
+     "workman2008"
+    ]
+   },
+   "note": "Spine-flexion crunches keep the work on the abs with little hip-flexor help (Juker 1998, Escamilla 2010). A 4-week curl-up programme increased rectus abdominis CSA on MRI."
+  },
+  "sit-up": {
+   "credits": {
+    "abdominals": 0.85
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "juker1998",
+     "sullivan2015",
+     "burden2013",
+     "parfrey2008",
+     "kim2016",
+     "escamilla2006",
+     "escamilla2006b"
+    ]
+   },
+   "note": "The first part of a sit-up is a crunch. Past that, the hip flexors take over (psoas 15-35% vs <10% in curl-ups), and anchoring the feet makes it worse. A 3/4 sit-up with free feet keeps most of the set on the abs."
+  },
+  "oblique": {
+   "credits": {
+    "abdominals": 0.7
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "kinney2020"
+    ]
+   },
+   "note": "Side bends load the obliques through lateral flexion. They hit the obliques hard but the rectus abdominis little, so they count below a crunch for the whole abdominal wall."
+  },
+  "plank": {
+   "credits": {
+    "abdominals": 0.35
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "takai2017",
+     "hoshikawa2013",
+     "kong2015"
+    ],
+    "measured": [
+     "abdominals"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "calatayud2017",
+     "park2019",
+     "pereira2017",
+     "escamilla2010"
+    ]
+   },
+   "note": "Planks are a weak growth stimulus: plank programmes grew the deep obliques but not the rectus abdominis (Takai 2017, Hoshikawa 2013). Useful for bracing; counts about a third of an ab set."
+  },
+  "neck": {
+   "credits": {
+    "neck": 1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "conley1997",
+     "maeda1994",
+     "kramer2013"
+    ],
+    "measured": [
+     "neck"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "rivard2017",
+     "kumar2002"
+    ]
+   },
+   "note": "Direct neck work is required: 12 weeks of head extensions grew the neck extensors about 24% (MRI), while squats, deadlifts and rows grew the neck not at all (Conley 1997)."
+  },
+  "knee-flexion-bw": {
+   "credits": {
+    "hamstrings": 1,
+    "calves": 0.1,
+    "glutes": 0.15
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "bourne2017",
+     "morin2025",
+     "crawford2025"
+    ],
+    "measured": [
+     "hamstrings"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "mcallister2014",
+     "bourne2017b",
+     "narouei2018",
+     "stevens2022"
+    ]
+   },
+   "basis": [
+    "sahinis2025"
+   ],
+   "note": "Nordic-type raises are top-tier hamstring work: 11% hamstring growth in 9 weeks (Morin 2025), mostly in the semitendinosus."
+  },
+  "push-up": {
+   "credits": {
+    "chest": 1,
+    "triceps": 0.5,
+    "front delt": 0.5,
+    "abdominals": 0.15
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "kikuchi2017",
+     "kotarsky2018"
+    ],
+    "measured": [
+     "chest",
+     "triceps"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "youdas2010b",
+     "cogley2005",
+     "gottschall2018",
+     "intziegianni2026",
+     "herrington2015",
+     "freeman2006"
+    ]
+   },
+   "note": "A push-up taken close to failure grew the chest and triceps as much as a bench press (Kikuchi 2017). Hands-elevated versions are lighter, so take them nearer failure."
+  },
+  "chin-up": {
+   "credits": {
+    "lats": 1,
+    "biceps": 0.6,
+    "middle back": 0.4,
+    "forearms": 0.3,
+    "rear delt": 0.15,
+    "abdominals": 0.1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "gentil2015",
+     "li2025"
+    ],
+    "measured": [
+     "biceps"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "youdas2010",
+     "dickie2017",
+     "doma2013",
+     "lusk2010"
+    ]
+   },
+   "note": "Biceps work is real but its size is unproven: one pulldown study grew the arms like curls, another found no change. Back growth from chin-ups has never been measured — the lat credit rests on EMG."
+  },
+  "pull-up": {
+   "credits": {
+    "lats": 1,
+    "biceps": 0.5,
+    "middle back": 0.45,
+    "forearms": 0.3,
+    "rear delt": 0.2,
+    "traps": 0.1,
+    "abdominals": 0.1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "gentil2015",
+     "li2025"
+    ],
+    "measured": [
+     "biceps"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "youdas2010",
+     "dickie2017",
+     "snarr2017",
+     "andersen2014",
+     "lusk2010",
+     "signorile2002",
+     "sperandei2009",
+     "pouly2026"
+    ]
+   },
+   "basis": [
+    "paoli2016"
+   ],
+   "note": "Lat and back credits come from muscle-activity studies; no trial has measured back growth from pull-ups. Grip width barely matters; an overhand grip adds mid-trap work. Band assistance shifts load, not muscles."
+  },
+  "squat": {
+   "credits": {
+    "quadriceps": 1,
+    "glutes": 0.85,
+    "adductors": 0.8,
+    "lower back": 0.3,
+    "hamstrings": 0.1,
+    "abdominals": 0.1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "kubo2019",
+     "plotkin2023",
+     "bloomquist2013",
+     "kinoshita2026"
+    ],
+    "measured": [
+     "quadriceps",
+     "glutes",
+     "adductors",
+     "hamstrings"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "caterisano2002",
+     "contreras2016",
+     "gullett2009",
+     "yavuz2015",
+     "coratella2021",
+     "mccaw1999",
+     "larsen2021"
+    ]
+   },
+   "basis": [
+    "collings2026"
+   ],
+   "note": "MRI studies: squats grow quads, adductors and glute max, not hamstrings. Going deep matters: full-depth squats grew the thigh more than half squats and shift more work to the glutes."
+  },
+  "hip-abduction": {
+   "credits": {
+    "abductors": 1,
+    "glutes": 0.45
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "attarieh2026"
+    ],
+    "measured": [
+     "abductors",
+     "glutes"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "distefano2009",
+     "mcbeth2012",
+     "dealmeidapaz2022",
+     "selkowitz2013",
+     "bolgla2005"
+    ]
+   },
+   "basis": [
+    "moore2020"
+   ],
+   "note": "MRI: abduction training grew glute med/min and also the upper glute max. Side-lying abduction gives the highest glute-med activity of common rehab exercises."
+  }
+ },
+ "added": [
+  {
+   "credits": {
+    "abdominals": 0.7
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "clark2003",
+     "kim2016",
+     "park2019",
+     "youdas2008",
+     "escamilla2006b"
+    ]
+   },
+   "note": "Lying leg raises and reverse crunches work the abs less than curl-ups (Clark 2003) and lean on the untracked hip flexors (Kim 2016), so they count a bit under a crunch.",
+   "id": "lying-leg-raise",
+   "names": [
+    "Bent-Knee Hip Raise",
+    "Decline Reverse Crunch",
+    "Flat Bench Leg Pull-In",
+    "Flat Bench Lying Leg Raise",
+    "Flutter Kicks",
+    "Leg Lift",
+    "Leg Pull-In",
+    "Reverse Crunch",
+    "Seated Flat Bench Leg Pull-In",
+    "Seated Leg Tucks",
+    "Bottoms Up"
+   ],
+   "section": "core and neck splits"
+  },
+  {
+   "credits": {
+    "abdominals": 0.8,
+    "lats": 0.1
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "takai2017"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "escamilla2010",
+     "escamilla2006b",
+     "cugliari2017"
+    ]
+   },
+   "note": "Pikes and knee tucks from a plank (ball, wheel or straps) rank close to roll-outs for abdominal EMG, with some lat work. Butt-Ups and suspended reverse crunches sit here.",
+   "id": "plank-pike-tuck",
+   "names": [
+    "Butt-Ups",
+    "Suspended Reverse Crunch"
+   ],
+   "section": "core and neck splits"
+  },
+  {
+   "credits": {
+    "abdominals": 0.4,
+    "front delt": 0.1
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "takai2017",
+     "hoshikawa2013"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "escamilla2010"
+    ]
+   },
+   "note": "Moving planks (mountain climbers, spider crawls) are mostly conditioning. Plank-type training has not grown the rectus abdominis, so they count well under a crunch.",
+   "id": "moving-plank",
+   "names": [
+    "Mountain Climbers",
+    "Spider Crawl"
+   ],
+   "section": "core and neck splits"
+  },
+  {
+   "credits": {
+    "abdominals": 0.6,
+    "lats": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "mcgill1991",
+     "andersson2002"
+    ]
+   },
+   "note": "Twisting works the obliques (and lats) but barely the rectus abdominis (McGill 1991; Andersson 2002), so a set counts as just over half an abdominal set.",
+   "id": "trunk-rotation",
+   "names": [
+    "Plate Twist",
+    "Russian Twist",
+    "Seated Barbell Twist",
+    "Landmine 180's",
+    "Spell Caster"
+   ],
+   "section": "core and neck splits"
+  },
+  {
+   "credits": {
+    "abdominals": 0.45
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "takai2017",
+     "hoshikawa2013"
+    ],
+    "measured": [
+     "abdominals"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "kinney2020",
+     "juker1998",
+     "garciajaen2026",
+     "calatayud2017"
+    ]
+   },
+   "note": "Side planks hit the obliques far harder than front planks (Kinney 2020: internal oblique 107% MVC) with little hip-flexor work, but the rectus abdominis did not grow from plank programmes.",
+   "id": "side-bridge",
+   "names": [
+    "Side Bridge"
+   ],
+   "section": "core and neck splits"
+  },
+  {
+   "credits": {
+    "neck": 1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "kumar2002",
+     "rivard2017"
+    ]
+   },
+   "note": "Self-resisted isometric holds load the same neck muscles (Kumar 2002), but only dynamic neck training has been shown to grow them. The credit is kept at 1.0 for lack of contrary data.",
+   "id": "neck-isometric",
+   "names": [
+    "Isometric Neck Exercise - Front And Back",
+    "Isometric Neck Exercise - Sides"
+   ],
+   "section": "core and neck splits"
+  },
+  {
+   "credits": {
+    "forearms": 1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "andrushko2018",
+     "matsuse2011"
+    ],
+    "measured": [
+     "forearms"
+    ]
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "note": "Direct wrist-flexor work. Eccentric wrist-flexion training grew the wrist flexors 7.1% in four weeks (Andrushko 2018). Finger curls work the same flexor mass through a longer range.",
+   "id": "wrist-flexion-curl",
+   "names": [
+    "Palms-Up Barbell Wrist Curl Over A Bench",
+    "Palms-Up Dumbbell Wrist Curl Over A Bench",
+    "Seated Dumbbell Palms-Up Wrist Curl",
+    "Seated One-Arm Dumbbell Palms-Up Wrist Curl",
+    "Seated Palm-Up Barbell Wrist Curl",
+    "Standing Palms-Up Barbell Behind The Back Wrist Curl",
+    "Finger Curls"
+   ],
+   "section": "forearms and grip"
+  },
+  {
+   "credits": {
+    "forearms": 1
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "matsuse2011"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "note": "Direct work for the wrist extensors on the back of the forearm. They are smaller than the flexors and grew about half as much in the one training study that measured both (Matsuse 2011).",
+   "id": "wrist-extension-curl",
+   "names": [
+    "Palms-Down Dumbbell Wrist Curl Over A Bench",
+    "Palms-Down Wrist Curl Over A Bench",
+    "Seated Dumbbell Palms-Down Wrist Curl",
+    "Seated One-Arm Dumbbell Palms-Down Wrist Curl",
+    "Seated Palms-Down Barbell Wrist Curl"
+   ],
+   "section": "forearms and grip"
+  },
+  {
+   "credits": {
+    "forearms": 1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "fukunaga2023"
+    ]
+   },
+   "note": "Rotation against a lever works the pronators/supinators and a good share of the forearm flexors (band pronation hit pronator teres 73% MVC, Fukunaga 2023). No growth study; counted as forearm work.",
+   "id": "forearm-rotation",
+   "names": [
+    "Dumbbell Lying Pronation",
+    "Dumbbell Lying Supination",
+    "Wrist Rotations with Straight Bar"
+   ],
+   "section": "forearms and grip"
+  },
+  {
+   "credits": {
+    "forearms": 0.6
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "boyes2017",
+     "farthing2005",
+     "wong2024",
+     "wong2025",
+     "andersen2026"
+    ],
+    "measured": [
+     "forearms"
+    ]
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "ferreruris2023"
+    ]
+   },
+   "note": "A static squeeze or pinch builds grip strength reliably but forearm size only sometimes: in 179 people only cuff-restricted gripping grew the forearm (Wong 2024). Counted as 0.6 of a set.",
+   "id": "grip-hold",
+   "names": [
+    "Plate Pinch",
+    "Standing Olympic Plate Hand Squeeze"
+   ],
+   "section": "forearms and grip"
+  },
+  {
+   "credits": {
+    "forearms": 1
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "andrushko2018",
+     "matsuse2011"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "note": "Rolling up works the wrist extensors (palms down) or flexors (palms up) concentrically and lowering works them eccentrically, while the fingers hold the handle. A full forearm set; no study of the roller itself.",
+   "id": "wrist-roller",
+   "names": [
+    "Wrist Roller"
+   ],
+   "section": "forearms and grip"
+  },
+  {
+   "credits": {
+    "hamstrings": 0.8,
+    "calves": 0.1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "maeo2021",
+     "cadeo2023"
+    ],
+    "measured": [
+     "hamstrings"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "vinstrup2017"
+    ]
+   },
+   "basis": [
+    "sahinis2025"
+   ],
+   "note": "A prone leg curl with a partner as the weight. Lying flat grew the hamstrings less than seated curls (9% vs 14%, Maeo 2021).",
+   "id": "prone-leg-curl",
+   "names": [
+    "Prone Manual Hamstring"
+   ],
+   "section": "leg-curl variants"
+  },
+  {
+   "credits": {
+    "hamstrings": 0.5,
+    "glutes": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "ferricaruana2022"
+    ]
+   },
+   "note": "Light hamstring work: slider curls drew far less hamstring activity than Nordics. Counts as about half a set.",
+   "id": "slider-leg-curl",
+   "names": [
+    "Platform Hamstring Slides"
+   ],
+   "section": "leg-curl variants"
+  },
+  {
+   "credits": {
+    "traps": 0.4,
+    "lower back": 0.35,
+    "glutes": 0.3,
+    "forearms": 0.2,
+    "quadriceps": 0.15,
+    "hamstrings": 0.15,
+    "middle back": 0.15,
+    "calves": 0.1,
+    "front delt": 0.1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "helland2017",
+     "suchomel2022"
+    ],
+    "measured": [
+     "quadriceps",
+     "hamstrings"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "geisler2023",
+     "nagao2021"
+    ]
+   },
+   "basis": [
+    "ramirezcampillo2022"
+   ],
+   "note": "Power work. Two training studies found cleans, snatches and their pulls did not grow the thigh muscles, so this counts little toward hypertrophy volume; traps and erectors get the most.",
+   "id": "olympic-pull",
+   "names": [
+    "Power Clean",
+    "Dumbbell Clean",
+    "Snatch Pull"
+   ],
+   "section": "Olympic lifts, strongman, sleds, conditioning"
+  },
+  {
+   "credits": {
+    "glutes": 0.5,
+    "hamstrings": 0.45,
+    "lower back": 0.3,
+    "quadriceps": 0.15,
+    "front delt": 0.15,
+    "forearms": 0.15,
+    "abdominals": 0.1
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "chen2018"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "mcgill2012",
+     "zebis2013",
+     "delmonte2020",
+     "lyons2017"
+    ]
+   },
+   "note": "A light, fast hip hinge: glutes and hamstrings reach high EMG (McGill 2012, Zebis 2013) but no study has measured growth from swings, so it counts as about half a hinge set.",
+   "id": "kettlebell-swing",
+   "names": [
+    "Vertical Swing"
+   ],
+   "section": "Olympic lifts, strongman, sleds, conditioning"
+  },
+  {
+   "credits": {
+    "lower back": 0.5,
+    "glutes": 0.5,
+    "quadriceps": 0.35,
+    "hamstrings": 0.3,
+    "adductors": 0.25,
+    "middle back": 0.25,
+    "biceps": 0.25,
+    "forearms": 0.25,
+    "traps": 0.2,
+    "abdominals": 0.15
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "winwood2015"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "mcgill2009"
+    ]
+   },
+   "note": "A heavy squat-to-hinge with a bear hug. EMG shows hips then back drive it (McGill 2009); with no growth data it counts as about half a set for glutes and lower back.",
+   "id": "strongman-load",
+   "names": [
+    "Atlas Stones",
+    "Atlas Stone Trainer",
+    "Keg Load",
+    "Sandbag Load"
+   ],
+   "section": "Olympic lifts, strongman, sleds, conditioning"
+  },
+  {
+   "credits": {
+    "glutes": 0.45,
+    "quadriceps": 0.4,
+    "lower back": 0.4,
+    "hamstrings": 0.25,
+    "front delt": 0.25,
+    "triceps": 0.2,
+    "traps": 0.2,
+    "chest": 0.15,
+    "forearms": 0.15,
+    "calves": 0.1
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "winwood2015"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "mcgill2009"
+    ]
+   },
+   "note": "Hip-and-knee drive followed by a push. No study has measured growth from flips, so it counts as under half a set for each muscle involved.",
+   "id": "tire-flip",
+   "names": [
+    "Tire Flip"
+   ],
+   "section": "Olympic lifts, strongman, sleds, conditioning"
+  },
+  {
+   "credits": {
+    "glutes": 0.45,
+    "quadriceps": 0.4,
+    "lower back": 0.35,
+    "hamstrings": 0.25,
+    "traps": 0.25,
+    "forearms": 0.3,
+    "adductors": 0.15,
+    "calves": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "note": "Each step is a short heavy pull plus a step-up. No studies exist, so this is an estimate.",
+   "id": "power-stairs",
+   "names": [
+    "Power Stairs"
+   ],
+   "section": "Olympic lifts, strongman, sleds, conditioning"
+  },
+  {
+   "credits": {
+    "lower back": 0.35,
+    "abdominals": 0.3,
+    "biceps": 0.3,
+    "middle back": 0.25,
+    "quadriceps": 0.2,
+    "glutes": 0.2,
+    "traps": 0.2,
+    "forearms": 0.2,
+    "calves": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "mcgill2009"
+    ]
+   },
+   "note": "A front-hold carry. Carries load the trunk hard (McGill 2009) but grow little, so every credit here is low.",
+   "id": "front-hold-carry",
+   "names": [
+    "Conan's Wheel"
+   ],
+   "section": "Olympic lifts, strongman, sleds, conditioning"
+  },
+  {
+   "credits": {
+    "quadriceps": 0.5,
+    "glutes": 0.4,
+    "calves": 0.35,
+    "hamstrings": 0.1,
+    "abdominals": 0.1,
+    "front delt": 0.1,
+    "triceps": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "maddigan2014"
+    ]
+   },
+   "basis": [
+    "schoenfeld2017b",
+    "dasilva2025"
+   ],
+   "note": "Quad EMG matches a hard squat set (Maddigan 2014), but no study has measured growth from sled pushes and the steps are short, so it counts as about half a quad set.",
+   "id": "sled-push",
+   "names": [
+    "Sled Push"
+   ],
+   "section": "Olympic lifts, strongman, sleds, conditioning"
+  },
+  {
+   "credits": {
+    "quadriceps": 0.35,
+    "glutes": 0.35,
+    "calves": 0.3,
+    "hamstrings": 0.15
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "macchi2025"
+    ]
+   },
+   "basis": [
+    "schoenfeld2017b",
+    "dasilva2025"
+   ],
+   "note": "Forward harness drag: a conditioning walk. Heavier sleds shift work to the quads (Macchi 2025); no growth data, so credits stay low.",
+   "id": "sled-drag-forward",
+   "names": [
+    "Sled Drag - Harness"
+   ],
+   "section": "Olympic lifts, strongman, sleds, conditioning"
+  },
+  {
+   "credits": {
+    "quadriceps": 0.55,
+    "calves": 0.2,
+    "forearms": 0.15,
+    "glutes": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "basis": [
+    "schoenfeld2017b",
+    "dasilva2025"
+   ],
+   "note": "Walking backward makes each step a knee extension, so this is a quad exercise. No studies exist; credits are an estimate.",
+   "id": "sled-drag-backward",
+   "names": [
+    "Backward Drag"
+   ],
+   "section": "Olympic lifts, strongman, sleds, conditioning"
+  },
+  {
+   "credits": {
+    "quadriceps": 0.3,
+    "front delt": 0.3,
+    "abdominals": 0.25,
+    "glutes": 0.2,
+    "triceps": 0.15,
+    "chest": 0.1,
+    "calves": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "basis": [
+    "schoenfeld2017b",
+    "dasilva2025"
+   ],
+   "note": "Crawling under load works the shoulders and trunk as much as the legs. No studies exist; credits are an estimate.",
+   "id": "sled-bear-crawl",
+   "names": [
+    "Bear Crawl Sled Drags"
+   ],
+   "section": "Olympic lifts, strongman, sleds, conditioning"
+  },
+  {
+   "credits": {
+    "chest": 0.3,
+    "front delt": 0.3,
+    "triceps": 0.25,
+    "quadriceps": 0.25,
+    "glutes": 0.2,
+    "calves": 0.2
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "basis": [
+    "schoenfeld2017b",
+    "dasilva2025"
+   ],
+   "note": "A light standing press plus a forward walk. No studies exist; neither the press nor the walk is heavy enough to count as a full set.",
+   "id": "sled-drag-press",
+   "names": [
+    "Forward Drag with Press"
+   ],
+   "section": "Olympic lifts, strongman, sleds, conditioning"
+  },
+  {
+   "credits": {
+    "quadriceps": 0.4,
+    "front delt": 0.3,
+    "side delt": 0.15,
+    "traps": 0.2,
+    "middle back": 0.2,
+    "calves": 0.15
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "basis": [
+    "schoenfeld2017b",
+    "dasilva2025"
+   ],
+   "note": "Backward walking works the quads while the arms hold the straps overhead. No studies exist; credits are an estimate.",
+   "id": "sled-overhead-walk",
+   "names": [
+    "Sled Overhead Backward Walk"
+   ],
+   "section": "Olympic lifts, strongman, sleds, conditioning"
+  },
+  {
+   "credits": {
+    "abdominals": 0.3,
+    "forearms": 0.3,
+    "lats": 0.25,
+    "lower back": 0.2,
+    "front delt": 0.2,
+    "triceps": 0.15,
+    "middle back": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "note": "A light, fast conditioning strike. No studies exist; all credits are low estimates.",
+   "id": "sledgehammer",
+   "names": [
+    "Sledgehammer Swings"
+   ],
+   "section": "Olympic lifts, strongman, sleds, conditioning"
+  },
+  {
+   "credits": {
+    "front delt": 0.35,
+    "abdominals": 0.2,
+    "forearms": 0.2,
+    "lower back": 0.15,
+    "side delt": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "calatayud2015"
+    ]
+   },
+   "basis": [
+    "cao2026"
+   ],
+   "note": "Interval conditioning. Front delts and trunk reach moderate-to-high EMG (Calatayud 2015), but training studies measured fitness, not muscle size.",
+   "id": "battle-rope",
+   "names": [
+    "Battling Ropes"
+   ],
+   "section": "Olympic lifts, strongman, sleds, conditioning"
+  },
+  {
+   "credits": {
+    "quadriceps": 0.5,
+    "glutes": 0.3,
+    "adductors": 0.2,
+    "hamstrings": 0.15,
+    "calves": 0.2
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "vissing2008",
+     "monti2020",
+     "earp2015",
+     "blazevich2003",
+     "isaacs2022",
+     "foure2011",
+     "foure2012",
+     "kubo2007"
+    ],
+    "measured": [
+     "quadriceps",
+     "hamstrings",
+     "adductors",
+     "calves"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "ebben2008",
+     "heick2020",
+     "phillips2025",
+     "earp2016"
+    ]
+   },
+   "basis": [
+    "arntz2022",
+    "ramirezcampillo2022"
+   ],
+   "note": "Jumps build the quads, but a set of 5–10 jumps is far less work than a set of squats, so it counts about half a quad set. Calf growth from jumping is inconsistent.",
+   "id": "vertical-jump",
+   "names": [
+    "Box Jump (Multiple Response)",
+    "Front Box Jump",
+    "Bench Jump",
+    "Dumbbell Seated Box Jump",
+    "Linear Depth Jump",
+    "Depth Jump Leap",
+    "Knee Tuck Jump",
+    "Rocket Jump",
+    "Quick Leap",
+    "Double Leg Butt Kick",
+    "Split Jump",
+    "Scissors Jump",
+    "Star Jump"
+   ],
+   "section": "jumps, hops and sprint drills"
+  },
+  {
+   "credits": {
+    "quadriceps": 0.4,
+    "glutes": 0.35,
+    "hamstrings": 0.25,
+    "adductors": 0.2,
+    "calves": 0.25
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "vissing2008",
+     "blazevich2003"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "gu2025"
+    ]
+   },
+   "basis": [
+    "arntz2022",
+    "trowell2022"
+   ],
+   "note": "Jumping forward shifts work from the quads toward the hips and hamstrings. Counts as a partial set for each, below a squat or a hinge.",
+   "id": "horizontal-jump-bound",
+   "names": [
+    "Standing Long Jump",
+    "Alternate Leg Diagonal Bound",
+    "Box Skip"
+   ],
+   "section": "jumps, hops and sprint drills"
+  },
+  {
+   "credits": {
+    "quadriceps": 0.4,
+    "glutes": 0.3,
+    "abductors": 0.3,
+    "adductors": 0.25,
+    "calves": 0.2,
+    "hamstrings": 0.1
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "vissing2008"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "heick2020"
+    ]
+   },
+   "basis": [
+    "arntz2022"
+   ],
+   "note": "Side-to-side jumps work the glute medius hard (85–103% of max in one study), but jumps are a light growth stimulus per set. Counts as a partial set for quads, glutes and hip abductors/adductors.",
+   "id": "lateral-jump",
+   "names": [
+    "Lateral Bound",
+    "Lateral Box Jump",
+    "Lateral Cone Hops",
+    "Side Standing Long Jump",
+    "Single-Leg Lateral Hop",
+    "Side to Side Box Shuffle",
+    "Side Hop-Sprint",
+    "Stride Jump Crossover",
+    "Single-Leg Stride Jump"
+   ],
+   "section": "jumps, hops and sprint drills"
+  },
+  {
+   "credits": {
+    "quadriceps": 0.35,
+    "calves": 0.3,
+    "glutes": 0.25,
+    "hamstrings": 0.15,
+    "adductors": 0.1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "kubo2007",
+     "foure2011",
+     "foure2012"
+    ],
+    "measured": [
+     "calves"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "ebben2008",
+     "struminger2013",
+     "heick2020"
+    ]
+   },
+   "basis": [
+    "arntz2022",
+    "trowell2022"
+   ],
+   "note": "Quick, low hops are mostly ankle and calf work with a light quad stimulus. Hurdle hops do not count as a hamstring set.",
+   "id": "hop",
+   "names": [
+    "Front Cone Hops (or hurdle hops)",
+    "Hurdle Hops"
+   ],
+   "section": "jumps, hops and sprint drills"
+  },
+  {
+   "credits": {
+    "quadriceps": 0.45,
+    "glutes": 0.35,
+    "calves": 0.3,
+    "hamstrings": 0.2,
+    "abductors": 0.15,
+    "adductors": 0.15
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "vissing2008",
+     "kubo2007"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "struminger2013",
+     "gu2025"
+    ]
+   },
+   "basis": [
+    "arntz2022"
+   ],
+   "note": "Single-leg hops load each leg harder than two-leg jumps and drew the highest glute and hamstring activity in one comparison. Still a partial set.",
+   "id": "single-leg-hop",
+   "names": [
+    "Single-Leg Hop Progression",
+    "Single Leg Push-off"
+   ],
+   "section": "jumps, hops and sprint drills"
+  },
+  {
+   "credits": {
+    "hamstrings": 0.15,
+    "quadriceps": 0.15,
+    "glutes": 0.15,
+    "calves": 0.15
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "thurlow2025",
+     "blazevich2003"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "note": "Fast-feet and short sprint drills train speed, not size. They count as a small fraction of a set for the legs.",
+   "id": "short-sprint-drill",
+   "names": [
+    "Bench Sprint",
+    "Single-Cone Sprint Drill"
+   ],
+   "section": "jumps, hops and sprint drills"
+  },
+  {
+   "credits": {
+    "hamstrings": 0.1,
+    "calves": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "basis": [
+    "trowell2022"
+   ],
+   "note": "Technique drills teach sprint mechanics and load the muscles less than running does. They count only a token amount for hamstrings and calves.",
+   "id": "sprint-technique-drill",
+   "names": [
+    "Linear 3-Part Start Technique",
+    "Linear Acceleration Wall Drill",
+    "Moving Claw Series",
+    "Carioca Quick Step",
+    "Single Leg Butt Kick",
+    "Fast Skipping"
+   ],
+   "section": "jumps, hops and sprint drills"
+  },
+  {
+   "credits": {},
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "note": "A coordination drill for sprint arm action with no load; it does not count toward any muscle's volume.",
+   "id": "arm-drill",
+   "names": [
+    "Kneeling Arm Drill"
+   ],
+   "section": "jumps, hops and sprint drills"
+  },
+  {
+   "credits": {
+    "chest": 0.9,
+    "front delt": 0.65,
+    "triceps": 0.55,
+    "traps": 0.1,
+    "abdominals": 0.15
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "kikuchi2017"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "lin2026"
+    ]
+   },
+   "note": "Raising the feet shifts work toward the front delts, triceps and upper traps, like an incline press (Lin 2026).",
+   "id": "feet-elevated-push-up",
+   "names": [
+    "Decline Push-Up",
+    "Push-Ups With Feet Elevated"
+   ],
+   "section": "push-up variants and explosive pushes"
+  },
+  {
+   "credits": {
+    "chest": 0.9,
+    "triceps": 0.75,
+    "front delt": 0.5,
+    "abdominals": 0.15
+   },
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "kikuchi2017"
+    ],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "cogley2005",
+     "youdas2010b",
+     "intziegianni2026",
+     "gottschall2018"
+    ]
+   },
+   "note": "Close hands raise triceps and chest activity compared with wide hands (Cogley 2005; Intziegianni 2026).",
+   "id": "close-grip-push-up",
+   "names": [
+    "Incline Push-Up Close-Grip"
+   ],
+   "section": "push-up variants and explosive pushes"
+  },
+  {
+   "credits": {
+    "chest": 1,
+    "triceps": 0.6,
+    "front delt": 0.5,
+    "abdominals": 0.5,
+    "biceps": 0.1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "kohiruimaki2019"
+    ],
+    "measured": [
+     "triceps",
+     "biceps",
+     "abdominals"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "kohiruimaki2019",
+     "lin2026"
+    ]
+   },
+   "note": "Suspended push-ups alone grew the triceps 16% and the rectus abdominis 27% in 8 weeks (Kohiruimaki 2019) — they count as real ab work too.",
+   "id": "suspended-push-up",
+   "names": [
+    "Suspended Push-Up"
+   ],
+   "section": "push-up variants and explosive pushes"
+  },
+  {
+   "credits": {
+    "chest": 0.5,
+    "triceps": 0.35,
+    "front delt": 0.3,
+    "abdominals": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "garciamasso2011",
+     "freeman2006"
+    ]
+   },
+   "basis": [
+    "garciacarrillo2023"
+   ],
+   "note": "Explosive pushes train power. High muscle activity, but sets are short and far from failure, so each counts as about half a chest set.",
+   "id": "plyometric-push",
+   "names": [
+    "Plyo Push-up",
+    "Incline Push-Up Depth Jump",
+    "Drop Push",
+    "Heavy Bag Thrust"
+   ],
+   "section": "push-up variants and explosive pushes"
+  },
+  {
+   "credits": {
+    "lats": 0.25,
+    "middle back": 0.25,
+    "quadriceps": 0.25,
+    "glutes": 0.2,
+    "biceps": 0.1,
+    "lower back": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "note": "Conditioning work. Whole-body and low-load, so it counts as a small fraction of a back or leg set. No study measured growth or normalised muscle activity.",
+   "id": "rowing-ergometer",
+   "names": [
+    "Rowing Machine"
+   ],
+   "section": "pulls no pattern describes"
+  },
+  {
+   "credits": {
+    "lats": 1,
+    "biceps": 0.5,
+    "middle back": 0.45,
+    "forearms": 0.3,
+    "rear delt": 0.2,
+    "traps": 0.1,
+    "abdominals": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "dickie2017"
+    ]
+   },
+   "note": "A rope climb is a pull-up on ropes: rope pull-ups activated the same muscles as bar pull-ups. No study has measured growth from it.",
+   "id": "rope-climb",
+   "names": [
+    "Rope Climb",
+    "London Bridges"
+   ],
+   "section": "pulls no pattern describes"
+  },
+  {
+   "credits": {
+    "lats": 1,
+    "biceps": 0.5,
+    "middle back": 0.45,
+    "triceps": 0.35,
+    "forearms": 0.3,
+    "rear delt": 0.2,
+    "chest": 0.2,
+    "front delt": 0.2,
+    "abdominals": 0.15,
+    "traps": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "walker2023",
+     "dinunzio2019"
+    ]
+   },
+   "note": "A pull-up plus a short dip: lats and biceps on the way up, triceps and chest on the press-out. Kipping moves work from the arms to the abs.",
+   "id": "muscle-up",
+   "names": [
+    "Muscle Up",
+    "Kipping Muscle Up"
+   ],
+   "section": "pulls no pattern describes"
+  },
+  {
+   "credits": {
+    "front delt": 0.1,
+    "chest": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "intelangelo2022"
+    ]
+   },
+   "note": "Lifting the shoulder blades off the bench with straight arms trains the serratus anterior, which the app does not track. Delts and chest barely work, so it counts for little volume.",
+   "id": "scapular-protraction",
+   "names": [
+    "Barbell Incline Shoulder Raise",
+    "Dumbbell Incline Shoulder Raise",
+    "Smith Incline Shoulder Raise"
+   ],
+   "section": "shoulders: odd raises and holds"
+  },
+  {
+   "credits": {
+    "front delt": 0.8,
+    "side delt": 0.3,
+    "middle back": 0.5,
+    "traps": 0.2
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "ekstrom2003",
+     "coratella2020"
+    ]
+   },
+   "note": "Face-down on an incline, raising a bar forward and up works the front delts and the lower/middle traps that hold the shoulder blades.",
+   "id": "prone-incline-front-raise",
+   "names": [
+    "Straight Raises on Incline Bench"
+   ],
+   "section": "shoulders: odd raises and holds"
+  },
+  {
+   "credits": {
+    "front delt": 0.5,
+    "side delt": 0.15,
+    "forearms": 0.2,
+    "traps": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "none",
+    "papers": []
+   },
+   "note": "Holding a plate out front and turning it like a steering wheel is mainly a front-delt hold. As a static hold it counts as about half a set.",
+   "id": "car-drivers",
+   "names": [
+    "Car Drivers"
+   ],
+   "section": "shoulders: odd raises and holds"
+  },
+  {
+   "credits": {
+    "chest": 0.6,
+    "front delt": 0.35,
+    "lats": 0.15
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "campos2020",
+     "marchetti2011"
+    ]
+   },
+   "note": "A light fly-and-pullover sweep: mostly chest, some front delt. Lever length keeps the weight light.",
+   "id": "around-the-world",
+   "names": [
+    "Around The Worlds"
+   ],
+   "section": "shoulders: odd raises and holds"
+  },
+  {
+   "credits": {
+    "quadriceps": 0.7,
+    "glutes": 0.6,
+    "adductors": 0.55,
+    "lower back": 0.2,
+    "calves": 0.15,
+    "hamstrings": 0.1
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "coratella2018",
+     "isaacs2022"
+    ],
+    "measured": [
+     "quadriceps"
+    ]
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "caterisano2002"
+    ]
+   },
+   "note": "Jumps and speed reps build power more reliably than size; one trial grew the thigh, another found no fibre growth, so a set counts as part of a squat set.",
+   "id": "jump-squat",
+   "names": [
+    "Freehand Jump Squat",
+    "Weighted Jump Squat",
+    "Speed Box Squat",
+    "Speed Squats"
+   ],
+   "section": "jump squats, bodyweight abduction, balance"
+  },
+  {
+   "credits": {
+    "abductors": 0.75,
+    "glutes": 0.3
+   },
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "attarieh2026"
+    ],
+    "measured": [
+     "abductors",
+     "glutes"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "bolgla2005"
+    ]
+   },
+   "basis": [
+    "moore2020"
+   ],
+   "note": "Without a cable or band, standing abduction is the lightest abductor exercise measured. Add resistance or use side-lying abduction to make it a full set.",
+   "id": "standing-hip-abduction-bw",
+   "names": [
+    "Standing Hip Abduction"
+   ],
+   "section": "jump squats, bodyweight abduction, balance"
+  },
+  {
+   "credits": {
+    "calves": 0.1
+   },
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "mullaney2011"
+    ]
+   },
+   "note": "Balance work is skill training, not hypertrophy training: the calves run at about a fifth of a heel raise's activity. It counts as a token calf set.",
+   "id": "balance",
+   "names": [
+    "Balance Board"
+   ],
+   "section": "jump squats, bodyweight abduction, balance"
+  }
+ ],
+ "dropped": [
+  "forearm-isolation"
+ ],
+ "aliases": {
+  "leg-raise": [
+   "Wind Sprints"
+  ],
+  "crunch": [
+   "Air Bike",
+   "Cocoons",
+   "Janda Sit-Up"
+  ],
+  "push-up": [
+   "Isometric Wipers"
+  ]
+ },
+ "intended": {
+  "Hanging Leg Raise": "leg-raise",
+  "Hanging Pike": "leg-raise",
+  "Knee/Hip Raise On Parallel Bars": "leg-raise",
+  "Wind Sprints": "leg-raise",
+  "Bent-Knee Hip Raise": "lying-leg-raise",
+  "Decline Reverse Crunch": "lying-leg-raise",
+  "Flat Bench Leg Pull-In": "lying-leg-raise",
+  "Flat Bench Lying Leg Raise": "lying-leg-raise",
+  "Flutter Kicks": "lying-leg-raise",
+  "Leg Lift": "lying-leg-raise",
+  "Leg Pull-In": "lying-leg-raise",
+  "Reverse Crunch": "lying-leg-raise",
+  "Seated Flat Bench Leg Pull-In": "lying-leg-raise",
+  "Seated Leg Tucks": "lying-leg-raise",
+  "Bottoms Up": "lying-leg-raise",
+  "Butt-Ups": "plank-pike-tuck",
+  "Suspended Reverse Crunch": "plank-pike-tuck",
+  "Mountain Climbers": "moving-plank",
+  "Spider Crawl": "moving-plank",
+  "Cross-Body Crunch": "crunch",
+  "Crunch - Hands Overhead": "crunch",
+  "Crunch - Legs On Exercise Ball": "crunch",
+  "Crunches": "crunch",
+  "Decline Crunch": "crunch",
+  "Decline Oblique Crunch": "crunch",
+  "Elbow to Knee": "crunch",
+  "Frog Sit-Ups": "crunch",
+  "Jackknife Sit-Up": "crunch",
+  "Oblique Crunches": "crunch",
+  "Oblique Crunches - On The Floor": "crunch",
+  "Otis-Up": "crunch",
+  "Side Jackknife": "crunch",
+  "Tuck Crunch": "crunch",
+  "Air Bike": "crunch",
+  "Cocoons": "crunch",
+  "Janda Sit-Up": "crunch",
+  "3/4 Sit-Up": "sit-up",
+  "Press Sit-Up": "sit-up",
+  "Sit-Up": "sit-up",
+  "Weighted Sit-Ups - With Bands": "sit-up",
+  "Alternate Heel Touchers": "oblique",
+  "Barbell Side Bend": "oblique",
+  "Dumbbell Side Bend": "oblique",
+  "Plate Twist": "trunk-rotation",
+  "Russian Twist": "trunk-rotation",
+  "Seated Barbell Twist": "trunk-rotation",
+  "Landmine 180's": "trunk-rotation",
+  "Spell Caster": "trunk-rotation",
+  "Plank": "plank",
+  "Dead Bug": "plank",
+  "Side Bridge": "side-bridge",
+  "Lying Face Down Plate Neck Resistance": "neck",
+  "Lying Face Up Plate Neck Resistance": "neck",
+  "Seated Head Harness Neck Resistance": "neck",
+  "Isometric Neck Exercise - Front And Back": "neck-isometric",
+  "Isometric Neck Exercise - Sides": "neck-isometric",
+  "Palms-Up Barbell Wrist Curl Over A Bench": "wrist-flexion-curl",
+  "Palms-Up Dumbbell Wrist Curl Over A Bench": "wrist-flexion-curl",
+  "Seated Dumbbell Palms-Up Wrist Curl": "wrist-flexion-curl",
+  "Seated One-Arm Dumbbell Palms-Up Wrist Curl": "wrist-flexion-curl",
+  "Seated Palm-Up Barbell Wrist Curl": "wrist-flexion-curl",
+  "Standing Palms-Up Barbell Behind The Back Wrist Curl": "wrist-flexion-curl",
+  "Finger Curls": "wrist-flexion-curl",
+  "Palms-Down Dumbbell Wrist Curl Over A Bench": "wrist-extension-curl",
+  "Palms-Down Wrist Curl Over A Bench": "wrist-extension-curl",
+  "Seated Dumbbell Palms-Down Wrist Curl": "wrist-extension-curl",
+  "Seated One-Arm Dumbbell Palms-Down Wrist Curl": "wrist-extension-curl",
+  "Seated Palms-Down Barbell Wrist Curl": "wrist-extension-curl",
+  "Dumbbell Lying Pronation": "forearm-rotation",
+  "Dumbbell Lying Supination": "forearm-rotation",
+  "Wrist Rotations with Straight Bar": "forearm-rotation",
+  "Plate Pinch": "grip-hold",
+  "Standing Olympic Plate Hand Squeeze": "grip-hold",
+  "Wrist Roller": "wrist-roller",
+  "Floor Glute-Ham Raise": "knee-flexion-bw",
+  "Natural Glute Ham Raise": "knee-flexion-bw",
+  "Prone Manual Hamstring": "prone-leg-curl",
+  "Platform Hamstring Slides": "slider-leg-curl",
+  "Power Clean": "olympic-pull",
+  "Dumbbell Clean": "olympic-pull",
+  "Snatch Pull": "olympic-pull",
+  "Vertical Swing": "kettlebell-swing",
+  "Atlas Stones": "strongman-load",
+  "Atlas Stone Trainer": "strongman-load",
+  "Keg Load": "strongman-load",
+  "Sandbag Load": "strongman-load",
+  "Tire Flip": "tire-flip",
+  "Power Stairs": "power-stairs",
+  "Conan's Wheel": "front-hold-carry",
+  "Sled Push": "sled-push",
+  "Sled Drag - Harness": "sled-drag-forward",
+  "Backward Drag": "sled-drag-backward",
+  "Bear Crawl Sled Drags": "sled-bear-crawl",
+  "Forward Drag with Press": "sled-drag-press",
+  "Sled Overhead Backward Walk": "sled-overhead-walk",
+  "Sledgehammer Swings": "sledgehammer",
+  "Battling Ropes": "battle-rope",
+  "Box Jump (Multiple Response)": "vertical-jump",
+  "Front Box Jump": "vertical-jump",
+  "Bench Jump": "vertical-jump",
+  "Dumbbell Seated Box Jump": "vertical-jump",
+  "Linear Depth Jump": "vertical-jump",
+  "Depth Jump Leap": "vertical-jump",
+  "Knee Tuck Jump": "vertical-jump",
+  "Rocket Jump": "vertical-jump",
+  "Quick Leap": "vertical-jump",
+  "Double Leg Butt Kick": "vertical-jump",
+  "Split Jump": "vertical-jump",
+  "Scissors Jump": "vertical-jump",
+  "Star Jump": "vertical-jump",
+  "Standing Long Jump": "horizontal-jump-bound",
+  "Alternate Leg Diagonal Bound": "horizontal-jump-bound",
+  "Box Skip": "horizontal-jump-bound",
+  "Lateral Bound": "lateral-jump",
+  "Lateral Box Jump": "lateral-jump",
+  "Lateral Cone Hops": "lateral-jump",
+  "Side Standing Long Jump": "lateral-jump",
+  "Single-Leg Lateral Hop": "lateral-jump",
+  "Side to Side Box Shuffle": "lateral-jump",
+  "Side Hop-Sprint": "lateral-jump",
+  "Stride Jump Crossover": "lateral-jump",
+  "Single-Leg Stride Jump": "lateral-jump",
+  "Front Cone Hops (or hurdle hops)": "hop",
+  "Hurdle Hops": "hop",
+  "Single-Leg Hop Progression": "single-leg-hop",
+  "Single Leg Push-off": "single-leg-hop",
+  "Bench Sprint": "short-sprint-drill",
+  "Single-Cone Sprint Drill": "short-sprint-drill",
+  "Linear 3-Part Start Technique": "sprint-technique-drill",
+  "Linear Acceleration Wall Drill": "sprint-technique-drill",
+  "Moving Claw Series": "sprint-technique-drill",
+  "Carioca Quick Step": "sprint-technique-drill",
+  "Single Leg Butt Kick": "sprint-technique-drill",
+  "Fast Skipping": "sprint-technique-drill",
+  "Kneeling Arm Drill": "arm-drill",
+  "Body-Up": "push-up",
+  "Clock Push-Up": "push-up",
+  "Incline Push-Up": "push-up",
+  "Incline Push-Up Medium": "push-up",
+  "Incline Push-Up Reverse Grip": "push-up",
+  "Incline Push-Up Wide": "push-up",
+  "Push Up to Side Plank": "push-up",
+  "Push-Up Wide": "push-up",
+  "Pushups": "push-up",
+  "Pushups (Close and Wide Hand Positions)": "push-up",
+  "Single-Arm Push-Up": "push-up",
+  "Decline Push-Up": "feet-elevated-push-up",
+  "Push-Ups With Feet Elevated": "feet-elevated-push-up",
+  "Incline Push-Up Close-Grip": "close-grip-push-up",
+  "Suspended Push-Up": "suspended-push-up",
+  "Plyo Push-up": "plyometric-push",
+  "Incline Push-Up Depth Jump": "plyometric-push",
+  "Drop Push": "plyometric-push",
+  "Heavy Bag Thrust": "plyometric-push",
+  "Chin-Up": "chin-up",
+  "Gironda Sternum Chins": "chin-up",
+  "Gorilla Chin/Crunch": "chin-up",
+  "Mixed Grip Chin": "chin-up",
+  "One Arm Chin-Up": "chin-up",
+  "Side To Side Chins": "chin-up",
+  "Rowing Machine": "rowing-ergometer",
+  "Band Assisted Pull-Up": "pull-up",
+  "Pullups": "pull-up",
+  "Rocky Pull-Ups/Pulldowns": "pull-up",
+  "V-Bar Pullup": "pull-up",
+  "Weighted Pull Ups": "pull-up",
+  "Wide-Grip Rear Pull-Up": "pull-up",
+  "Rope Climb": "rope-climb",
+  "London Bridges": "rope-climb",
+  "Muscle Up": "muscle-up",
+  "Kipping Muscle Up": "muscle-up",
+  "Barbell Incline Shoulder Raise": "scapular-protraction",
+  "Dumbbell Incline Shoulder Raise": "scapular-protraction",
+  "Smith Incline Shoulder Raise": "scapular-protraction",
+  "Straight Raises on Incline Bench": "prone-incline-front-raise",
+  "Car Drivers": "car-drivers",
+  "Around The Worlds": "around-the-world",
+  "Barbell Full Squat": "squat",
+  "Barbell Hack Squat": "squat",
+  "Barbell Squat": "squat",
+  "Barbell Squat To A Bench": "squat",
+  "Bodyweight Squat": "squat",
+  "Box Squat": "squat",
+  "Box Squat with Bands": "squat",
+  "Box Squat with Chains": "squat",
+  "Dumbbell Squat": "squat",
+  "Dumbbell Squat To A Bench": "squat",
+  "Jefferson Squats": "squat",
+  "Narrow Stance Squats": "squat",
+  "One Leg Barbell Squat": "squat",
+  "Reverse Band Box Squat": "squat",
+  "Reverse Band Power Squat": "squat",
+  "Single-Leg High Box Squat": "squat",
+  "Squat with Bands": "squat",
+  "Squat with Chains": "squat",
+  "Squat with Plate Movers": "squat",
+  "Weighted Squat": "squat",
+  "Freehand Jump Squat": "jump-squat",
+  "Weighted Jump Squat": "jump-squat",
+  "Speed Box Squat": "jump-squat",
+  "Speed Squats": "jump-squat",
+  "Side-Lying Hip Abduction": "hip-abduction",
+  "Standing Hip Abduction": "standing-hip-abduction-bw",
+  "Balance Board": "balance",
+  "Isometric Wipers": "push-up",
+  "Barbell Rear Delt Row": "rear-delt-row",
+  "Bent Over Dumbbell Rear Delt Raise With Head On Bench": "rear-delt-raise",
+  "Dumbbell Lying One-Arm Rear Lateral Raise": "rear-delt-raise",
+  "Dumbbell Lying Rear Lateral Raise": "rear-delt-raise",
+  "Lying Rear Delt Raise": "rear-delt-raise",
+  "Reverse Flyes": "rear-delt-raise",
+  "Reverse Flyes With External Rotation": "rear-delt-raise",
+  "Seated Bent-Over Rear Delt Raise": "rear-delt-raise",
+  "Sled Reverse Flye": "rear-delt-raise",
+  "Dumbbell One-Arm Upright Row": "upright-row",
+  "Standing Dumbbell Upright Row": "upright-row",
+  "Upright Barbell Row": "upright-row",
+  "Lying One-Arm Lateral Raise": "lying-lateral-raise",
+  "Alternating Deltoid Raise": "lateral-raise",
+  "Dumbbell Raise": "lateral-raise",
+  "One-Arm Incline Lateral Raise": "lateral-raise",
+  "One-Arm Side Laterals": "lateral-raise",
+  "Power Partials": "lateral-raise",
+  "Seated Side Lateral Raise": "lateral-raise",
+  "Side Lateral Raise": "lateral-raise",
+  "Side Laterals to Front Raise": "lateral-raise",
+  "Dumbbell Scaption": "scaption",
+  "Front Dumbbell Raise": "front-raise",
+  "Front Incline Dumbbell Raise": "front-raise",
+  "Front Plate Raise": "front-raise",
+  "Front Raise And Pullover": "front-raise",
+  "Front Two-Dumbbell Raise": "front-raise",
+  "Single Dumbbell Raise": "front-raise",
+  "Standing Dumbbell Straight-Arm Front Delt Raise Above Head": "front-raise",
+  "Standing Front Barbell Raise Over Head": "front-raise",
+  "Cuban Press": "external-rotation",
+  "External Rotation": "external-rotation",
+  "Middle Back Shrug": "scapular-retraction",
+  "Scapular Pull-Up": "scapular-retraction",
+  "Barbell Shrug": "shrug",
+  "Barbell Shrug Behind The Back": "shrug",
+  "Dumbbell Shrug": "shrug",
+  "Seated Bent-Over One-Arm Dumbbell Triceps Extension": "kickback",
+  "Seated Bent-Over Two-Arm Dumbbell Triceps Extension": "kickback",
+  "Standing Bent-Over One-Arm Dumbbell Triceps Extension": "kickback",
+  "Standing Bent-Over Two-Arm Dumbbell Triceps Extension": "kickback",
+  "Tricep Dumbbell Kickback": "kickback",
+  "Dumbbell One-Arm Triceps Extension": "overhead-triceps",
+  "Seated Triceps Press": "overhead-triceps",
+  "Sled Overhead Triceps Extension": "overhead-triceps",
+  "Standing Dumbbell Triceps Extension": "overhead-triceps",
+  "Standing One-Arm Dumbbell Triceps Extension": "overhead-triceps",
+  "Standing Overhead Barbell Triceps Extension": "overhead-triceps",
+  "Standing Towel Triceps Extension": "overhead-triceps",
+  "Body Tricep Press": "triceps-extension",
+  "Chain Handle Extension": "triceps-extension",
+  "Decline Close-Grip Bench To Skull Crusher": "triceps-extension",
+  "Decline Dumbbell Triceps Extension": "triceps-extension",
+  "Decline EZ Bar Triceps Extension": "triceps-extension",
+  "Dumbbell Tricep Extension -Pronated Grip": "triceps-extension",
+  "EZ-Bar Skullcrusher": "triceps-extension",
+  "Incline Barbell Triceps Extension": "triceps-extension",
+  "JM Press": "triceps-extension",
+  "Lying Close-Grip Barbell Triceps Extension Behind The Head": "triceps-extension",
+  "Lying Close-Grip Barbell Triceps Press To Chin": "triceps-extension",
+  "Lying Dumbbell Tricep Extension": "triceps-extension",
+  "Lying Triceps Press": "triceps-extension",
+  "One Arm Pronated Dumbbell Triceps Extension": "triceps-extension",
+  "One Arm Supinated Dumbbell Triceps Extension": "triceps-extension",
+  "Tate Press": "triceps-extension",
+  "Close-Grip Barbell Bench Press": "close-grip-press",
+  "Close-Grip Dumbbell Press": "close-grip-press",
+  "Close-Grip EZ-Bar Press": "close-grip-press",
+  "Close-Grip Push-Up off of a Dumbbell": "close-grip-press",
+  "Push-Ups - Close Triceps Position": "close-grip-press",
+  "Reverse Triceps Bench Press": "close-grip-press",
+  "Bench Dips": "triceps-dip",
+  "Dips - Triceps Version": "triceps-dip",
+  "Weighted Bench Dip": "triceps-dip",
+  "Dips - Chest Version": "chest-dip",
+  "Parallel Bar Dip": "chest-dip",
+  "Ring Dips": "chest-dip",
+  "Bodyweight Flyes": "fly",
+  "Crucifix": "fly",
+  "Decline Dumbbell Flyes": "fly",
+  "Dumbbell Flyes": "fly",
+  "Incline Dumbbell Flyes": "fly",
+  "Incline Dumbbell Flyes - With A Twist": "fly",
+  "Iron Cross": "fly",
+  "Isometric Chest Squeezes": "fly",
+  "One-Arm Flat Bench Dumbbell Flye": "fly",
+  "Svend Press": "fly",
+  "Barbell Incline Bench Press - Medium Grip": "incline-press",
+  "Hammer Grip Incline DB Bench Press": "incline-press",
+  "Incline Dumbbell Bench With Palms Facing In": "incline-press",
+  "Incline Dumbbell Press": "incline-press",
+  "Decline Barbell Bench Press": "decline-press",
+  "Decline Dumbbell Bench Press": "decline-press",
+  "Wide-Grip Decline Barbell Bench Press": "decline-press",
+  "Handstand Push-Ups": "handstand-push-up",
+  "Barbell Bench Press - Medium Grip": "bench-press",
+  "Barbell Guillotine Bench Press": "bench-press",
+  "Bench Press - Powerlifting": "bench-press",
+  "Bench Press with Chains": "bench-press",
+  "Board Press": "bench-press",
+  "Chain Press": "bench-press",
+  "Dumbbell Bench Press": "bench-press",
+  "Dumbbell Bench Press with Neutral Grip": "bench-press",
+  "Dumbbell Floor Press": "bench-press",
+  "Floor Press": "bench-press",
+  "Floor Press with Chains": "bench-press",
+  "Neck Press": "bench-press",
+  "One Arm Dumbbell Bench Press": "bench-press",
+  "One Arm Floor Press": "bench-press",
+  "Pin Presses": "bench-press",
+  "Reverse Band Bench Press": "bench-press",
+  "Wide-Grip Barbell Bench Press": "bench-press",
+  "Bradford/Rocky Presses": "press-behind-neck",
+  "Standing Barbell Press Behind Neck": "press-behind-neck",
+  "Standing Bradford Press": "press-behind-neck",
+  "Arnold Dumbbell Press": "arnold-press",
+  "Anti-Gravity Press": "overhead-press",
+  "Barbell Shoulder Press": "overhead-press",
+  "Circus Bell": "overhead-press",
+  "Clean and Press": "overhead-press",
+  "Dumbbell One-Arm Shoulder Press": "overhead-press",
+  "Dumbbell Shoulder Press": "overhead-press",
+  "Landmine Linear Jammer": "overhead-press",
+  "Log Lift": "overhead-press",
+  "Seated Barbell Military Press": "overhead-press",
+  "Seated Dumbbell Press": "overhead-press",
+  "See-Saw Press (Alternating Side Press)": "overhead-press",
+  "Single-Arm Linear Jammer": "overhead-press",
+  "Squat Jerk": "overhead-press",
+  "Standing Alternating Dumbbell Press": "overhead-press",
+  "Standing Dumbbell Press": "overhead-press",
+  "Standing Military Press": "overhead-press",
+  "Standing Palm-In One-Arm Dumbbell Press": "overhead-press",
+  "Standing Palms-In Dumbbell Press": "overhead-press",
+  "Bent-Arm Barbell Pullover": "pullover",
+  "Bent-Arm Dumbbell Pullover": "pullover",
+  "Straight-Arm Dumbbell Pullover": "pullover",
+  "Wide-Grip Decline Barbell Pullover": "pullover",
+  "Dead Hang": "dead-hang",
+  "Dumbbell Incline Row": "supported-row",
+  "Incline Bench Pull": "supported-row",
+  "Lying Cambered Barbell Row": "supported-row",
+  "Straight Bar Bench Mid Rows": "supported-row",
+  "Bent Over One-Arm Long Bar Row": "one-arm-row",
+  "One-Arm Dumbbell Row": "one-arm-row",
+  "One-Arm Long Bar Row": "one-arm-row",
+  "Bodyweight Mid Row": "inverted-row",
+  "Inverted Row": "inverted-row",
+  "Inverted Row with Straps": "inverted-row",
+  "Suspended Row": "inverted-row",
+  "Bent Over Barbell Row": "bent-over-row",
+  "Bent Over Two-Arm Long Bar Row": "bent-over-row",
+  "Bent Over Two-Dumbbell Row": "bent-over-row",
+  "Bent Over Two-Dumbbell Row With Palms In": "bent-over-row",
+  "Reverse Grip Bent-Over Rows": "bent-over-row",
+  "Sled Row": "bent-over-row",
+  "T-Bar Row with Handle": "bent-over-row",
+  "Seated Band Hamstring Curl": "seated-leg-curl",
+  "Reverse Barbell Curl": "reverse-curl",
+  "Reverse Barbell Preacher Curls": "reverse-curl",
+  "Reverse Plate Curls": "reverse-curl",
+  "Standing Dumbbell Reverse Curl": "reverse-curl",
+  "Zottman Curl": "reverse-curl",
+  "Zottman Preacher Curl": "reverse-curl",
+  "Alternate Hammer Curl": "hammer-curl",
+  "Cross Body Hammer Curl": "hammer-curl",
+  "Hammer Curls": "hammer-curl",
+  "Incline Hammer Curls": "hammer-curl",
+  "Preacher Hammer Dumbbell Curl": "hammer-curl",
+  "Alternate Incline Dumbbell Curl": "curl",
+  "Barbell Curl": "curl",
+  "Barbell Curls Lying Against An Incline": "curl",
+  "Close-Grip EZ Bar Curl": "curl",
+  "Close-Grip EZ-Bar Curl with Band": "curl",
+  "Close-Grip Standing Barbell Curl": "curl",
+  "Concentration Curls": "curl",
+  "Drag Curl": "curl",
+  "Dumbbell Alternate Bicep Curl": "curl",
+  "Dumbbell Bicep Curl": "curl",
+  "Dumbbell Prone Incline Curl": "curl",
+  "EZ-Bar Curl": "curl",
+  "Flexor Incline Dumbbell Curls": "curl",
+  "Incline Dumbbell Curl": "curl",
+  "Incline Inner Biceps Curl": "curl",
+  "Lying High Bench Barbell Curl": "curl",
+  "Lying Supine Dumbbell Curl": "curl",
+  "One Arm Dumbbell Preacher Curl": "curl",
+  "Preacher Curl": "curl",
+  "Seated Close-Grip Concentration Barbell Curl": "curl",
+  "Seated Dumbbell Curl": "curl",
+  "Seated Dumbbell Inner Biceps Curl": "curl",
+  "Spider Curl": "curl",
+  "Standing Concentration Curl": "curl",
+  "Standing Inner-Biceps Curl": "curl",
+  "Standing One-Arm Dumbbell Curl Over Incline Bench": "curl",
+  "Two-Arm Dumbbell Preacher Curl": "curl",
+  "Wide-Grip Standing Barbell Curl": "curl",
+  "Barbell Seated Calf Raise": "seated-calf",
+  "Dumbbell Seated One-Leg Calf Raise": "seated-calf",
+  "Calf Raise On A Dumbbell": "standing-calf",
+  "Donkey Calf Raises": "standing-calf",
+  "Rocking Standing Calf Raise": "standing-calf",
+  "Standing Barbell Calf Raise": "standing-calf",
+  "Standing Dumbbell Calf Raise": "standing-calf",
+  "Romanian Deadlift": "romanian-deadlift",
+  "Stiff-Legged Barbell Deadlift": "romanian-deadlift",
+  "Stiff-Legged Dumbbell Deadlift": "romanian-deadlift",
+  "Good Morning": "good-morning",
+  "Good Morning off Pins": "good-morning",
+  "Hanging Bar Good Morning": "good-morning",
+  "Seated Good Mornings": "good-morning",
+  "Stiff Leg Barbell Good Morning": "good-morning",
+  "Reverse Band Sumo Deadlift": "sumo-deadlift",
+  "Sumo Deadlift": "sumo-deadlift",
+  "Sumo Deadlift with Bands": "sumo-deadlift",
+  "Sumo Deadlift with Chains": "sumo-deadlift",
+  "Trap Bar Deadlift": "trap-bar-deadlift",
+  "Rack Pull with Bands": "rack-pull",
+  "Rack Pulls": "rack-pull",
+  "Axle Deadlift": "deadlift",
+  "Barbell Deadlift": "deadlift",
+  "Car Deadlift": "deadlift",
+  "Deadlift with Bands": "deadlift",
+  "Deadlift with Chains": "deadlift",
+  "Deficit Deadlift": "deadlift",
+  "One-Arm Side Deadlift": "deadlift",
+  "Reverse Band Deadlift": "deadlift",
+  "Rickshaw Deadlift": "deadlift",
+  "Barbell Glute Bridge": "hip-thrust",
+  "Barbell Hip Thrust": "hip-thrust",
+  "Butt Lift (Bridge)": "hip-thrust",
+  "Single Leg Glute Bridge": "hip-thrust",
+  "Hyperextensions (Back Extensions)": "back-extension",
+  "Hyperextensions With No Hyperextension Bench": "back-extension",
+  "Glute Kickback": "glute-kickback",
+  "Copenhagen Plank": "hip-adduction",
+  "Kneeling Squat": "kneeling-squat",
+  "Barbell Side Split Squat": "lateral-lunge",
+  "Dumbbell Cossack Squat": "lateral-lunge",
+  "Dumbbell Lateral Lunge": "lateral-lunge",
+  "Weighted Sissy Squat": "sissy-squat",
+  "Barbell Lunge": "lunge",
+  "Barbell Step Ups": "lunge",
+  "Barbell Walking Lunge": "lunge",
+  "Bodyweight Walking Lunge": "lunge",
+  "Dumbbell Lunges": "lunge",
+  "Dumbbell Rear Lunge": "lunge",
+  "Dumbbell Step Ups": "lunge",
+  "Elevated Back Lunge": "lunge",
+  "Split Squat with Dumbbells": "lunge",
+  "Step-up with Knee Raise": "lunge",
+  "Suspended Split Squat": "lunge",
+  "Plie Dumbbell Squat": "wide-squat",
+  "Wide Stance Barbell Squat": "wide-squat",
+  "Front Barbell Squat": "front-squat",
+  "Front Barbell Squat To A Bench": "front-squat",
+  "Front Squat (Clean Grip)": "front-squat",
+  "Zercher Squats": "front-squat",
+  "Ab Roller": "rollout",
+  "Barbell Ab Rollout": "rollout",
+  "Barbell Ab Rollout - On Knees": "rollout",
+  "Barbell Rollout from Bench": "rollout",
+  "Suspended Fallout": "rollout",
+  "Farmer's Walk": "loaded-carry",
+  "Rickshaw Carry": "loaded-carry",
+  "Yoke Walk": "loaded-carry"
+ }
+}

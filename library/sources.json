@@ -1,0 +1,28 @@
+{
+  "_comment": "Pinned upstream sources for bin/gym library-install. Bumping a pin: change commit/url + sha256 together, then re-run the installer (insert-only: existing library rows, templates and history are untouched).",
+  "free_exercise_db": {
+    "license": "Unlicense (public domain)",
+    "homepage": "https://github.com/yuhonas/free-exercise-db",
+    "commit": "5197c055b356498944328bd00178b64a5e9f422c",
+    "json_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/5197c055b356498944328bd00178b64a5e9f422c/dist/exercises.json",
+    "json_sha256": "d68a817484964095e6af0be2cdcbcc2c2504168d1d190c7d5c725ce52f3ae1f4",
+    "images_base": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/5197c055b356498944328bd00178b64a5e9f422c/exercises/",
+    "categories": [
+      "strength",
+      "powerlifting",
+      "strongman",
+      "plyometrics"
+    ]
+  },
+  "open_exercises_dataset": {
+    "license": "CC BY 4.0",
+    "attribution": "Open Exercises Dataset (https://github.com/laurentwu/open-exercises-dataset) by Laurent Wu, licensed under CC BY 4.0",
+    "homepage": "https://github.com/laurentwu/open-exercises-dataset",
+    "commit": "02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70",
+    "json_url": "https://laurentwu.github.io/open-exercises-dataset/data/all.json",
+    "json_sha256": "1b863b4c3d695d50b9285984c54881d382b68cf10337a2e80686cb2c33f26002",
+    "_json_note": "all.json is only published on the project's Pages site, so it cannot be pinned to a commit. A changed checksum is accepted with a warning as long as every id in oed-import-ids.json is still present.",
+    "media_base": "https://raw.githubusercontent.com/laurentwu/open-exercises-dataset/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/",
+    "import_ids": "oed-import-ids.json"
+  }
+}

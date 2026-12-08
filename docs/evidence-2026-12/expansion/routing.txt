@@ -1,0 +1,98 @@
+supported-row	Barbell Seal Row; Barbell Incline Row; Barbell Incline Reverse-Grip Row; Cable Incline Row; Dumbbell Incline Reverse-Grip Row; Dumbbell Single-Arm Incline Reverse-Grip Row; Machine Seated Close-Grip Row; Machine Seated Alternating Close-Grip Row; Machine T-Bar Row; Machine Reverse-Grip T-Bar Row; Machine Reverse-Grip High Row; Band Seated Row; Band Row; Cable Seated Alternating Row; Cable Seated High Row; Cable Seated Reverse-Grip High Row; Cable Seated Wide-Grip Row; Cable Standing Row; Lying T-Bar Row; Seated Cable Rows; Elevated Cable Rows; Kneeling High Pulley Row; Leverage High Row; Leverage Iso Row
+one-arm-row	Band Single-Arm Row; Barbell Single-Arm Landmine Row; Machine Seated Single-Arm Row; Machine Single-Arm High Row; Cable Single-Arm Bent-Over Row; Cable Single-Arm Rotational Row; Band Seated Single-Arm Rotational Row; Smith Machine Single-Arm Row; Dumbbell Renegade Row; Kettlebell Gorilla Row; Cable Kayak Row; Alternating Kettlebell Row; Alternating Renegade Row; One-Arm Kettlebell Row; Seated One-arm Cable Pulley Rows; Kneeling Single-Arm High Pulley Row; Shotgun Row
+inverted-row	Bodyweight Standing Row; Bodyweight Single-Arm Standing Row; Ring Row
+rear-delt-row	Cable Rope Rear-Delt Rows; Low Pulley Row To Neck; Face Pull; Band Face Pull; Ring Face Pull; Suspension Face Pull
+NEW:squat-to-row	Band Squat to Row; Cable Squat to Row
+wrist-flexion-curl	Barbell Wrist Curl; Band Wrist Curl; Dumbbell Single-Arm Wrist Curl; Smith Machine Seated Wrist Curl; Cable Behind-the-Back Wrist Curl; Smith Machine Behind-the-Back Wrist Curl; Dumbbell Finger Curl; Cable Wrist Curl; Seated Two-Arm Palms-Up Low-Pulley Wrist Curl
+wrist-extension-curl	Band Reverse Wrist Curl; Barbell Reverse Wrist Curl; Cable Reverse Wrist Curl; Dumbbell Reverse Wrist Curl; Dumbbell Single-Arm Reverse Wrist Curl
+forearm-rotation	Dumbbell Neutral-Grip Wrist Curl; Dumbbell Single-Arm Neutral-Grip Wrist Curl; Dumbbell Single-Arm Forearm Rotation; Dumbbell Forearm Pronation; Dumbbell Forearm Supination
+crunch	McGill Curl-Up
+neck	Lying Neck Curl; Plate Neck Curl; Plate Neck Extension; Prone Neck Extension
+neck-isometric	Isometric Neck Press
+NEW:reverse-nordic	Reverse Nordic Curl
+NEW:jefferson-curl	Barbell Jefferson Curl
+NEW:curl-combo	Dumbbell Lunge to Curl; Dumbbell Squat to Curl; Dumbbell Step-Up to Curl
+NEW:curl-to-press	Dumbbell Seated Curl to Press; Dumbbell Alternating Hammer Curl to Press
+knee-flexion-bw	Nordic Hamstring Curl; Cable-Assisted Nordic Hamstring Curl
+slider-leg-curl	Sliding Leg Curl; Stability Ball Single-Leg Hamstring Curl; Suspension Hamstring Curl; Ball Leg Curl
+prone-leg-curl	Dumbbell Lying Leg Curl; Kneeling Leg Curl; Lying Leg Curls; Standing Leg Curl
+jump-squat	Barbell Jump Squat; Barbell Kneeling Jump Squat; Dumbbell Jump Squat; Medicine Ball Squat Throw to Wall; Trap Bar Jump
+wide-squat	Barbell Sumo Squat; Bodyweight Sumo Squat; Smith Machine Sumo Squat
+front-squat	Barbell Landmine Squat; Barbell Frankenstein Squat
+sissy-squat	Band Spanish Squat
+squat	Sit-to-Stand
+lunge	Single-Leg Step-Down
+NEW:turkish-get-up	Kettlebell Turkish Get-Up; Kettlebell Turkish Get-Up (Squat style); Kettlebell Turkish Get-Up (Lunge style)
+NEW:leg-press	Alternating Leg Press; Single-Leg Press; Wide-Stance Leg Press; Leg Press; Narrow Stance Leg Press; Smith Machine Leg Press
+NEW:leg-extension	Band Terminal Knee Extension; Band Leg Extension; Leg Extensions; Single-Leg Leg Extension
+NEW:wall-sit	Wall Sit; Wall Sit March; Quadriceps Set
+scapular-protraction	Scapular Push-Up; Push-Up Plus; Incline Scapular Push-Up; Band Serratus Punch; Barbell Incline Scapular Press; Dumbbell Incline Scapular Press
+handstand-push-up	Pike Push-Up; Stability Ball Pike Push-Up
+close-grip-press	Diamond Push-Up
+triceps-extension	Side-Lying Triceps Push-Up
+plyometric-push	Clap Push-Up; Superman Push-Up; Plyo Kettlebell Pushups; Medicine Ball Chest Pass; Chest Push from 3 point stance; Chest Push (multiple response); Chest Push (single response); Chest Push with Run Release; Return Push from Stance; Supine Chest Throw
+overhead-press	Barbell Close-Grip Overhead Press; Barbell Z Press; Kettlebell Bottoms-Up Press; Alternating Kettlebell Press; Kettlebell Seated Press; Kettlebell Seesaw Press; One-Arm Kettlebell Para Press; Machine Shoulder (Military) Press; Bent Press
+press-behind-neck	Smith Machine Behind-the-Neck Press; Barbell Seated Behind-the-Neck Press
+bench-press	Barbell Spoto Press; Band Seated Chest Press; Band Single-Arm Rotational Chest Press; Cable Seated Chest Press; Cable Stability Ball Chest Press; Cable Stability Ball Single-Arm Chest Press; Dumbbell Stability Ball Chest Press; Dumbbell Stability Ball Single-Arm Chest Press; Machine Standing Chest Press; Cable Chest Press; Standing Cable Chest Press; Leverage Chest Press
+incline-press	Incline Cable Chest Press; Leverage Incline Chest Press
+NEW:landmine-press	Barbell Landmine Press; Barbell Single-Arm Landmine Press
+NEW:push-press	Barbell Push Press; Dumbbell Push Press; Barbell Push Jerk; Barbell Split Jerk; Double Kettlebell Jerk; Double Kettlebell Push Press; One-Arm Kettlebell Jerk; One-Arm Kettlebell Push Press; One-Arm Kettlebell Split Jerk; Two-Arm Kettlebell Jerk
+olympic-pull	Barbell Clean and Jerk; Barbell Clean Pull; Barbell Hang High Pull; Barbell Hang Power Snatch; Barbell Hang Snatch; Barbell Power Snatch; Barbell Single-Arm Snatch; Barbell Hang Clean; Barbell Hang Power Clean; Barbell Clean; Barbell Snatch; Dumbbell Single-Arm Snatch; Kettlebell Double Clean and Jerk; Dumbbell Devil Press; Barbell Sumo Deadlift High Pull; Alternating Hang Clean; Bottoms-Up Clean From The Hang Position; Double Kettlebell Alternating Hang Clean; Double Kettlebell Snatch; Kettlebell Dead Clean; Kettlebell Hang Clean; Kettlebell Sumo High Pull; One-Arm Kettlebell Clean; One-Arm Kettlebell Clean and Jerk; One-Arm Kettlebell Snatch; One-Arm Kettlebell Split Snatch; One-Arm Open Palm Kettlebell Clean; Open Palm Kettlebell Clean; Smith Machine Hang Power Clean; Two-Arm Kettlebell Clean
+NEW:thruster	Barbell Thruster; Dumbbell Thruster; Kettlebell Thruster
+kettlebell-swing	Kettlebell American Swing; Kettlebell Swing; Kettlebell Single-Arm Swing; One-Arm Kettlebell Swings; Kettlebell Pass Between The Legs
+NEW:kettlebell-windmill	Kettlebell Windmill; Advanced Kettlebell Windmill; Double Kettlebell Windmill
+trunk-rotation	Kettlebell Figure 8; Kettlebell Pirate Ships; Medicine Ball Full Twist; Cable Judo Flip; Standing Cable Lift; Standing Cable Wood Chop; Band Woodchop; Cable High-to-Low Woodchop; Cable Low-to-High Woodchop; Dumbbell Woodchop; Cable Torso Rotation; Machine Kneeling Torso Rotation; Machine Seated Torso Rotation; Cable Seated Twist; Band Seated Twist; Barbell Standing Twist; Weighted Stability Ball Seated Twist; Stability Ball Prone Twist; Medicine Ball Rotational Throw; Medicine Ball Scoop Throw
+NEW:anti-rotation	Band Pallof Press; Band Overhead Pallof Press; Pallof Press; Pallof Press With Rotation
+NEW:ball-slam	Medicine Ball Rotational Slam; One-Arm Medicine Ball Slam; Overhead Slam
+NEW:med-ball-throw	Medicine Ball Overhead Throw; Backward Medicine Ball Throw; Catch and Overhead Throw; Standing Two-Arm Overhead Throw; Supine One-Arm Overhead Throw; Supine Two-Arm Overhead Throw
+sledgehammer	Sledgehammer Tire Slam
+strongman-load	Sandbag Shouldering
+NEW:sled-rope-pull	Sled Pull
+chest-dip	Assisted Chest Dip; Chest Dip; Weighted Chest Dip; Ring Dip; Korean Dip; Straight Bar Dip; Weighted Straight Bar Dip; Band-Assisted Dip
+triceps-dip	Assisted Triceps Dip; Floor Triceps Dip; Single-Arm Bench Dip; Weighted Triceps Dip; Russian Dip; Impossible Dip; Stability Ball Dip; Dip Machine
+scapular-retraction	Scapular Dip; Supine Elbow Press
+rear-delt-raise	Band Pull Apart; Back Flyes - With Bands; Reverse Machine Flyes
+NEW:triceps-pushdown	Band Triceps Pushdown; Cable Single-Arm Triceps Pushdown; Reverse Grip Triceps Pushdown; Triceps Pushdown; Triceps Pushdown - Rope Attachment; Triceps Pushdown - V-Bar Attachment
+overhead-triceps	Triceps Overhead Extension with Rope
+sit-up	Butterfly Sit-Up
+lying-leg-raise	Scissor Kick; Bench Knee Tuck; Seated Knee Tuck; Incline Straight-Leg Hip Raise
+leg-raise	Hanging Knee Raise; Captain's Chair Knee Raise; Hanging Oblique Knee Raise; Dragon Flag
+oblique	Hanging Windshield Wiper; Lying Windshield Wiper
+plank-pike-tuck	Stability Ball Knee Tuck; Suspension Knee Tuck; Stability Ball Pike; Suspension Pike; Foam Roller Body Saw; Stability Ball Stir the Pot; Exercise Ball Pull-In
+plank	Stability Ball Alternating Arm Raise; Downward Facing Balance; Reverse Plank with Leg Lift
+NEW:v-up	Band Alternating V-Up; Band V-Up; Medicine Ball V-Up
+NEW:hollow-hold	Hollow Body Hold; Hollow Body Rock
+NEW:l-sit	L-Sit; Ring L-Sit; V-Sit
+NEW:superman	Superman; Superman Hold; Prone Flutter Kick; Bird Dog
+NEW:hip-flexion	Band Hip Flexor March; Hip Flexion with Band
+hip-abduction	Hip Hike; Band Lateral Walk; Fire Hydrant; Monster Walk; Thigh Abductor
+hip-adduction	Thigh Adductor
+glute-kickback	Donkey Kick; One-Legged Cable Kickback; Hip Extension with Bands
+hip-thrust	Frog Pump; Physioball Hip Bridge; Hip Lift with Band
+NEW:pull-through	Band Pull-Through; Dumbbell Sumo Pull-Through; Pull Through
+NEW:hip-internal-rotation	Band Lying Hip Internal Rotation; Band Seated Hip Internal Rotation
+NEW:shoulder-internal-rotation	Cable Seated Shoulder Internal Rotation; Cable Internal Rotation; Internal Rotation with Band
+romanian-deadlift	Dumbbell Single-Leg Deadlift; Dumbbell Kickstand Deadlift; Bodyweight Single-Leg Deadlift; Barbell Single-Leg Deadlift; Kettlebell One-Legged Deadlift
+NEW:tibialis-raise	Tibialis Raise; Band Single-Leg Reverse Calf Raise; Smith Machine Reverse Calf Raises
+NEW:y-raise	Band Y-Raise; Cable Y-Raise; Dumbbell Incline Y-Raise; Prone Y-Raise; Prone Y-T-W Raise; Suspension Y-Fly
+NEW:straight-arm-pulldown	Cable Incline Pushdown; Cable Incline Straight-Arm Pulldown; Rope Straight-Arm Pulldown; Straight-Arm Pulldown
+lateral-raise	Standing Low-Pulley Deltoid Raise
+fly	Cable Crossover; Cross Over - With Bands; Low Cable Crossover; Single-Arm Cable Crossover
+NEW:overhead-carry	Kettlebell Overhead Carry; Dumbbell Single-Arm Overhead Carry
+loaded-carry	Dumbbell Suitcase Carry; Kettlebell Suitcase Carry; Kettlebell Rack Carry; Sandbag Bear-Hug Carry
+grip-hold	Machine Grip Squeeze
+dead-hang	Active Hang
+NEW:flexed-arm-hang	Flexed-Arm Hang
+NEW:front-lever	Front Lever; Front Lever Raise; Skin the Cat
+NEW:back-lever	Back Lever
+NEW:planche	Planche; Planche Lean; Straddle Planche; Frog Stand; Ring Maltese Hold; Ring Straddle Maltese Hold
+NEW:handstand	Handstand; Stalder Press
+NEW:support-hold	Ring Support Hold
+NEW:human-flag	Human Flag
+around-the-world	Dumbbell Around the World
+muscle-up	Weighted Muscle-Up
+vertical-jump	Box Jump; Depth Jump; Single-Leg Box Jump; Backward Jump
+horizontal-jump-bound	Bounding; Power Skip
+hop	Pogo Jump
+lateral-jump	Lateral Line Hop; Skater Hop
+single-leg-hop	Single-Leg Hop; Box Drop to Single-Leg Landing

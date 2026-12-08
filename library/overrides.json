@@ -1,0 +1,74 @@
+{
+  "_comment": "Corrections applied to library rows after every install (card audit 2026-12-07). Keys are exercise ids; any of equipment / primary / secondary may be given.",
+  "exercises": {
+    "Bench_Press_-_Powerlifting": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "Bench_Press_with_Chains": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "Reverse_Band_Bench_Press": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "Supine_Chest_Throw": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "Return_Push_from_Stance": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "shoulders"
+      ]
+    },
+    "Cable_Hip_Adduction": {
+      "primary": [
+        "adductors"
+      ]
+    },
+    "Lunge_Pass_Through": {
+      "primary": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "Close-Grip_EZ_Bar_Curl": {
+      "equipment": "e-z curl bar"
+    },
+    "Seated_Band_Hamstring_Curl": {
+      "equipment": "bands"
+    },
+    "Weighted_Sit-Ups_-_With_Bands": {
+      "equipment": "bands"
+    }
+  }
+}

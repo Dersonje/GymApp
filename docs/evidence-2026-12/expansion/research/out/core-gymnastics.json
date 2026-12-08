@@ -1,0 +1,497 @@
+{
+ "group": "core-gymnastics",
+ "papers": {
+  "schoffstall2010": {
+   "pmid": "21088553",
+   "doi": "10.1519/JSC.0b013e3181e74315",
+   "kind": "emg",
+   "finding": "In 21 subjects doing isometric abdominal holds, the supine V-up, the crunch and prone V-up variants gave statistically similar upper rectus, lower rectus and external oblique EMG; the crunch drew less rectus femoris than the other 5.",
+   "quote": "The subjects (n = 21) performed an isometric contraction of the abdominal musculature while performing these exercises. Testing revealed no statistically significant differences between any of the exercises with respect to the EOs, the URA, or the LRA. However, when examining the IO muscle, the supine V-up exercise displayed significantly greater muscle activity than did the slide exercise. In addition, EMG activity of the RF during the crunch was significantly less than in any of the other 5 exercises.",
+   "source_read": "abstract"
+  },
+  "kochanowicz2019": {
+   "pmid": "28700510",
+   "doi": "10.1519/JSC.0000000000002124",
+   "kind": "emg",
+   "finding": "Gymnasts' wrist flexors worked at 61% of reference EMG in a floor handstand, 44% on parallel bars and 46% on rings, while the triceps did not change between apparatus.",
+   "quote": "In comparison with the handstand on the floor (61 ± 28%), the wrist flexor muscles of gymnasts exhibited a decreased NRMS on the parallel bars (44 ± 25%; p = 0.017), and rings (46 ± 32%; p = 0.029), whereas no changes were observed in the triceps brachii.",
+   "source_read": "abstract"
+  },
+  "rosaci2025": {
+   "pmid": "40014850",
+   "doi": "10.1519/JSC.0000000000005074",
+   "kind": "emg",
+   "finding": "Ring gymnasts' pectoralis major, lats, triceps, serratus, trapezius, biceps and anterior deltoid EMG was recorded in the support scale (a planche-type straight-arm hold) and 5 preconditioning exercises; trapezius, pectoral and biceps activity differed strongly between the skill and its drills. Amplitudes are not given in the abstract.",
+   "quote": "Electromyographic activities of the pectoralis major (clavicular part), latissimus dorsi, triceps (long head), infraspinatus, trapezium (transverse), serratus anterior, biceps brachii, and anterior deltoid were recorded, and muscle synergies were studied. Large differences between the SS and its 5 PSEs were detected in the muscle activity of trapezius ( F = 8.937; p < 0.001; η 2 = 0.641), pectoral ( F = 5.235; p = 0.002; η 2 = 0.512), and biceps muscles ( F = 10.359; p < 0.001; η 2 = 0.674).",
+   "source_read": "abstract"
+  },
+  "malir2023": {
+   "pmid": "36976936",
+   "doi": "10.3390/sports11030050",
+   "kind": "review",
+   "finding": "A systematic review of 37 studies of still-rings elements (strength and hold elements, swings, handstands) found they demand a high training load and are trained with specific preconditioning exercises; it reports no hypertrophy data.",
+   "quote": "In total, 37 studies were included, describing the strength and hold elements, the kip and swing elements, swing through or to handstand, and dismounts. The current evidence suggests that the execution of gymnastics elements on still rings and training drills requires a high training load.",
+   "source_read": "abstract"
+  },
+  "comfort2011": {
+   "pmid": "21157393",
+   "doi": "10.1519/JSC.0b013e3181fb412f",
+   "kind": "emg",
+   "finding": "In young men the prone bridge gave more rectus abdominis EMG than squats or military press, and the isometric superman gave erector spinae EMG (0.951 V RMS) statistically the same as the front squat (1.010 V) and higher than the other exercises tested.",
+   "quote": "The PB demonstrated significantly greater (p < 0.01) RA activity compared to all other exercises. The ES activity was significantly (p < 0.01) greater during the FS (1.010 ± 0.308 root mean square value [RMS (V)]) and SM (0.951 ± 0.217 RMS[V]) and compared to all other exercises, although there was no significant difference (p > 0.05) between the FS and the SM exercise.",
+   "source_read": "abstract"
+  },
+  "calatayud2019": {
+   "pmid": "31547140",
+   "doi": "10.3390/ijerph16193509",
+   "kind": "emg",
+   "finding": "In low-back-pain patients, the bird-dog drove the lumbar erector spinae to a median 29% normalised EMG (squat 40%), and the front plank with brace drove the external oblique to 77%.",
+   "quote": "The front plank with brace can be considered the most effective exercise in activating the external oblique; with a nEMG of 77% (60-97%). The squat and bird-dog exercises are especially effective in activing the lumbar erector spinae; with nEMG of 40% (24-87%) and 29% (27-46%), respectively.",
+   "source_read": "abstract"
+  },
+  "kimcr2016": {
+   "pmid": "27317910",
+   "doi": "10.1016/j.pmrj.2016.05.017",
+   "kind": "emg",
+   "finding": "In healthy men, the bird dog raised multifidus and erector spinae amplitude as it was made harder, and longer superman holds raised multifidus, erector spinae and rectus abdominis area under the curve.",
+   "quote": "Specifically, the peak amplitudes of the RA (P = .008) and EO (P < .001) were increased during the curl up exercise, whereas the peak amplitudes of the MF (P < .001) and ES (P = .002) were increased during the bird dog exercise. The prolonged exercise duration of the Superman exercise increased the mean area under the curve of MF, ES, and RA (P < .001).",
+   "source_read": "abstract"
+  },
+  "kellis2025": {
+   "pmid": "39832495",
+   "doi": "10.1123/jsr.2024-0054",
+   "kind": "emg",
+   "finding": "In healthy young men, floor prone isometric trunk extensions (erector spinae, multifidus and glute max EMG): 2 × 25 s sets gave the largest acute multifidus swelling (median 8.04%) and effort. Acute response only, not growth.",
+   "quote": "The longer duration (D2 × 25) protocol showed a significant greater rate of perceived exertion (6.22 [0.73]) and rest multifidus thickness change (median: 8.04%) compared with the other protocols (P < .05). Within each protocol, root mean square of all muscles increased from trial to trial in the D2 × 25 and D5 × 10 (P < .05), but not during the D10 × 5 protocol (P > .05).",
+   "source_read": "abstract"
+  }
+ },
+ "movements": [
+  {
+   "profile": "NEW:anti-rotation",
+   "applies_to": [
+    "Band Overhead Pallof Press",
+    "Band Pallof Press",
+    "Pallof Press",
+    "Pallof Press With Rotation"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No training study measured abdominal or oblique size after Pallof-type anti-rotation work."
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "kinney2020",
+     "garciajaen2026",
+     "mcgill1991"
+    ],
+    "summary": "No EMG study of the Pallof press was found; the closest evidence is isometric oblique work (side planks drive the internal oblique hardest) and twisting studies, which load the obliques more than the rectus abdominis."
+   },
+   "searches": [
+    "\"Pallof\"[tiab] AND (electromyograph*[tiab] OR EMG[tiab])",
+    "\"anti-rotation\"[tiab] AND (electromyograph*[tiab] OR EMG[tiab])",
+    "epmc \"Pallof press\" / \"Pallof\" (only an accelerometer study and a load-cell reliability preprint found)",
+    "(antirotation OR \"rotational stability\") AND exercise AND (EMG) AND (abdominal OR core)",
+    "\"cable\" core stability EMG oblique (0 hits)"
+   ],
+   "credits": {
+    "abdominals": 0.3
+   },
+   "changes": [],
+   "note": "No study has measured the Pallof press. It is a light isometric hold that loads the obliques, and plank-type holds have not grown the rectus abdominis, so a set counts about a third of an ab set.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:v-up",
+   "applies_to": [
+    "Band Alternating V-Up",
+    "Band V-Up",
+    "Medicine Ball V-Up"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No longitudinal study of V-ups; the only nearby growth data are curl-ups (rectus abdominis grew) and plank-type work (it did not)."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "schoffstall2010",
+     "escamilla2006b",
+     "kim2016"
+    ],
+    "summary": "Supine V-ups gave upper and lower rectus abdominis and external oblique EMG statistically similar to a crunch, with more rectus femoris (a hip flexor, untracked) than the crunch."
+   },
+   "searches": [
+    "(\"V-up\"[tiab] OR \"jackknife\"[tiab]) AND electromyograph*[tiab] AND abdominal",
+    "\"V-up\" growth/training muscle thickness (none)"
+   ],
+   "credits": {
+    "abdominals": 0.7
+   },
+   "changes": [],
+   "note": "V-ups work the rectus abdominis about as much as a crunch (Schoffstall 2010) but lean on the hip flexors, which the app does not track. Counted like a lying leg raise, a bit under a crunch.",
+   "confidence": "medium"
+  },
+  {
+   "profile": "NEW:hollow-hold",
+   "applies_to": [
+    "Hollow Body Hold",
+    "Hollow Body Rock"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "takai2017",
+     "hoshikawa2013",
+     "kong2015"
+    ],
+    "summary": "No hollow-hold study; plank-type isometric trunk programmes thickened the deep obliques but not the rectus abdominis."
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "park2019",
+     "calatayud2017"
+    ],
+    "summary": "No EMG study named the hollow hold; an isometric bilateral leg raise (a similar straight-leg lever) drew more rectus abdominis EMG than a plank."
+   },
+   "searches": [
+    "\"hollow body\"[tiab] AND (electromyograph*[tiab] OR EMG[tiab] OR \"muscle thickness\"[tiab])",
+    "epmc \"hollow\" \"abdominal\" EMG gymnastics"
+   ],
+   "credits": {
+    "abdominals": 0.4
+   },
+   "changes": [],
+   "note": "The hollow hold is an isometric straight-leg lever that works the abs harder than a plank (an isometric leg raise out-activated one, Park 2019), but holds are a weak growth stimulus. Counted a little above a plank.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:l-sit",
+   "applies_to": [
+    "L-Sit",
+    "Ring L-Sit",
+    "V-Sit"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "takai2017",
+     "hoshikawa2013"
+    ],
+    "summary": "No L-sit study; isometric trunk holds (planks) did not grow the rectus abdominis."
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "park2019",
+     "youdas2008"
+    ],
+    "summary": "No EMG study of the L-sit; an isometric leg raise drew more rectus abdominis activity than a plank, and straight-leg raises recruit the hip flexors heavily."
+   },
+   "searches": [
+    "\"L-sit\"[tiab] AND (electromyograph*[tiab] OR EMG[tiab] OR training[tiab])",
+    "epmc L-sit electromyography (only unrelated sit-to-stand hits)"
+   ],
+   "credits": {
+    "abdominals": 0.35,
+    "triceps": 0.1
+   },
+   "changes": [],
+   "note": "An isometric leg lever plus a straight-arm support: heavy on the hip flexors (untracked) and a small triceps load. No study has measured it; counted like a plank. The V-Sit has no arm support.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:superman",
+   "applies_to": [
+    "Bird Dog",
+    "Prone Flutter Kick",
+    "Superman",
+    "Superman Hold"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No longitudinal study of prone back raises or the bird dog measured erector or glute size."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "comfort2011",
+     "calatayud2019",
+     "kimcr2016",
+     "kellis2025"
+    ],
+    "summary": "The superman gave erector spinae EMG equal to a front squat at light load; the bird dog drove the lumbar erectors to about 29% normalised EMG; floor trunk-extension holds swell the multifidus acutely."
+   },
+   "searches": [
+    "(superman OR \"prone back extension\" OR \"prone trunk extension\") AND (EMG) AND exercise",
+    "\"bird dog\"[tiab] AND (electromyograph*[tiab] OR EMG[tiab])",
+    "isometric trunk extension \"muscle thickness\" training (only an acute study)"
+   ],
+   "credits": {
+    "lower back": 0.4,
+    "glutes": 0.25
+   },
+   "changes": [],
+   "note": "Superman and bird-dog work load the lower-back erectors at about the level of a light squat (Comfort 2011) but with no external load. No growth study yet, so it counts well under a back extension.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:flexed-arm-hang",
+   "applies_to": [
+    "Flexed-Arm Hang"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "gentil2015",
+     "mannarino2021"
+    ],
+    "summary": "No study of the flexed-arm hang; dynamic pulldowns grew the elbow flexors as much as curls and rows about half as much."
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "youdas2010",
+     "doma2013",
+     "koukoubis1995"
+    ],
+    "summary": "No EMG study of an isometric chin-up hold; dynamic chin-ups drive the lats and biceps hard (lats 117-130% MVIC in pull-up variants)."
+   },
+   "searches": [
+    "(\"flexed arm hang\" OR \"flexed-arm hang\" OR isometric pull-up) AND (electromyograph* OR \"muscle thickness\")",
+    "epmc \"flexed arm hang\" electromyography (noise only)"
+   ],
+   "credits": {
+    "biceps": 0.5,
+    "lats": 0.4,
+    "forearms": 0.2,
+    "middle back": 0.1
+   },
+   "changes": [],
+   "note": "A held top position of a chin-up. Chin-ups grow the biceps and work the lats hard, but a static hold in the shortened position is a weaker stimulus than moving reps, so it counts about half of a chin-up.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:front-lever",
+   "applies_to": [
+    "Front Lever",
+    "Skin the Cat",
+    "Front Lever Raise"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No training study of the front lever measured lat or abdominal size."
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "youdas2008",
+     "escamilla2006b",
+     "youdas2010"
+    ],
+    "summary": "No EMG study of the front lever; wheeled roll-outs and pull-ups, the nearest loaded straight-arm lat and core actions, drive the abs and lats hard."
+   },
+   "searches": [
+    "epmc \"front lever\" gymnastics (2 unrelated injury/ultrasound hits)",
+    "(\"front lever\" OR \"back lever\" OR planche) AND (electromyograph* OR EMG) (no usable hit)"
+   ],
+   "credits": {
+    "lats": 0.6,
+    "abdominals": 0.45,
+    "forearms": 0.2,
+    "middle back": 0.15,
+    "biceps": 0.1
+   },
+   "changes": [],
+   "note": "A held straight-arm pull with a rigid body: the lats and abs do the work, like a roll-out meets a pull-up. No study has measured it. Counted conservatively because it is an isometric hold.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:back-lever",
+   "applies_to": [
+    "Back Lever"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No training study of the back lever."
+   },
+   "emg": {
+    "status": "none",
+    "papers": [
+     "malir2023"
+    ],
+    "summary": "No EMG study of the back lever; the only related material is a systematic review of still-rings elements."
+   },
+   "searches": [
+    "(\"front lever\" OR \"back lever\" OR planche OR \"iron cross\" OR maltese) AND (electromyograph* OR EMG OR muscle)",
+    "epmc \"back lever\" (no hits)"
+   ],
+   "credits": {
+    "biceps": 0.3,
+    "chest": 0.25,
+    "front delt": 0.25,
+    "lats": 0.2,
+    "abdominals": 0.2,
+    "forearms": 0.15
+   },
+   "changes": [],
+   "note": "No study has measured the back lever. A straight-arm hold with the shoulders stretched behind you: mostly a biceps, chest and front-delt strain. Counted low because it is a static skill.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:planche",
+   "applies_to": [
+    "Frog Stand",
+    "Planche",
+    "Planche Lean",
+    "Ring Maltese Hold",
+    "Ring Straddle Maltese Hold",
+    "Straddle Planche"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "kohiruimaki2019",
+     "kikuchi2017",
+     "takai2017"
+    ],
+    "summary": "No planche study; suspended push-ups grew the elbow extensors, rectus abdominis and external oblique, and load-matched push-ups grew pectoralis major and triceps."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "rosaci2025",
+     "malir2023"
+    ],
+    "summary": "A support-scale (planche-type) EMG study of seven ring gymnasts recorded chest, lat, triceps, serratus, trapezius, biceps and anterior deltoid; the paper gives no amplitudes in its abstract."
+   },
+   "searches": [
+    "(planche OR \"front lever\" OR \"back lever\" OR maltese) AND (electromyograph* OR EMG OR muscle)",
+    "epmc planche muscle activity"
+   ],
+   "credits": {
+    "front delt": 0.6,
+    "chest": 0.4,
+    "abdominals": 0.3,
+    "triceps": 0.25,
+    "forearms": 0.25,
+    "biceps": 0.2
+   },
+   "changes": [],
+   "note": "Straight-arm leaning holds load the front delts and chest most, then the abs, triceps and biceps (ring gymnast EMG: Rosaci 2025). No hypertrophy study exists, so a set counts less than a push-up. Frog stand and lean are easier versions.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:handstand",
+   "applies_to": [
+    "Stalder Press",
+    "Handstand"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No training study of handstand holds or presses measured deltoid or triceps size."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "kochanowicz2019",
+     "malir2023"
+    ],
+    "summary": "Gymnasts' wrist flexors worked at 61% of reference EMG in a floor handstand; anterior deltoid, triceps, pectoralis, lats, biceps and trapezius were also recorded."
+   },
+   "searches": [
+    "(handstand[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])",
+    "handstand push-up muscle thickness training (nothing)"
+   ],
+   "credits": {
+    "front delt": 0.5,
+    "triceps": 0.3,
+    "forearms": 0.25,
+    "traps": 0.2,
+    "side delt": 0.15,
+    "abdominals": 0.15
+   },
+   "changes": [],
+   "note": "A balance hold with the shoulders fully flexed: front delts first, then triceps and wrists (floor handstand wrist flexors about 61% of reference EMG, Kochanowicz 2019). No growth data, counted about half a handstand push-up.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:support-hold",
+   "applies_to": [
+    "Ring Support Hold"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No training study of straight-arm ring support holds."
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "malir2023",
+     "rosaci2025"
+    ],
+    "summary": "Ring-element EMG work covers straight-arm holds, but no study isolated the plain support hold."
+   },
+   "searches": [
+    "\"ring support\"[tiab] OR \"support hold\"[tiab] (only fitness-test noise)",
+    "epmc \"ring support\" EMG"
+   ],
+   "credits": {
+    "triceps": 0.25,
+    "chest": 0.1,
+    "front delt": 0.1,
+    "abdominals": 0.1
+   },
+   "changes": [],
+   "note": "Locked-elbow support on rings is a light isometric hold: the triceps and stabilisers work, but the muscles are barely stretched or loaded, so it counts little.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:human-flag",
+   "applies_to": [
+    "Human Flag"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No study of the human flag."
+   },
+   "emg": {
+    "status": "none",
+    "papers": [],
+    "summary": "No EMG study of the human flag."
+   },
+   "searches": [
+    "\"human flag\"[tiab] OR \"flexed arm hang\"[tiab] OR \"support hold\"[tiab]",
+    "epmc \"human flag\" calisthenics muscle (injury-profile surveys only)"
+   ],
+   "credits": {
+    "lats": 0.5,
+    "abdominals": 0.45,
+    "side delt": 0.3,
+    "triceps": 0.25,
+    "forearms": 0.25,
+    "middle back": 0.15
+   },
+   "changes": [],
+   "note": "No study has measured the human flag. A sideways isometric lever: lats and obliques of the upper arm side, the lower arm pushes with its triceps and side delt. Counted conservatively as a hold.",
+   "confidence": "low"
+  }
+ ],
+ "unresolved": [
+  "V-Sit has no arm support, so it is slightly over-credited with triceps under NEW:l-sit.",
+  "Bird Dog (abdominals tag) and Prone Flutter Kick sit in NEW:superman, which is calibrated for the superman hold; bird dog is lighter on the glutes.",
+  "Maltese holds and straddle planche are far harder than the frog stand / planche lean in the same profile; applies_to kept as assigned.",
+  "No hypertrophy trial of any isometric gymnastics hold was found. Isometric training reviews (e.g. isometric vs dynamic hypertrophy) were not searched here.",
+  "Pallof press, front/back lever, human flag, L-sit: no EMG study found in PubMed or Europe PMC."
+ ]
+}

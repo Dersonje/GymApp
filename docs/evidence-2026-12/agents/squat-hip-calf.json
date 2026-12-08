@@ -1,0 +1,488 @@
+{
+  "group": "squat-hip-calf",
+  "papers": {
+    "bloomquist2013": {
+      "pmid": "23604798",
+      "doi": "10.1007/s00421-013-2642-7",
+      "kind": "growth",
+      "finding": "12 weeks of deep squats (0-120 degrees knee flexion) grew the front thigh more than shallow squats (0-60 degrees): front-thigh CSA gains were 4-7% greater.",
+      "quote": "However, the main finding was that DS training resulted in superior increases in front thigh muscle CSA (4-7 %) compared to SS training, whereas no differences were observed in patellar tendon CSA.",
+      "source_read": "abstract"
+    },
+    "kinoshita2026": {
+      "pmid": "41630124",
+      "doi": "10.1249/MSS.0000000000003957",
+      "kind": "growth",
+      "finding": "MRI, 12 weeks: leg press grew the vasti and whole quadriceps about as much as knee extensions, plus the gluteus maximus (+15.4%) and adductor magnus (+6.2%), but not the rectus femoris (+1.1% vs +13.2% with knee extensions).",
+      "quote": "Rectus femoris volume gains were greater for KE than LP (+13.2% vs +1.1%, P ≤ 0.001), but gains in the vasti muscles (+5.0%-7.2% vs +4.4%-6.2%) and whole QF (+7.1% vs +4.9%) were comparable between conditions ( P ≥ 0.319). LP, but not KE, increased volumes of the gluteus maximus (+15.4%) and the adductor magnus (+6.2%) ( P ≤ 0.001).",
+      "source_read": "abstract"
+    },
+    "caterisano2002": {
+      "pmid": "12173958",
+      "doi": "10.1519/1533-4287(2002)016<0428:teobsd>2.0.co;2",
+      "kind": "emg",
+      "finding": "Going deeper in the back squat raised the gluteus maximus share of concentric activity from 16.9% (partial) to 28.0% (parallel) to 35.4% (full); vasti and biceps femoris shares did not change with depth.",
+      "quote": "Analysis of variance (ANOVA) and Tukey post hoc tests indicated a significant difference (p < 0.001*, p = 0.056**) in the relative contribution of the GM during the concentric phases among the partial- (16.9%*), parallel- (28.0%**), and full-depth (35.4%*) squats. There were no significant differences between the relative contributions of the BF, the VMO, and the VL at different squatting depths during this phase.",
+      "source_read": "abstract"
+    },
+    "contreras2016": {
+      "pmid": "26252837",
+      "doi": "10.1123/jab.2015-0113",
+      "kind": "emg",
+      "finding": "In trained women at a 10RM, front, full and parallel squats produced statistically similar upper and lower gluteus maximus, biceps femoris and vastus lateralis EMG.",
+      "quote": "There were no statistical (P ≤ .05) differences between full, front, and parallel squats in any of the tested muscles.",
+      "source_read": "abstract"
+    },
+    "gullett2009": {
+      "pmid": "19002072",
+      "doi": "10.1519/JSC.0b013e31818546bb",
+      "kind": "emg",
+      "finding": "Bar position (front vs back squat) did not change muscle activity; the front squat recruited the muscles as well as the back squat with lower knee compressive forces.",
+      "quote": "Although bar position did not influence muscle activity, muscle activation during the ascending phase was significantly greater than during the descending phase. The front squat was as effective as the back squat in terms of overall muscle recruitment, with significantly less compressive forces and extensor moments.",
+      "source_read": "abstract"
+    },
+    "yavuz2015": {
+      "pmid": "25630691",
+      "doi": "10.1080/02640414.2014.984240",
+      "kind": "emg",
+      "finding": "At maximal loads the front squat drew more vastus medialis activity than the back squat, while the back squat drew more semitendinosus activity on the way up and more trunk lean.",
+      "quote": "Results showed that the electromyographic activity of vastus medialis was found to be greater in the front squat compared to the back squat during the ascending phase (P < 0.05, d = 0.62; 95% CI, -15.0/-4.17) and the whole manoeuvre (P < 0.05, d = 0.41; 95% CI, -12.8/-0.43), while semitendinosus (P < 0.05, d = -0.79; 95% CI, 0.62/20.59) electromyographic activity was greater in the back squat during the ascending phase.",
+      "source_read": "abstract"
+    },
+    "coratella2021": {
+      "pmid": "33477561",
+      "doi": "10.3390/ijerph18020772",
+      "kind": "emg",
+      "finding": "In competitive bodybuilders at 80% 1RM, the front squat drew more gluteus maximus/medius (descent) and iliocostalis than back-squat variants; wide (sumo) stances drew more vastus lateralis and adductor longus on the way up.",
+      "quote": "During the descending phase, greater sEMG RMS amplitude of gluteus maximus and gluteus medius was found in FS vs. all other exercises (p < 0.05). Additionally, FS elicited iliocostalis more than all other exercises. During the ascending phase, both sumo-BS and external-rotated-sumo-BS showed greater vastus lateralis and adductor longus activation compared to all other exercises (p < 0.05).",
+      "source_read": "abstract"
+    },
+    "mccaw1999": {
+      "pmid": "10188748",
+      "doi": "10.1097/00005768-199903000-00012",
+      "kind": "emg",
+      "finding": "Squat stance width (75%, 100%, 140% of shoulder width) did not shift activity within the quadriceps but did change adductor longus and gluteus maximus activity.",
+      "quote": "The results suggest that stance width does not cause isolation within the quadriceps but does influence muscle activity on the medial thigh and buttocks.",
+      "source_read": "abstract"
+    },
+    "larsen2021": {
+      "pmid": "34541522",
+      "doi": "10.3389/fspor.2021.719013",
+      "kind": "emg",
+      "finding": "A high-bar narrow-stance squat shifted the work toward the knee (more vastus lateralis, less gluteus maximus), while low-bar wide stance shifted it to the hip.",
+      "quote": "The main findings were that squatting with a low-bar wide stance condition resulted in larger hip contributions to the total moment than the other squat conditions, whereas squatting with an HBNS resulted in greater knee contributions to the total moment together with higher vastus lateralis and less gluteus maximus myoelectric activity.",
+      "source_read": "abstract"
+    },
+    "lee2026": {
+      "pmid": "42579678",
+      "doi": "10.1371/journal.pone.0354893",
+      "kind": "emg",
+      "finding": "A wide stance raised vastus medialis activation, but overall no combination of bar position, stance width and load consistently favoured any muscle.",
+      "quote": "Adopting a wide stance width showed increases in both peak and cumulative activation of the vastus medialis (p < 0.015). [...] Overall, consistent muscle activations did not favour any combination of squat parameters.",
+      "source_read": "abstract"
+    },
+    "collings2026": {
+      "pmid": "41931009",
+      "doi": "10.1249/MSS.0000000000004002",
+      "kind": "biomech",
+      "finding": "EMG-driven model of adductor forces: the Copenhagen adduction (long lever) was top tier for every adductor; squat and step-up were top tier for the ischiocondylar adductor magnus.",
+      "quote": "Copenhagen long lever was tier 1 for all adductor muscles. Copenhagen short lever was tier 1 for adductor brevis and longus. Deadlift and sumo deadlift were tier 1 for adductor magnus ischiocondylar and gracilis, whereas step up and squat were tier 1 for adductor magnus (ischiocondylar).",
+      "source_read": "abstract"
+    },
+    "amanuma2025": {
+      "pmid": "41316621",
+      "doi": "10.1016/j.jbmt.2025.09.027",
+      "kind": "growth",
+      "finding": "9 weeks of lunges (one leg) grew vastus lateralis and rectus femoris thickness as much as the incline leg press on the other leg, e.g. RF +10.7% to +24.8%, VL +13.3% / +12.7%.",
+      "quote": "MT increases were detected for both FW and MACH in RF50 % (respectively, +10.7 %, p = 0.027; and +8.9 %, p = 0.051), RF70 % (respectively, +24.8 %, p = 0.019; and +27.3 %, p = 0.017), VL50 % (respectively, +13.3 %, p = 0.011; and +12.1 %, p = 0.031) and VL70 % (respectively, +12.7 %, p = 0.046; and +15.7 %, p = 0.016), indicating that RT-induced muscle hypertrophy occurred across all muscles and portions.",
+      "source_read": "abstract"
+    },
+    "mausehund2019": {
+      "pmid": "29870422",
+      "doi": "10.1519/JSC.0000000000002617",
+      "kind": "emg",
+      "finding": "At a 6-8RM to failure, split squat, rear-foot-elevated split squat and single-leg squat gave similar gluteus maximus and vastus lateralis EMG; the RFESS drew more biceps femoris (76.1% vs 62.3% MVIC) than the split squat.",
+      "quote": "The results show that there were no significant differences in EMG peak activity of the gluteus maximus and vastus lateralis between any of the exercises. Gluteus medius activation was significantly (p ≤ 0.05) higher during the SLS (81.9% maximum voluntary isometric contraction [MVIC]), compared with the RFESS (54.9% MVIC) and SS (46.2% MVIC). The RFESS elicited higher (p ≤ 0.05) biceps femoris activity (76.1% MVIC) than the SS (62.3% MVIC)",
+      "source_read": "abstract"
+    },
+    "mccurdy2021": {
+      "pmid": "33900255",
+      "doi": "10.1519/JSC.0000000000004035",
+      "kind": "emg",
+      "finding": "The rear-foot-elevated split squat peaked gluteus maximus and hamstring activity at the bottom (stretched) position, and over the whole rep gave more vastus lateralis activity than the hip thrust (59.4 vs 43.6%).",
+      "quote": "The HT revealed greater activity (p < 0.001) than the RFESS in all muscles at the top, whereas the RFESS showed higher scores (p < 0.001) than the HT in all muscles in the bottom position. For the entire repetition, the RFESS produce significantly greater vastus lateralis activation (59.4 vs 43.6%).",
+      "source_read": "abstract"
+    },
+    "arakawa2023": {
+      "pmid": "36542838",
+      "doi": "10.1519/JSC.0000000000004351",
+      "kind": "biomech",
+      "finding": "At matched 10RM loads, the rear-foot-elevated split squat produced a 44% greater hip-extension moment per leg at the bottom (47% greater peak) than the back squat.",
+      "quote": "The hip extension moment was 44% greater in the RFESS than in the DLBS at the bottom position ( p < 0.01) and 47% greater for the peak value ( p < 0.01) on harmonic averages.",
+      "source_read": "abstract"
+    },
+    "collings2023": {
+      "pmid": "36918403",
+      "doi": "10.1249/MSS.0000000000003091",
+      "kind": "biomech",
+      "finding": "EMG-informed model of gluteal forces: the loaded split squat was in the top tier for gluteus maximus force, alongside the loaded single-leg RDL and single-leg hip thrust.",
+      "quote": "The tier 1 exercises for gluteus maximus were loaded split squat (95% confidence interval [CI] = 495-688 N), loaded single-leg RDL (95% CI = 500-655 N), and loaded single-leg hip thrust (95% CI = 505-640 N).",
+      "source_read": "abstract"
+    },
+    "escamilla2025": {
+      "pmid": "39982282",
+      "doi": "10.3390/jfmk10010042",
+      "kind": "emg",
+      "finding": "In forward lunges at a 12RM, a long step raised quadriceps, hamstring, gastrocnemius, adductor and gluteus maximus EMG versus a short step, and stepping (stride) raised gluteus maximus and medius EMG versus a stationary lunge.",
+      "quote": "(1) quadriceps, hamstrings, gastrocnemius, hip adductor, and gluteus maximus EMG activities were significantly greater in lunges with a long step compared to lunges with a short step; and (2) gluteus maximus and gluteus medius EMG activities were significantly greater in lunges with a stride compared to lunges without a stride.",
+      "source_read": "abstract"
+    },
+    "muyor2020": {
+      "pmid": "32236133",
+      "doi": "10.1371/journal.pone.0230841",
+      "kind": "emg",
+      "finding": "In the forward lunge and lateral step-up (and monopodal squat), the vasti were the most active muscles, followed by gluteus medius and gluteus maximus.",
+      "quote": "In the three evaluated exercises, vastus lateralis and vastus medialis showed the highest EMG activity, followed by gluteus medius and gluteus maximus.",
+      "source_read": "abstract"
+    },
+    "nunez2018": {
+      "pmid": "29590139",
+      "doi": "10.1371/journal.pone.0193841",
+      "kind": "growth",
+      "finding": "MRI, 6 weeks of flywheel lateral lunges grew the adductor magnus (+11.1%) and vastus medialis (+12.6%) more than flywheel half squats, which grew vastus lateralis (+9.9%) and lateral gastrocnemius (+9.1%) more. Glutes were not measured.",
+      "quote": "The UG obtained an increase of adductor major (+11.1%) and vastus medialis (+12.6%) higher than BG. The BG obtained an increase of vastus lateralis (+9.9%) and lateral gastrocnemius (+9.1%) higher than UG.",
+      "source_read": "fulltext"
+    },
+    "lopezdecelis2024": {
+      "pmid": "37593805",
+      "doi": "10.1002/jor.25680",
+      "kind": "emg",
+      "finding": "Of four loaded single-leg exercises, the lateral lunge drew the most vastus medialis activity.",
+      "quote": "These results confirm significantly greater activation of the gluteus medius and vastus medialis in the ISLS and OLDL exercises, and of the vastus lateralis in the water tank ISLS exercise. However, the vastus medialis shows greater activation in the LL exercise.",
+      "source_read": "abstract"
+    },
+    "attarieh2026": {
+      "pmid": "42842490",
+      "doi": "10.1519/JSC.0000000000005701",
+      "kind": "growth",
+      "finding": "MRI, 10 weeks of cable hip abduction (one leg) grew the gluteus maximus 5% and gluteus medius+minimus 4%; cable hip extension on the other leg grew the gluteus maximus 9% but medius+minimus only 2%.",
+      "quote": "HExt produced greater effects on GMax than GMed + GMin (9 vs. 2%), whereas HAbd elicited comparable effects across both muscle groups (5 vs. 4%).",
+      "source_read": "abstract"
+    },
+    "distefano2009": {
+      "pmid": "19574661",
+      "doi": "10.2519/jospt.2009.2796",
+      "kind": "emg",
+      "finding": "Side-lying hip abduction gave the highest gluteus medius EMG of 12 exercises (81% MVIC), above clams (38-40%) and lunges (48%); clams drew gluteus maximus at 34% MVIC.",
+      "quote": "Gluteus medius activity was significantly greater during side-lying hip abduction (mean +/- SD, 81% +/- 42% MVIC) compared to the 2 types of hip clam (40% +/- 38% MVIC, 38% +/- 29% MVIC), lunges (48% +/- 21% MVIC), and hop (48% +/- 25% MVIC) exercises.",
+      "source_read": "abstract"
+    },
+    "mcbeth2012": {
+      "pmid": "22488226",
+      "doi": "10.4085/1062-6050-47.1.15",
+      "kind": "emg",
+      "finding": "Side-lying hip abduction with a 5% body-mass ankle weight: gluteus medius 70.1%, TFL 54.3%, gluteus maximus 25.3% MVIC.",
+      "quote": "For the ABD exercise, the GMed (70.1 ± 29.9%), TFL (54.3 ± 19.1%), and AHF (28.2 ± 21.5%) differed in muscle activity. The GMax (25.3 ± 24.6%) was less active than the GMed and TFL but was not different from the AHF.",
+      "source_read": "abstract"
+    },
+    "selkowitz2013": {
+      "pmid": "23160432",
+      "doi": "10.2519/jospt.2013.4116",
+      "kind": "emg",
+      "finding": "Fine-wire EMG of 11 exercises: the clam had the highest gluteal-to-TFL activation index (115), i.e. it works glute med and upper glute max with the least TFL.",
+      "quote": "The gluteal-to-TFL muscle activation index ranged from 18 to 115 and was highest for the clam (115), sidestep (64), unilateral bridge (59), and both quadruped exercises (50).",
+      "source_read": "abstract"
+    },
+    "dealmeidapaz2022": {
+      "pmid": "35500965",
+      "doi": "10.1016/j.jbmt.2022.01.001",
+      "kind": "emg",
+      "finding": "Gluteus medius activity was greater than TFL in side-lying abduction, clams and the hip-abductor machine, with no difference in glute med between them; side-lying abduction drew the most TFL.",
+      "quote": "GMed activation was greater than TFL in all exercises in both concentric and eccentric phases. There were no differences in GMed activation between the three exercises in both phases. TFL activation was greater in SLHA compared to HAM and CLAM during both phases.",
+      "source_read": "abstract"
+    },
+    "bolgla2005": {
+      "pmid": "16187509",
+      "doi": "10.2519/jospt.2005.35.8.487",
+      "kind": "emg",
+      "finding": "Unloaded standing hip abduction drew the least gluteus medius activity of six exercises; side-lying abduction was as high as the weight-bearing ones.",
+      "quote": "The weight-bearing exercises demonstrated significantly greater EMG amplitudes (P<.001) than all non-weight-bearing exercises except non-weight-bearing sidelying hip abduction. [...] Although the non-weight-bearing standing hip abduction exercises required the least activation, they may benefit patients who cannot safely perform the weight-bearing or sidelying hip abduction exercises.",
+      "source_read": "abstract"
+    },
+    "moore2020": {
+      "pmid": "33344003",
+      "doi": "10.26603/ijspt20200856",
+      "kind": "review",
+      "finding": "Meta-analysis of glute med / min EMG: side-lying abduction can target the posterior gluteus minimus; standing abduction reaches high middle-glute-med activity only with added resistance.",
+      "quote": "For the middle GMed segment, the single leg bridge; side-lying hip abduction with hip internal rotation; lateral step-up; standing hip abduction on stance or swing leg with added resistance; and resisted side-step were the best options for generating at least high activity.",
+      "source_read": "abstract"
+    },
+    "alonsofernandez2022": {
+      "pmid": "35682148",
+      "doi": "10.3390/ijerph19116563",
+      "kind": "growth",
+      "finding": "8 weeks of Copenhagen adduction training in active adults raised adductor muscle thickness about 18% (ultrasound); it returned to baseline after 4 weeks of detraining.",
+      "quote": "A significant increase in muscle thickness (left leg: +17.83%, d = 1.77, p < 0.001//right leg: +18.38%, d = 1.82, p < 0.001) and adductor flexibility was found in the experimental group",
+      "source_read": "abstract"
+    },
+    "alonsocalvete2021": {
+      "pmid": "34948565",
+      "doi": "10.3390/ijerph182412956",
+      "kind": "growth",
+      "finding": "In U-17 soccer players, 8 weeks of Copenhagen adduction did not grow the adductors more than regular soccer training did (both groups grew).",
+      "quote": "In conclusion, an 8-week CA exercise intervention does not increase the muscle thickness of adductors in U-17 soccer players more than their regular training.",
+      "source_read": "abstract"
+    },
+    "serner2014": {
+      "pmid": "23511698",
+      "doi": "10.1136/bjsports-2012-091746",
+      "kind": "emg",
+      "finding": "Adductor longus EMG across eight adduction exercises ranged 14-108% of MVC; the Copenhagen adduction was among the high-intensity ones, while gluteal and abdominal activity stayed relatively low (5-48%).",
+      "quote": "There were large differences in peak nEMG of the adductor longus between the exercises, with values ranging from 14% to 108% nEMG (p<0.0001). [...] The peak nEMG results for the gluteals and the abdominals showed relatively low values (5-48% nEMG, p<0.001). [...] The Copenhagen Adduction and the hip adduction with an elastic band are dynamic high-intensity exercises",
+      "source_read": "abstract"
+    },
+    "hebertlosier2012": {
+      "pmid": "22190157",
+      "doi": "10.1519/JSC.0b013e31824435cf",
+      "kind": "emg",
+      "finding": "Heel raises at 45 degrees knee flexion vs straight knee: soleus activity 4% higher and gastrocnemius 5% lower — a real but small shift.",
+      "quote": "The findings demonstrate that SOL activity was 4% greater when tested in 45° compared with 0° KF and 5% lower in the GM and GL.",
+      "source_read": "abstract"
+    },
+    "kovacs2024": {
+      "pmid": "39786921",
+      "doi": "10.1242/bio.061810",
+      "kind": "emg",
+      "finding": "With the knee at 90 degrees, plantarflexion torque was 31% lower and medial gastrocnemius EMG 35% lower than with the knee straight; the soleus did not make up the difference.",
+      "quote": "Plantarflexion torque during flexed-knee versus extended-knee plantarflexions was 31% lower (P=0.002) averaged across the five contraction velocities. The overall EMG activity of the medial gastrocnemius was 35% lower (P=0.002) during knee-flexed versus knee-extended plantarflexions.",
+      "source_read": "abstract"
+    },
+    "riemann2011": {
+      "pmid": "20581696",
+      "doi": "10.1519/JSC.0b013e3181cc22b8",
+      "kind": "emg",
+      "finding": "In loaded standing heel raises, toes-out shifted activity to the medial gastrocnemius and toes-in to the lateral gastrocnemius.",
+      "quote": "The ER position prompted significantly greater MG activation than LG during both phases, whereas the IR position elicited significantly greater LG activation than MG.",
+      "source_read": "abstract"
+    },
+    "gentil2020": {
+      "pmid": "33352879",
+      "doi": "10.3390/ijerph17249487",
+      "kind": "emg",
+      "finding": "At a 10RM, calf raises activated soleus, medial and lateral gastrocnemius at about 51-52% of peak, all three heads similarly.",
+      "quote": "Values for calf raise were 50.70%, 52.19%, and 51.34% for the lateral, medial gastrocnemius, and soleus, respectively.",
+      "source_read": "abstract"
+    },
+    "nunes2020": {
+      "pmid": "32735428",
+      "doi": "10.1519/JSC.0000000000003674",
+      "kind": "growth",
+      "finding": "9 weeks of straight-knee calf raises grew both gastrocnemius heads; toes-out favoured the medial head (8.4%) and toes-in the lateral head (9.1%).",
+      "quote": "After the training period, there were observed increases in MT of both medial (FPO = 8.4%, FPI = 3.8%, and FPF = 5.8%) and lateral (FPO = 5.5%, FPI = 9.1%, and FPF = 6.4%) gastrocnemius heads, and significant differences for magnitude of the gains were observed between FPO and FPI conditions (p < 0.05).",
+      "source_read": "abstract"
+    },
+    "mullaney2011": {
+      "pmid": "23016056",
+      "doi": "10.1177/1941738111416911",
+      "kind": "emg",
+      "finding": "Single-leg balance on a wobble board drew only 25% MVIC from the triceps surae, against 112% for single-leg heel raises.",
+      "quote": "Seated toe raises (11% MVIC) had the least amount of activity compared with all other exercises (P < 0.01), followed by single-leg balance on wobble board (25% MVIC), prone ankle pumps (38% MVIC), supine plantarflexion with red elastic resistance (45% MVIC), normal gait (47% MVIC), lateral step-ups (60% MVIC), single-leg heel raises (112% MVIC), and single-leg jumping (129% MVIC).",
+      "source_read": "abstract"
+    },
+    "larsen2025b": {
+      "pmid": "39699974",
+      "doi": "10.1080/02640414.2024.2444713",
+      "kind": "growth",
+      "finding": "10 weeks of leg extensions with the hip less flexed (40 vs 90 degrees) grew the rectus femoris more, with no difference for the vastus lateralis.",
+      "quote": "Results indicated a greater hypertrophic response in the rectus femoris for the 40° condition, with \"extreme\" evidence supporting a hypertrophic response favouring the 40° hip angle for the rectus femoris (BF > 100; p(Distal/ATE & Proximal/ATE >0) > 0.999), and \"strong\" evidence supporting no difference in hypertrophic response for the vastus lateralis (BF = 0.07).",
+      "source_read": "abstract"
+    },
+    "isaacs2022": {
+      "pmid": "35885744",
+      "doi": "10.3390/healthcare10071217",
+      "kind": "growth",
+      "finding": "8 weeks of bodyweight squat-jump training (1644 jumps) raised power and jump height 25% but did not change vastus lateralis fibre CSA.",
+      "quote": "No muscle morphological changes in terms of the cross-sectional area (CSA) or muscle-fibre-type transition were observed after the plyometric training.",
+      "source_read": "abstract"
+    },
+    "coratella2018": {
+      "pmid": "29420390",
+      "doi": "10.1519/JSC.0000000000002463",
+      "kind": "growth",
+      "finding": "8 weeks of weighted jump squats or bodyweight squat jumps produced similar increases in vastus lateralis thickness; the weighted version added more lower-limb lean mass.",
+      "quote": "Although similar increases were observed in muscle thickness, fascicle length increased more in WJST (Effect size [ES] = 1.18, 0.82-1.54) than in BMSJT (ES = 0.54, 0.40-0.68), and pennation angle increased only in BMSJT (ES = 1.03, 0.78-1.29). Greater increases in LM were observed in WJST (ES = 0.44, 0.29-0.59) than in BMSJT (ES = 0.21, 0.07-0.37).",
+      "source_read": "abstract"
+    }
+  },
+  "movements": [
+    {
+      "profile": "squat",
+      "applies_to": ["Barbell Full Squat", "Barbell Hack Squat", "Barbell Squat", "Barbell Squat To A Bench", "Bodyweight Squat", "Box Squat", "Box Squat with Bands", "Box Squat with Chains", "Dumbbell Squat", "Dumbbell Squat To A Bench", "Jefferson Squats", "Narrow Stance Squats", "One Leg Barbell Squat", "Reverse Band Box Squat", "Reverse Band Power Squat", "Single-Leg High Box Squat", "Squat with Bands", "Squat with Chains", "Squat with Plate Movers", "Weighted Squat"],
+      "growth": { "status": "direct", "papers": ["kubo2019", "plotkin2023", "bloomquist2013", "kinoshita2026"], "measured": ["quadriceps", "glutes", "adductors", "hamstrings"], "summary": "Kubo and Plotkin: squats grow quads, adductors and glute max, not hamstrings or glute med/min; Bloomquist: deep squats grow the front thigh 4-7% more than shallow ones; Kinoshita 2026 (leg press, analog for the hack squat) confirms glute max and adductor magnus growth with no rectus femoris growth." },
+      "emg": { "status": "direct", "papers": ["caterisano2002", "contreras2016", "gullett2009", "yavuz2015", "coratella2021", "mccaw1999", "larsen2021", "collings2026"], "summary": "Glute max share rises with depth (16.9% partial to 35.4% full); stance width moves adductor longus and glute activity but not the quads; narrow high-bar shifts toward the vastus lateralis; squat is top tier for adductor magnus force." },
+      "searches": [],
+      "credits": { "quadriceps": 1, "glutes": 0.85, "adductors": 0.8, "lower back": 0.3, "hamstrings": 0.1, "abdominals": 0.1 },
+      "changes": [],
+      "note": "MRI studies: squats grow quads, adductors and glute max, not hamstrings. Going deep matters: full-depth squats grew the thigh more than half squats and shift more work to the glutes.",
+      "confidence": "high"
+    },
+    {
+      "profile": "NEW:jump-squat",
+      "applies_to": ["Freehand Jump Squat", "Weighted Jump Squat", "Speed Box Squat", "Speed Squats"],
+      "growth": { "status": "direct", "papers": ["coratella2018", "isaacs2022"], "measured": ["quadriceps"], "summary": "Weighted and bodyweight jump-squat training grew vastus lateralis thickness in soccer players, but 8 weeks of bodyweight squat jumps produced no fibre CSA change in untrained men." },
+      "emg": { "status": "analog", "papers": ["caterisano2002"], "summary": "No EMG of jump or speed squats was fetched; the back-squat EMG is the closest analog." },
+      "searches": ["(\"jump squat\"[tiab] OR \"jump squats\"[tiab] OR \"squat jump training\"[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR \"muscle volume\"[tiab])"],
+      "credits": { "quadriceps": 0.7, "glutes": 0.6, "adductors": 0.55, "lower back": 0.2, "calves": 0.15, "hamstrings": 0.1 },
+      "changes": [
+        { "muscle": "quadriceps", "from": 1, "to": 0.7, "paper": "isaacs2022", "why": "Explosive light-load sets are a mixed hypertrophy stimulus: one trial grew the vastus lateralis, another saw no fibre growth after 1644 jumps." },
+        { "muscle": "glutes", "from": 0.85, "to": 0.6, "paper": "isaacs2022", "why": "Scaled with the quads; sets stop far from failure." },
+        { "muscle": "adductors", "from": 0.8, "to": 0.55, "paper": "isaacs2022", "why": "Scaled with the quads." },
+        { "muscle": "lower back", "from": 0.3, "to": 0.2, "paper": "isaacs2022", "why": "Light loads." },
+        { "muscle": "calves", "from": null, "to": 0.15, "paper": "mullaney2011", "why": "Single-leg jumping drew the highest triceps surae EMG (129% MVIC) of the exercises tested; push-off is a plantarflexion." },
+        { "muscle": "abdominals", "from": 0.1, "to": null, "paper": "isaacs2022", "why": "Dropped: light loads, negligible trunk demand." }
+      ],
+      "note": "Jumps and speed reps build power more reliably than size; one trial grew the thigh, another found no fibre growth, so a set counts as part of a squat set.",
+      "confidence": "low"
+    },
+    {
+      "profile": "front-squat",
+      "growth": { "status": "analog", "papers": ["kubo2019", "bloomquist2013"], "measured": [], "summary": "No training study of the front squat measured muscle size; growth is inferred from back-squat MRI and depth studies." },
+      "emg": { "status": "direct", "papers": ["gullett2009", "contreras2016", "yavuz2015", "coratella2021"], "summary": "Front and back squats give similar overall EMG; the front squat drew more vastus medialis, and in bodybuilders more glute max/med (descent) and iliocostalis, with less semitendinosus." },
+      "searches": ["(\"front squat\"[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab])", "(\"front squat\"[tiab]) AND (\"back squat\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])"],
+      "credits": { "quadriceps": 1, "glutes": 0.85, "adductors": 0.75, "lower back": 0.3, "abdominals": 0.2, "hamstrings": 0.1 },
+      "changes": [
+        { "muscle": "glutes", "from": 0.7, "to": 0.85, "paper": "coratella2021", "why": "Three EMG studies found front-squat glute max activity equal to (Contreras 2016, Gullett 2009) or higher than (Coratella 2021) the back squat; no reason to discount it." },
+        { "muscle": "adductors", "from": 0.65, "to": 0.75, "paper": "contreras2016", "why": "Depth, not bar position, drives the hip work; partial step toward the back-squat value since no adductor EMG difference was reported." },
+        { "muscle": "lower back", "from": 0.25, "to": 0.3, "paper": "coratella2021", "why": "Front squat elicited iliocostalis more than all back-squat variants." }
+      ],
+      "note": "Front and back squats activate the legs alike in EMG studies; the front squat leans more on the vastus medialis and upper-back/erector bracing and less on the hamstrings.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "wide-squat",
+      "growth": { "status": "analog", "papers": ["kubo2019", "plotkin2023"], "measured": [], "summary": "No training study compared stance widths for muscle size; growth inferred from conventional-stance squat MRI." },
+      "emg": { "status": "direct", "papers": ["mccaw1999", "coratella2021", "larsen2021", "lee2026"], "summary": "Wider stance raised adductor longus and vastus lateralis (Coratella) or vastus medialis (Lee) activity and shifted moment to the hip with more glute max (Larsen); quads are not isolated by stance (McCaw)." },
+      "searches": ["(squat[tiab]) AND (\"stance width\"[tiab] OR \"wide stance\"[tiab] OR \"sumo\"[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"muscle volume\"[tiab])"],
+      "credits": { "quadriceps": 0.9, "adductors": 0.9, "glutes": 0.85, "lower back": 0.3, "hamstrings": 0.1 },
+      "changes": [],
+      "note": "Widening the stance raises adductor and glute activity in EMG studies without isolating any part of the quads. No growth trial has compared stance widths.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "lunge",
+      "growth": { "status": "direct", "papers": ["amanuma2025", "kubo2019"], "measured": ["quadriceps"], "summary": "9 weeks of lunges grew vastus lateralis and rectus femoris thickness as much as an incline leg press; glutes and adductors were not measured, so their credits still lean on squat MRI." },
+      "emg": { "status": "direct", "papers": ["mausehund2019", "mccurdy2021", "escamilla2025", "muyor2020", "collings2023", "arakawa2023", "collings2026"], "summary": "Split squat, RFESS and single-leg squat give similar glute max and VL EMG; RFESS adds biceps femoris; RFESS has a 44% bigger hip-extension moment per leg than the back squat and loaded split squats are top tier for glute max force; step-ups are top tier for adductor magnus." },
+      "searches": ["(lunge*[tiab] OR \"split squat\"[tiab] OR \"step-up\"[tiab] OR \"step up\"[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR \"muscle volume\"[tiab])", "(\"bulgarian split squat\"[tiab] OR \"rear foot elevated\"[tiab] OR \"rear-foot-elevated\"[tiab])", "(lunge*[tiab] OR \"step-up\"[tiab] OR \"split squat\"[tiab]) AND (training[tiab]) AND (gluteus[tiab]) AND (thickness[tiab] OR \"cross-sectional\"[tiab] OR volume[tiab] OR MRI[tiab] OR ultrasound[tiab])"],
+      "credits": { "quadriceps": 1, "glutes": 0.8, "adductors": 0.55, "hamstrings": 0.15, "calves": 0.05 },
+      "changes": [
+        { "muscle": "glutes", "from": 0.7, "to": 0.8, "paper": "arakawa2023", "why": "Per leg the RFESS produced a 44% larger hip-extension moment than the back squat at 10RM, and loaded split squats were tier 1 for glute max force (Collings 2023); the lunge should not credit the glutes well below the squat's growth-backed 0.85." },
+        { "muscle": "adductors", "from": 0.45, "to": 0.55, "paper": "collings2026", "why": "Step-ups ranked tier 1 for adductor magnus force like the squat, and long-step lunges raised adductor EMG (Escamilla 2025); kept below the squat's 0.8 because no growth study measured them." }
+      ],
+      "note": "Lunges grew the quads (including rectus femoris) as much as a leg press. Per leg, split squats load the hip extensors more than back squats. Variants differ in EMG, not in measured growth.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "lateral-lunge",
+      "growth": { "status": "direct", "papers": ["nunez2018"], "measured": ["quadriceps", "adductors", "calves"], "summary": "MRI, 6 weeks of flywheel lateral lunges grew the adductor magnus 11.1% and vastus medialis 12.6% (more than half squats), but the vastus lateralis/intermedius less than half squats; glutes not measured." },
+      "emg": { "status": "direct", "papers": ["lopezdecelis2024"], "summary": "Only quadriceps/glute-med EMG was found: the lateral lunge drew the most vastus medialis of four single-leg exercises. No adductor EMG of lateral lunges or Cossack squats was found." },
+      "searches": ["(\"lateral lunge\"[tiab] OR \"side lunge\"[tiab] OR \"cossack\"[tiab] OR \"lateral squat\"[tiab] OR \"side squat\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR hypertrophy[tiab] OR \"muscle thickness\"[tiab])", "(\"lateral lunge\"[tiab] OR \"side lunge\"[tiab] OR \"lateral squat\"[tiab] OR \"side-lunge\"[tiab]) AND (muscle activ*[tiab] OR electromyograph*[tiab] OR EMG[tiab] OR \"muscle force\"[tiab])", "Europe PMC: \"lateral lunge\" AND (electromyography OR EMG) AND adductor"],
+      "credits": { "quadriceps": 0.8, "adductors": 0.9, "glutes": 0.6, "hamstrings": 0.1 },
+      "changes": [
+        { "muscle": "adductors", "from": 0.75, "to": 0.9, "paper": "nunez2018", "why": "Lateral lunges grew the adductor magnus 11.1%, more than half squats did; the adductors are a primary target here, above the squat's 0.8." }
+      ],
+      "note": "MRI: lateral lunges grew the adductor magnus (+11%) and vastus medialis more than half squats, but the outer quad less. Glutes were not measured.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "sissy-squat",
+      "growth": { "status": "analog", "papers": ["larsen2025b", "kinoshita2026"], "measured": [], "summary": "No sissy-squat training study; the closest analog is the leg extension, which grows all four quadriceps heads, with more rectus femoris growth when the hip is extended as it is in a sissy squat." },
+      "emg": { "status": "none", "papers": [], "summary": "No EMG study of the sissy squat was found in PubMed or Europe PMC." },
+      "searches": ["\"sissy squat\"[tiab]", "Europe PMC: \"sissy squat\"", "(\"knee extension\"[tiab]) AND (\"hip extended\"[tiab] OR \"supine\"[tiab] OR \"hip position\"[tiab] OR \"hip angle\"[tiab]) AND (\"rectus femoris\"[tiab]) AND (hypertrophy[tiab] OR \"muscle volume\"[tiab])"],
+      "credits": { "quadriceps": 1 },
+      "changes": [],
+      "note": "A sissy squat is a knee extension with the hip open. Leg-extension studies show that hip position grows the rectus femoris best; no study has tested the sissy squat itself.",
+      "confidence": "low"
+    },
+    {
+      "profile": "hip-abduction",
+      "applies_to": ["Side-Lying Hip Abduction"],
+      "growth": { "status": "direct", "papers": ["attarieh2026"], "measured": ["abductors", "glutes"], "summary": "MRI, 10 weeks of cable hip abduction grew glute med+min 4% and glute max 5% (mostly the upper part); hip extension grew glute max 9% but med+min only 2%." },
+      "emg": { "status": "direct", "papers": ["distefano2009", "mcbeth2012", "dealmeidapaz2022", "selkowitz2013", "bolgla2005", "moore2020"], "summary": "Side-lying abduction gives the highest glute-med EMG of common exercises (70-81% MVIC), with TFL ~54% and glute max ~25%; abduction machine and clams match it for glute med with less TFL." },
+      "searches": [],
+      "credits": { "abductors": 1, "glutes": 0.45 },
+      "changes": [
+        { "muscle": "glutes", "from": 0.3, "to": 0.45, "paper": "attarieh2026", "why": "Hip-abduction training grew the gluteus maximus 5% (upper region 10%) versus 9% from hip-extension training, so it is about half a glute-max set; EMG (~25% MVIC) keeps it below 0.5." }
+      ],
+      "note": "MRI: abduction training grew glute med/min and also the upper glute max. Side-lying abduction gives the highest glute-med activity of common rehab exercises.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "NEW:standing-hip-abduction-bw",
+      "applies_to": ["Standing Hip Abduction"],
+      "growth": { "status": "direct", "papers": ["attarieh2026"], "measured": ["abductors", "glutes"], "summary": "The only growth trial used loaded cable standing abduction (glute med+min +4%, glute max +5%); no trial tested the unloaded standing version." },
+      "emg": { "status": "direct", "papers": ["bolgla2005", "moore2020"], "summary": "Unloaded standing hip abduction drew the least glute-med activity of six exercises; the meta-analysis found it reaches high activity only with added resistance." },
+      "searches": ["(\"standing hip abduction\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab])"],
+      "credits": { "abductors": 0.75, "glutes": 0.3 },
+      "changes": [
+        { "muscle": "abductors", "from": 1, "to": 0.75, "paper": "bolgla2005", "why": "Done with bodyweight only, standing abduction is the lowest-activation abductor exercise; it needs added resistance (cable/band) to reach high glute-med activity (Moore 2020). Use the side-lying numbers if loaded." }
+      ],
+      "note": "Without a cable or band, standing abduction is the lightest abductor exercise measured. Add resistance or use side-lying abduction to make it a full set.",
+      "confidence": "low"
+    },
+    {
+      "profile": "hip-adduction",
+      "growth": { "status": "direct", "papers": ["alonsofernandez2022", "alonsocalvete2021"], "measured": ["adductors"], "summary": "8 weeks of Copenhagen adductions grew adductor thickness ~18% in active adults, but not more than regular training in U-17 soccer players." },
+      "emg": { "status": "direct", "papers": ["serner2014", "collings2026"], "summary": "The Copenhagen adduction is among the highest-intensity adductor exercises (adductor longus EMG range across exercises 14-108%) and the long-lever version is tier 1 for every adductor's force; abdominal and gluteal EMG stayed low (5-48%)." },
+      "searches": [],
+      "credits": { "adductors": 1, "abdominals": 0.3 },
+      "changes": [],
+      "note": "The Copenhagen adduction loads every adductor harder than any other exercise tested and grew adductor thickness ~18% in 8 weeks. The abs and glutes work, but only lightly.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "standing-calf",
+      "growth": { "status": "direct", "papers": ["kinoshita2023", "kassiano2024", "nunes2020"], "measured": ["calves"], "summary": "Standing raises grew the triceps surae 5.6% vs 2.1% seated; straight-knee raises grew both gastrocnemius heads, with toes-out favouring the medial head (8.4%) and toes-in the lateral (9.1%)." },
+      "emg": { "status": "direct", "papers": ["gentil2020", "riemann2011", "hebertlosier2012", "kovacs2024"], "summary": "Straight-knee calf raises activate soleus and both gastrocnemius heads about equally (~51-52%); foot rotation shifts medial vs lateral gastrocnemius; bending the knee drops gastrocnemius activity." },
+      "searches": [],
+      "credits": { "calves": 1 },
+      "changes": [],
+      "note": "Straight-knee raises train all three calf muscles. Toes-out grew the inner gastrocnemius more and toes-in the outer head, so varying foot position spreads the growth.",
+      "confidence": "high"
+    },
+    {
+      "profile": "seated-calf",
+      "growth": { "status": "direct", "papers": ["kinoshita2023"], "measured": ["calves"], "summary": "Seated raises grew the triceps surae 2.1% vs 5.6% standing: the gastrocnemius barely grew, the soleus about the same." },
+      "emg": { "status": "direct", "papers": ["kovacs2024", "hebertlosier2012"], "summary": "With the knee at 90 degrees, medial gastrocnemius EMG fell 35% and torque 31%, and the soleus did not compensate." },
+      "searches": [],
+      "credits": { "calves": 0.4 },
+      "changes": [],
+      "note": "Knee bent at 90 degrees, the gastrocnemius is switched off (EMG −35%) and barely grows; this is a soleus exercise and counts as under half a calf set.",
+      "confidence": "high"
+    },
+    {
+      "profile": "NEW:balance",
+      "applies_to": ["Balance Board"],
+      "growth": { "status": "none", "papers": [], "summary": "No balance-board or wobble-board training study measuring muscle size was found." },
+      "emg": { "status": "direct", "papers": ["mullaney2011"], "summary": "Single-leg wobble-board balance drew 25% MVIC from the triceps surae, about a fifth of a single-leg heel raise (112%)." },
+      "searches": ["(\"balance training\"[tiab] OR \"wobble board\"[tiab] OR \"balance board\"[tiab] OR \"sensorimotor training\"[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab] OR \"cross-sectional area\"[tiab] OR \"muscle volume\"[tiab])"],
+      "credits": { "calves": 0.1 },
+      "changes": [
+        { "muscle": "calves", "from": 1, "to": 0.1, "paper": "mullaney2011", "why": "Wobble-board balance runs at 25% MVIC, far below a hypertrophy set, and no growth study exists." },
+        { "muscle": "hamstrings", "from": 0.5, "to": null, "paper": "mullaney2011", "why": "Dropped: low-intensity balance work, no evidence of growth." },
+        { "muscle": "quadriceps", "from": 0.5, "to": null, "paper": "mullaney2011", "why": "Dropped: low-intensity balance work, no evidence of growth." }
+      ],
+      "note": "Balance work is skill training, not hypertrophy training: the calves run at about a fifth of a heel raise's activity. It counts as a token calf set.",
+      "confidence": "medium"
+    }
+  ],
+  "unresolved": [
+    "Lunge family: the evidence does not separate walking lunge, RFESS and step-up for growth, so no split is proposed. EMG hints that the RFESS adds more hamstring coactivation (76% vs 62% MVIC) and step-ups add more glute max, but neither is growth data.",
+    "Núñez 2018 found medial gastrocnemius growth (7-8%) in both flywheel groups (lateral lunge and half squat). That is a flywheel push-off effect, and no calves credit was added to lateral-lunge.",
+    "No adductor EMG for the lateral lunge or Cossack squat was found. The lateral-lunge glute credit (0.6) is still an estimate.",
+    "Front-squat and wide-squat have no growth study of their own. Abstract-only reads of Gullett 2009 and Contreras 2016 give no %MVIC values.",
+    "Signorile 2002 (J Strength Cond Res, knee angle and triceps surae EMG, PMID 12173959) was read but not cited because PubMed lists no DOI. Kovács 2024 covers the same point.",
+    "The Copenhagen growth trials do not say in the abstract whether the exercise was dynamic or an isometric plank hold. 'Copenhagen Plank' may be the isometric version, which could deserve less than 1.0.",
+    "jump-squat split: the squat regex also catches Speed Squats / Speed Box Squat. Including them assumes light, dynamic-effort loads. Move them back to 'squat' if they are taken near failure.",
+    "Standing Hip Abduction at 0.75 assumes bodyweight only. If the library entry is done with a cable or band, use the side-lying numbers."
+  ]
+}

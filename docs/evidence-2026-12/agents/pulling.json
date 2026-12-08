@@ -1,0 +1,704 @@
+{
+  "group": "pulling",
+  "papers": {
+    "paoli2016": {
+      "pmid": "27258300",
+      "doi": "10.3390/nu8060331",
+      "kind": "growth",
+      "finding": "Untrained men did a mixed programme (bench press, lat pulldowns, seated rows, shoulder press, hammer curls, external rotation). The abstract reports latissimus dorsi whole-muscle and fibre CSA grew, but the gain cannot be credited to any one pull. Strength rose 17%.",
+      "quote": "RT induced a significant gain in strength (+17%, p < 0.0001), whole muscle CSA (p = 0.024), and single muscle fibers CSA (p < 0.05) of LDM in all subjects. [Methods:] The exercises performed throughout the program were: bench press, latissimus pulldowns, seated rows, shoulder press, biceps hammer curls, and dumbbell lying external rotation.",
+      "source_read": "fulltext"
+    },
+    "li2025": {
+      "pmid": "39860068",
+      "doi": "10.3390/life15010128",
+      "kind": "growth",
+      "finding": "8 weeks of lat pull-down-only training did not change flexed arm circumference (training-alone group 27.59 to 27.29 cm; no main effect of time). This is a girth measure only, but it is a null result for elbow-flexor size from a vertical pull.",
+      "quote": "Participants of both groups engaged in lat pull-down training programs for 8 weeks ... The FAC of the RT + tDCS group during pre- and post-training tests was 28.23 ± 2.66 and 27.75 ± 2.55 cm, whereas the values for the RT group were 27.59 ± 2.53 and 27.29 ± 2.02 cm. The findings revealed no significant main effect of training time (F = 2.61, p = 0.12, ES = 0.10) or group (F = 0.27, p = 0.61, ES = 0.01).",
+      "source_read": "fulltext"
+    },
+    "dickie2017": {
+      "pmid": "28011412",
+      "doi": "10.1016/j.jelekin.2016.11.004",
+      "kind": "emg",
+      "finding": "Supinated (chin-up), pronated, neutral and rope pull-ups activated the shoulder-arm-forearm muscles about equally. The one exception was the middle trapezius: the pronated grip averaged 48.0 %MVIC against 27.4 for the neutral grip.",
+      "quote": "Over a full repetition, the pronated grip resulted in significantly greater EMGPEAK (60.1±22.5vs. 37.1±13.1%MVIC; P=0.004; Effect Size [ES; Cohen's d]=1.19) and EMGARV (48.0±21.2vs. 27.4±10.7%MVIC; P=0.001; ES=1.29) of the middle trapezius when compared to the neutral grip pull-up. ... Results indicate that EMGPEAK and EMGARV of the shoulder-arm-forearm complex during complete repetitions of pull-up variants are similar despite varying hand orientations",
+      "source_read": "abstract"
+    },
+    "andersen2014": {
+      "pmid": "24662157",
+      "doi": "10.1097/JSC.0000000000000232",
+      "kind": "emg",
+      "finding": "Lat pull-downs with narrow, medium and wide pronated grips (1, 1.5 and 2 times biacromial width) produced similar latissimus, trapezius and infraspinatus EMG across the whole movement.",
+      "quote": "Fifteen men performed 6RM in the lat pull-down with narrow, medium, and wide grips (1, 1.5, and 2 times the biacromial distance) in a randomized and counterbalanced order. ... There was similar EMG activation between grip widths for latissimus, trapezius, or infraspinatus, but a tendency for biceps brachii activation to be greater for medium vs. narrow (p = 0.09), when the entire movement was analyzed.",
+      "source_read": "abstract"
+    },
+    "lusk2010": {
+      "pmid": "20543740",
+      "doi": "10.1519/JSC.0b013e3181ddb0ab",
+      "kind": "emg",
+      "finding": "In the lat pull-down a pronated grip produced more latissimus activity than a supinated grip, whatever the width. Grip type did not change middle-trapezius or biceps activity.",
+      "quote": "Repeated-measures analysis of variance for each muscle revealed that a pronated grip elicited greater LD activity than a supinated grip (p < 0.05), but had no influence of grip type on the MT and BB muscles.",
+      "source_read": "abstract"
+    },
+    "signorile2002": {
+      "pmid": "12423182",
+      "doi": "10.1519/1533-4287(2002)016<0539:aceiom>2.0.co;2",
+      "kind": "emg",
+      "finding": "Of four lat pull-down grips (close, supinated, wide in front, wide behind the neck), the wide grip pulled in front produced the most latissimus activity in both phases.",
+      "quote": "Four different common variations of the lat pull-down were used: close grip (CG), supinated grip (SG), wide grip anterior (WGA), and wide grip posterior (WGP). ... performance of the lat pull-down exercise using the WGA hand position produces greater muscle activity in the LD than any other hand position during both the concentric or eccentric phases of the movement.",
+      "source_read": "abstract"
+    },
+    "sperandei2009": {
+      "pmid": "19855327",
+      "doi": "10.1519/JSC.0b013e3181b8d30a",
+      "kind": "emg",
+      "finding": "Latissimus EMG did not differ between behind-the-neck, front and V-bar pull-downs. Behind-the-neck raised posterior-deltoid and biceps activity.",
+      "quote": "For LD, there was no difference between techniques. PD presented BNL higher than FNL/V-bar and FNL higher than V-bar in the concentric phase and BNL higher than V-bar in the eccentric phase. BB exhibited BNL higher than V-bar/FNL and V-bar higher than FNL in both concentric and eccentric phases.",
+      "source_read": "abstract"
+    },
+    "doma2013": {
+      "pmid": "24245055",
+      "doi": "10.1080/14763141.2012.760204",
+      "kind": "emg",
+      "finding": "During the concentric phase, chin-ups produced more biceps and erector spinae activity than lat pull-downs. Within the chin-up, biceps, lats and erectors all exceeded pectoralis major.",
+      "quote": "Normalized EMG of BB and ES and kinematics of shoulder and C7 for chin-ups were greater than lat-pull down exercises during the concentric phase (p < 0.05). ... For chin-ups, BB, LD, and ES were greater than PM during the concentric phase",
+      "source_read": "abstract"
+    },
+    "snarr2017": {
+      "pmid": "28828073",
+      "doi": "10.1515/hukin-2017-0068",
+      "kind": "emg",
+      "finding": "Traditional, suspension-strap and towel pull-ups produced the same latissimus, biceps and posterior-deltoid activity. Towel pull-ups produced less middle-trapezius activity than the bar.",
+      "quote": "No significant differences existed within the latissimus dorsi, biceps brachii or posterior deltoid between any of the exercises. For the middle trapezius, towel pull-ups provided significantly lower muscle activity than the traditional pull-up, while no differences between suspension pull-ups and the other variations occurred.",
+      "source_read": "abstract"
+    },
+    "pouly2026": {
+      "pmid": "42950064",
+      "doi": "10.1080/14763141.2026.2743113",
+      "kind": "emg",
+      "finding": "In pull-ups, a wide and angled hand position raised pectoralis major and rectus abdominis activity (+14 and +15 %MVIC). A straight (0°) grip raised latissimus, lower trapezius and infraspinatus activity, up to 60% MVIC.",
+      "quote": "The results showed that placing the hands in a wide position (i.e. 50%) and at a pronounced angle (i.e. 30°) increased the activations of the pectoralis major and the rectus abdominis (+14% and +15% of the maximal voluntary isometric contraction, MVIC). Using a 0° angle increased the activation of the infraspinatus, inferior trapezius and latissimus dorsi up to 60% MVIC.",
+      "source_read": "abstract"
+    },
+    "dinunzio2019": {
+      "pmid": "29768093",
+      "doi": "10.1080/14763141.2018.1452971",
+      "kind": "emg",
+      "finding": "Adding a kip to a pull-up raised rectus abdominis activity by 28.7 %MVIC and lowered biceps activity by 26.7 %MVIC compared with a strict pull-up.",
+      "quote": "The recruitment of core and lower body muscles was significantly higher in the KPU (% MVIC increase): rectus abdominis (28.7 ± 4.7%, p < 0.001), external oblique (21.8 ± 4.1%, p < 0.001), iliopsoas (26.1 ± 5.5%, p = 0.001) and tensor fasciae latae (13.5 ± 2.3%, p < 0.001). Correspondingly, the biceps brachii had lower activation in the KPU (% MVIC decrease): (26.7 ± 0.6%, p = 0.006).",
+      "source_read": "abstract"
+    },
+    "walker2023": {
+      "pmid": "38288256",
+      "doi": "10.70252/FJQL7859",
+      "kind": "emg",
+      "finding": "Muscle-up EMG covered a pull phase and a push phase, recording lats, biceps, triceps, pectoralis major, trapezius, serratus and forearm flexors. Ring muscle-ups drew more biceps, forearm and upper-trapezius activity in the pull and more triceps in the push than bar muscle-ups. The abstract gives no %MVIC values.",
+      "quote": "Muscle recruitment of the upper (UT) and lower trapezius (LT), serratus anterior (SA), pectoralis major (PM), latissimus dorsi (LD), triceps brachii (TB), biceps brachii (BB), and forearm flexors (FF) was assessed using electromyography. ... The RMU significantly elicited more muscle activation in the UT (p = 0.007), BB (p = 0.001), and FF (p = 0.001) during the pull phase. The RMU also significantly elicited more muscle activation in the TB (p = 0.025) and BB (p = 0.001) during the push phase.",
+      "source_read": "abstract"
+    },
+    "fenwick2009": {
+      "pmid": "19197209",
+      "doi": "10.1519/JSC.0b013e3181942019",
+      "kind": "emg",
+      "finding": "Of the inverted row, standing bent-over row and standing one-arm cable row, the inverted row produced the most latissimus, upper-back and hip-extensor activity with the least lumbar-erector activity. The bent-over row activated the whole back heavily and put the largest load on the lumbar spine.",
+      "quote": "The inverted row elicited the highest activation of the latissimus dorsi muscles, upper-back, and hip extensor muscles. The lower activation of the lumbar erector spinae muscles during the inverted row corresponded to the lower spine load measured. The standing bent-over row produced large activation symmetrically across the back, but it produced the largest lumbar spine load.",
+      "source_read": "abstract"
+    },
+    "saeterbakken2015": {
+      "pmid": "26134664",
+      "doi": "10.1055/s-0034-1398646",
+      "kind": "emg",
+      "finding": "A bilateral free-weight bent-over row drew 34% more erector spinae EMG than a machine row and 12% more than a one-arm free-weight row. One-arm rows shifted work to the external oblique.",
+      "quote": "In bilateral free-weight row, EMG activity in erector spinae was greater than bilateral machine- (+34%, P=0.004) and unilateral free-weight rows (+12%, P=0.016). ... 2) unilateral performance of exercises activated the external oblique more than bilateral performance, regardless of exercise",
+      "source_read": "abstract"
+    },
+    "youdas2016": {
+      "pmid": "26422610",
+      "doi": "10.1519/JSC.0000000000001210",
+      "kind": "emg",
+      "finding": "In bodyweight inverted rows, biceps, lats, lower trapezius and posterior deltoid all exceeded 61% MVIC. Upper and middle trapezius and multifidus reached 41-60%, and the lumbar erector (longissimus) and rectus abdominis 21-40%.",
+      "quote": "Four muscles (BB, LD, LT, and PD) demonstrated very high (>61% MVIC) EMG activation during all 4 exercise conditions. Three muscles (UT, MT, and LM) demonstrated high (41-60% MVIC) activation, whereas 2 muscles (LTh and RA) demonstrated moderate (21-40% MVIC) activation.",
+      "source_read": "abstract"
+    },
+    "youdas2020": {
+      "pmid": "29944029",
+      "doi": "10.1080/09593985.2018.1486491",
+      "kind": "emg",
+      "finding": "During an inverted row, longissimus thoracis and multifidus reached 54-66% MVIC and rectus abdominis/external oblique 34-40% MVIC: the trunk works as a stabiliser.",
+      "quote": "Spinal stabilizer EMG activation values ranged from 34% to 40% maximum voluntary isometric contraction (MVIC) for the RA and EO and from 54% to 66% MVIC for the LT and MF.",
+      "source_read": "abstract"
+    },
+    "andersen2012": {
+      "pmid": "22076101",
+      "doi": "10.1519/JSC.0b013e31823f8d24",
+      "kind": "emg",
+      "finding": "In women, the one-arm row activated the middle trapezius more than the upper trapezius (difference 21-30 points of maximal EMG). It also favoured the lower over the upper trapezius.",
+      "quote": "Several of the investigated exercises-press-up, prone flexion, one-arm row, and prone abduction at Borg 3 and press-up, push-up plus, and one-arm row at Borg 8-predominantly activated the lower trapezius over the upper trapezius (activation difference [Δ] 13-30%). ... The middle trapezius was activated over the upper trapezius by one-arm row and prone abduction (Δ21-30%).",
+      "source_read": "abstract"
+    },
+    "padovan2025": {
+      "pmid": "43081124",
+      "doi": "10.5114/jhk/209550",
+      "kind": "emg",
+      "finding": "In the seated row (HD-sEMG), a narrow grip produced more latissimus activity. A wide grip produced more upper, middle and lower trapezius and lateral-deltoid activity.",
+      "quote": "Overall, the narrow-SR showed greater EMG amplitude of the latissimus dorsi in both phases (ES = 1.08), whereas the wide-SR elicited higher excitation for the upper trapezius (ES = 1.35 concentric; ES = 2.79 eccentric), middle trapezius (ES = 1.24; 1.44), lower trapezius (ES = 0.90; 0.71), lateral deltoid (ES = 1.03; 0.58)",
+      "source_read": "abstract"
+    },
+    "fischer2025": {
+      "pmid": "40513198",
+      "doi": "10.1016/j.jelekin.2025.103025",
+      "kind": "emg",
+      "finding": "In the chest-supported prone barbell row, sEMG of middle trapezius, rear deltoid, lats and biceps changed little with range of motion. Only the lats were higher in the upper-half range.",
+      "quote": "SEMG measurements were taken for the trapezius transversus (TT), rear deltoid (RD), latissimus dorsi (LD) and biceps brachii (BB). ... The LD showed significantly higher mean muscle excitation in the upper-half ROM compared to both the lower-half ROM (p < 0.001, d =  - 0.59) and full ROM (p < 0.001, d =  - 0.58). ... The effect of ROM during the prone barbell row exercise on muscle excitation was of a medium magnitude only, as well as inconsistent",
+      "source_read": "abstract"
+    },
+    "zhu2025": {
+      "pmid": "41964926",
+      "doi": "10.37190/abb/217836",
+      "kind": "biomech",
+      "finding": "OpenSim model: the bent-over dumbbell row produced 47.911 N of posterior-deltoid force, against 58.591 N for a bent-over lateral raise and 58.183 N for a face pull. That is about four-fifths of a dedicated rear-delt exercise.",
+      "quote": "Tukey's HSD post-hoc tests revealed that both BDLR (58.591 N) and SFP (58.183 N) elicited comparable high activation levels with no statistically significant difference ( p > 0.05). However, both exercises produced significantly higher muscle forces compared to BDR (47.911 N, p < 0.001).",
+      "source_read": "abstract"
+    },
+    "kara2021": {
+      "pmid": "34911072",
+      "doi": "10.4085/1062-6050-0053.21",
+      "kind": "emg",
+      "finding": "In resisted scapular retraction, middle trapezius reached 30.5-51.6% MVIC, upper trapezius 15.8-54.7% (rising with arm abduction) and lower trapezius 21.4-25.5%. The middle trapezius led with the arm low.",
+      "quote": "The mean muscle activity ranged from 15.8% to 54.7% maximal voluntary isometric contraction (MVIC) for UT, 30.5% to 51.6% MVIC for MT, and 21.4% to 25.5% MVIC for LT. ... Post hoc analysis revealed that the MT was more activated than the UT and LT during both retraction at 0° (P < .001 and P = .01, respectively) and 120°",
+      "source_read": "abstract"
+    },
+    "park2013": {
+      "pmid": "24064179",
+      "doi": "10.1016/j.jelekin.2013.08.006",
+      "kind": "emg",
+      "finding": "In isometric pull-downs, latissimus activity fell and lower-trapezius activity rose as the arm was raised from 60° to 120°. Pulling down from a high (overhead) arm position favours the lower trapezius.",
+      "quote": "The latissimus dorsi activity and ratio between the latissimus dorsi and the inferior fibers of trapezius were significantly decreased as shoulder elevation angle increased from 60° to 120°. The inferior fibers of trapezius activity was significantly increased with shoulder elevation angle.",
+      "source_read": "abstract"
+    },
+    "difonza2026": {
+      "pmid": "42647355",
+      "doi": "10.3390/jfmk11030315",
+      "kind": "review",
+      "finding": "Narrative review of 23 latissimus EMG studies. Pull-up grips give broadly similar lat activity, a front bar path is best in the pull-down, and the inverted row topped the rows in one small study. All of this is acute EMG, not growth.",
+      "quote": "Twenty-three eligible studies were included and appraised using a six-criterion methodological checklist. ... Among rowing variants, the inverted row produced the highest LD amplitude in a single, small preliminary study that requires replication. Pull-up variations showed broadly similar LD activation across grip configurations",
+      "source_read": "abstract"
+    }
+  },
+  "movements": [
+    {
+      "profile": "chin-up",
+      "applies_to": [
+        "Chin-Up",
+        "Gironda Sternum Chins",
+        "Gorilla Chin/Crunch",
+        "Mixed Grip Chin",
+        "One Arm Chin-Up",
+        "Side To Side Chins"
+      ],
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "gentil2015",
+          "li2025"
+        ],
+        "measured": [
+          "biceps"
+        ],
+        "summary": "Only the elbow flexors have been measured after a vertical pull: pulldowns grew them as much as curls in untrained men (Gentil 2015), but 8 weeks of pulldowns left arm girth unchanged in Li 2025. No study has measured lat, mid-back, trap or rear-delt size after chin-ups, pull-ups or pulldowns."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "youdas2010",
+          "dickie2017",
+          "doma2013",
+          "lusk2010"
+        ],
+        "summary": "Youdas found more biceps in the chin-up than the pull-up, but Dickie (supinated vs pronated vs neutral) and Lusk (pulldown grips) found biceps activity unchanged by grip. Chin-ups out-activate pulldowns on biceps and erectors (Doma)."
+      },
+      "searches": [],
+      "credits": {
+        "lats": 1.0,
+        "biceps": 0.6,
+        "middle back": 0.4,
+        "forearms": 0.3,
+        "rear delt": 0.15,
+        "abdominals": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "biceps",
+          "from": 0.65,
+          "to": 0.6,
+          "paper": "dickie2017",
+          "why": "Two of three grip comparisons (Dickie 2017; Lusk 2010) found biceps activity unaffected by a supinated grip, so the premium over the pull-up (0.5) is narrowed rather than removed (Youdas 2010 still favours the chin-up)."
+        }
+      ],
+      "note": "Biceps work is real but its size is unproven: one pulldown study grew the arms like curls, another found no change. Back growth from chin-ups has never been measured — the lat credit rests on EMG.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "NEW:rowing-ergometer",
+      "applies_to": [
+        "Rowing Machine"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No study measured muscle size from rowing-ergometer training in isolation."
+      },
+      "emg": {
+        "status": "none",
+        "papers": [],
+        "summary": "Ergometer EMG studies found (e.g. So 2007) report fatigue/sequencing in rowers, not normalised amplitudes usable for credits."
+      },
+      "searches": [
+        "(\"rowing ergometer\"[tiab] OR \"ergometer rowing\"[tiab] OR \"indoor rowing\"[tiab]) AND (training[tiab]) AND (\"muscle thickness\"[tiab] OR \"lean mass\"[tiab] OR hypertrophy[tiab] OR \"cross-sectional area\"[tiab])",
+        "(row[tiab] OR rows[tiab] OR rowing[tiab]) AND (electromyograph*[tiab] OR EMG[tiab]) AND (latissimus[tiab] OR trapezius[tiab] OR rhomboid*[tiab] OR \"erector spinae\"[tiab]) AND (exercise*[tiab])"
+      ],
+      "credits": {
+        "lats": 0.25,
+        "middle back": 0.25,
+        "quadriceps": 0.25,
+        "glutes": 0.2,
+        "biceps": 0.1,
+        "lower back": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "lats",
+          "from": null,
+          "to": 0.25,
+          "paper": null,
+          "why": "New profile, low-confidence estimate. It replaces the chin-up credits that 'Rowing Machine' gets today through a regex bug: /chin|gironda/ matches 'maCHINe'. Use a word boundary (/\\bchin/) or match this profile first."
+        },
+        {
+          "muscle": "middle back",
+          "from": null,
+          "to": 0.25,
+          "paper": null,
+          "why": "New profile, low-confidence estimate. It replaces the chin-up credits that 'Rowing Machine' gets today through a regex bug: /chin|gironda/ matches 'maCHINe'. Use a word boundary (/\\bchin/) or match this profile first."
+        },
+        {
+          "muscle": "quadriceps",
+          "from": null,
+          "to": 0.25,
+          "paper": null,
+          "why": "New profile, low-confidence estimate. It replaces the chin-up credits that 'Rowing Machine' gets today through a regex bug: /chin|gironda/ matches 'maCHINe'. Use a word boundary (/\\bchin/) or match this profile first."
+        },
+        {
+          "muscle": "glutes",
+          "from": null,
+          "to": 0.2,
+          "paper": null,
+          "why": "New profile, low-confidence estimate. It replaces the chin-up credits that 'Rowing Machine' gets today through a regex bug: /chin|gironda/ matches 'maCHINe'. Use a word boundary (/\\bchin/) or match this profile first."
+        },
+        {
+          "muscle": "biceps",
+          "from": null,
+          "to": 0.1,
+          "paper": null,
+          "why": "New profile, low-confidence estimate. It replaces the chin-up credits that 'Rowing Machine' gets today through a regex bug: /chin|gironda/ matches 'maCHINe'. Use a word boundary (/\\bchin/) or match this profile first."
+        },
+        {
+          "muscle": "lower back",
+          "from": null,
+          "to": 0.1,
+          "paper": null,
+          "why": "New profile, low-confidence estimate. It replaces the chin-up credits that 'Rowing Machine' gets today through a regex bug: /chin|gironda/ matches 'maCHINe'. Use a word boundary (/\\bchin/) or match this profile first."
+        }
+      ],
+      "note": "Conditioning work. Whole-body and low-load, so it counts as a small fraction of a back or leg set. No study measured growth or normalised muscle activity.",
+      "confidence": "low"
+    },
+    {
+      "profile": "pull-up",
+      "applies_to": [
+        "Band Assisted Pull-Up",
+        "Pullups",
+        "Rocky Pull-Ups/Pulldowns",
+        "V-Bar Pullup",
+        "Weighted Pull Ups",
+        "Wide-Grip Rear Pull-Up"
+      ],
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "gentil2015",
+          "li2025",
+          "paoli2016"
+        ],
+        "measured": [
+          "biceps"
+        ],
+        "summary": "Elbow flexors only, with conflicting results (Gentil +6.1% thickness vs Li no girth change). The only lat-size result (Paoli 2016) came from a six-exercise programme with pulldowns and seated rows, so it cannot be attributed to the pull. No single-movement study measured lats, traps, rhomboids or rear delt."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "youdas2010",
+          "dickie2017",
+          "snarr2017",
+          "andersen2014",
+          "lusk2010",
+          "signorile2002",
+          "sperandei2009",
+          "pouly2026"
+        ],
+        "summary": "Lats are the dominant muscle in every variant. Grip width changes lat EMG little (Andersen, Snarr, Dickie, Pouly), a pronated grip adds middle trapezius (Dickie) and lats (Lusk), and behind-the-neck pulling shifts work to rear delt and biceps without more lat (Sperandei)."
+      },
+      "searches": [],
+      "credits": {
+        "lats": 1.0,
+        "biceps": 0.5,
+        "middle back": 0.45,
+        "forearms": 0.3,
+        "rear delt": 0.2,
+        "traps": 0.1,
+        "abdominals": 0.1
+      },
+      "changes": [],
+      "note": "Lat and back credits come from muscle-activity studies; no trial has measured back growth from pull-ups. Grip width barely matters; an overhand grip adds mid-trap work. Band assistance shifts load, not muscles.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "pull-up",
+      "applies_to": [
+        "Rope Climb",
+        "London Bridges"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No training study of rope climbing measured muscle size."
+      },
+      "emg": {
+        "status": "analog",
+        "papers": [
+          "dickie2017"
+        ],
+        "summary": "No rope-climb EMG found. Analog: Dickie 2017's rope pull-up (vertical pull on hanging ropes) activated the shoulder-arm-forearm muscles like bar pull-ups."
+      },
+      "searches": [
+        "(\"rope climb\"[tiab] OR \"rope climbing\"[tiab] OR \"rope-climbing\"[tiab]) AND (electromyograph*[tiab] OR EMG[tiab] OR muscle[tiab])",
+        "EPMC: \"rope climb\" AND (electromyography OR EMG)"
+      ],
+      "credits": {
+        "lats": 1.0,
+        "biceps": 0.5,
+        "middle back": 0.45,
+        "forearms": 0.3,
+        "rear delt": 0.2,
+        "traps": 0.1,
+        "abdominals": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "middle back",
+          "from": 0.5,
+          "to": 0.45,
+          "paper": "dickie2017",
+          "why": "London Bridges (unprofiled, tag-credited) joins the pull-up profile; Dickie's rope pull-up behaved like a bar pull-up. Add 'london bridge' to the pull-up regex."
+        },
+        {
+          "muscle": "forearms",
+          "from": 0.5,
+          "to": 0.3,
+          "paper": "dickie2017",
+          "why": "London Bridges only: follows the pull-up profile value. Grip demand on two ropes is likely higher; defer the forearm number to the forearm/grip researcher."
+        },
+        {
+          "muscle": "rear delt",
+          "from": null,
+          "to": 0.2,
+          "paper": "dickie2017",
+          "why": "London Bridges only: pull-up profile value."
+        },
+        {
+          "muscle": "traps",
+          "from": null,
+          "to": 0.1,
+          "paper": "dickie2017",
+          "why": "London Bridges only: pull-up profile value."
+        },
+        {
+          "muscle": "abdominals",
+          "from": null,
+          "to": 0.1,
+          "paper": "dickie2017",
+          "why": "London Bridges only: pull-up profile value."
+        }
+      ],
+      "note": "A rope climb is a pull-up on ropes: rope pull-ups activated the same muscles as bar pull-ups. No study has measured growth from it.",
+      "confidence": "low"
+    },
+    {
+      "profile": "NEW:muscle-up",
+      "applies_to": [
+        "Muscle Up",
+        "Kipping Muscle Up"
+      ],
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No muscle-up training study measured size. The pull phase inherits the pull-up's (biceps-only) evidence."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "walker2023",
+          "dinunzio2019"
+        ],
+        "summary": "Walker 2023 recorded lats, biceps, triceps and pec major through the pull and push (dip) phases; rings raise biceps/triceps demand. Kipping (Dinunzio) adds about 29 %MVIC rectus abdominis and cuts biceps activity."
+      },
+      "searches": [],
+      "credits": {
+        "lats": 1.0,
+        "biceps": 0.5,
+        "middle back": 0.45,
+        "triceps": 0.35,
+        "forearms": 0.3,
+        "rear delt": 0.2,
+        "chest": 0.2,
+        "front delt": 0.2,
+        "abdominals": 0.15,
+        "traps": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "triceps",
+          "from": null,
+          "to": 0.35,
+          "paper": "walker2023",
+          "why": "Muscle-ups end in a dip-style push phase in which triceps EMG was recorded and was rep-limiting on rings; the pull-up profile credited no pushing muscles. Magnitude is an estimate (no %MVIC in abstract)."
+        },
+        {
+          "muscle": "chest",
+          "from": null,
+          "to": 0.2,
+          "paper": "walker2023",
+          "why": "Pectoralis major is active in the push phase; estimate below a dip's chest credit because the press-out is short."
+        },
+        {
+          "muscle": "front delt",
+          "from": null,
+          "to": 0.2,
+          "paper": "walker2023",
+          "why": "Transition and press-out load the anterior shoulder; estimate."
+        },
+        {
+          "muscle": "abdominals",
+          "from": 0.1,
+          "to": 0.15,
+          "paper": "dinunzio2019",
+          "why": "The kip raises rectus abdominis activity by 28.7 %MVIC over a strict pull-up."
+        }
+      ],
+      "note": "A pull-up plus a short dip: lats and biceps on the way up, triceps and chest on the press-out. Kipping moves work from the arms to the abs.",
+      "confidence": "low"
+    },
+    {
+      "profile": "supported-row",
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "mannarino2021"
+        ],
+        "measured": [
+          "biceps"
+        ],
+        "summary": "Rows grew the elbow flexors 5.2% vs 11.1% for curls (Mannarino). No row study measured mid-back, lat, rear-delt or trap size."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "fischer2025",
+          "lehman2004",
+          "padovan2025"
+        ],
+        "summary": "Prone barbell row EMG covered mid trap, rear delt, lats and biceps, with little change by range (Fischer). Rows lead on mid-trap/rhomboid activity (Lehman). A wider grip shifts work to the traps and a narrow grip to the lats (Padovan, seated row)."
+      },
+      "searches": [],
+      "credits": {
+        "middle back": 1.0,
+        "lats": 0.8,
+        "biceps": 0.45,
+        "rear delt": 0.45,
+        "traps": 0.3,
+        "forearms": 0.2
+      },
+      "changes": [],
+      "note": "The chest pad removes the lower-back work, leaving mid-back, lats and rear delts. The biceps share is measured growth; the back numbers come from muscle-activity studies.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "one-arm-row",
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "mannarino2021"
+        ],
+        "measured": [
+          "biceps"
+        ],
+        "summary": "Dumbbell rows grew the elbow flexors about half as much as curls (Mannarino). Back muscles were not measured."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "andersen2012",
+          "lehman2004",
+          "saeterbakken2015",
+          "fenwick2009"
+        ],
+        "summary": "The one-arm row activated the middle and lower trapezius over the upper trapezius (Andersen 2012). Unilateral rows load the obliques more and the erectors less than bilateral free-weight rows (Saeterbakken; Fenwick)."
+      },
+      "searches": [],
+      "credits": {
+        "lats": 0.9,
+        "middle back": 0.9,
+        "biceps": 0.5,
+        "rear delt": 0.35,
+        "traps": 0.25,
+        "forearms": 0.2
+      },
+      "changes": [],
+      "note": "Mid and lower traps work harder than the upper traps here. The biceps share is measured growth (about half a curl); the back credits are from muscle-activity studies.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "inverted-row",
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "mannarino2021"
+        ],
+        "measured": [
+          "biceps"
+        ],
+        "summary": "Only the dumbbell-row biceps result applies (Mannarino). No bodyweight-row growth study was found."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "youdas2016",
+          "youdas2020",
+          "fenwick2009",
+          "difonza2026"
+        ],
+        "summary": "Biceps, lats, lower trap and posterior deltoid all exceeded 61% MVIC (Youdas 2016). Of three row types, the inverted row produced the most lat activity (Fenwick). Trunk extensors work as stabilisers at 21-66% MVIC depending on the study."
+      },
+      "searches": [],
+      "credits": {
+        "middle back": 1.0,
+        "lats": 0.8,
+        "biceps": 0.5,
+        "rear delt": 0.4,
+        "traps": 0.25,
+        "forearms": 0.2,
+        "lower back": 0.15,
+        "abdominals": 0.1
+      },
+      "changes": [
+        {
+          "muscle": "lats",
+          "from": 0.7,
+          "to": 0.8,
+          "paper": "fenwick2009",
+          "why": "The inverted row elicited the highest latissimus activation of three rows including the bent-over row (Fenwick 2009), and LD exceeded 61% MVIC (Youdas 2016); no reason to credit it below the barbell row's 0.8."
+        },
+        {
+          "muscle": "lower back",
+          "from": null,
+          "to": 0.15,
+          "paper": "youdas2020",
+          "why": "Longissimus thoracis/multifidus 54-66% MVIC (Youdas 2020; 21-40% in Youdas 2016) holding the plank; isometric stabiliser work, kept well below the bent-over row's 0.4 since Fenwick found lower lumbar erector activity than other rows."
+        }
+      ],
+      "note": "Among the rows tested, this one produced the most lat activity and loaded the lower back least, though the body still braces like a plank. The biceps share is measured growth; the back numbers come from muscle-activity studies.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "bent-over-row",
+      "growth": {
+        "status": "direct",
+        "papers": [
+          "mannarino2021",
+          "paoli2016"
+        ],
+        "measured": [
+          "biceps"
+        ],
+        "summary": "Rows grew the elbow flexors about half as much as curls (Mannarino). Paoli's lat growth came from a mixed programme (pulldowns plus seated rows) and is not attributable. No study measured mid-back, lat, rear-delt, trap or erector size after bent-over rows."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "fenwick2009",
+          "saeterbakken2015",
+          "lehman2004",
+          "padovan2025",
+          "zhu2025"
+        ],
+        "summary": "The bent-over row activates the back heavily from top to bottom with the highest lumbar load (Fenwick), and drew 34% more erector EMG than a machine row (Saeterbakken). A wide grip favours the traps and a narrow grip the lats (Padovan). Modelled rear-delt force is about four-fifths of a rear-delt raise (Zhu)."
+      },
+      "searches": [],
+      "credits": {
+        "middle back": 1.0,
+        "lats": 0.8,
+        "biceps": 0.45,
+        "rear delt": 0.45,
+        "traps": 0.3,
+        "lower back": 0.4,
+        "forearms": 0.25
+      },
+      "changes": [],
+      "note": "The biceps share is measured growth (about half a curl). The back credits come from muscle-activity studies, since no trial has measured back growth from rows. The lower back works hard holding the hinge: 34% more than a machine row.",
+      "confidence": "medium"
+    },
+    {
+      "profile": "scapular-retraction",
+      "growth": {
+        "status": "none",
+        "papers": [],
+        "measured": [],
+        "summary": "No training study measured trapezius/rhomboid size after scapular retraction or scapular pull-ups."
+      },
+      "emg": {
+        "status": "direct",
+        "papers": [
+          "kara2021",
+          "park2013"
+        ],
+        "summary": "Resisted retraction (direct for Middle Back Shrug): middle trapezius 30.5-51.6% MVIC led the upper (15.8-54.7%) and lower (21.4-25.5%) trapezius. Scapular Pull-Up has only an analog (Park 2013): pulling down from overhead favours the lower trapezius over the lats."
+      },
+      "searches": [
+        "(trapezius[tiab] OR \"posterior deltoid\"[tiab] OR rhomboid*[tiab] OR \"latissimus\"[tiab]) AND (\"muscle thickness\"[tiab] OR \"muscle size\"[tiab] OR \"cross-sectional area\"[tiab]) AND (\"resistance training\"[tiab] OR \"strength training\"[tiab]) AND (weeks[tiab])",
+        "(\"scapular pull\"[tiab] OR \"hanging\"[tiab] AND \"scapular depression\"[tiab]) OR (\"scapular depression\"[tiab] AND (latissimus[tiab] OR \"lower trapezius\"[tiab]) AND exercise[tiab])",
+        "EPMC: \"scapular pull-up\" OR \"scapular pull-ups\""
+      ],
+      "credits": {
+        "middle back": 0.8,
+        "traps": 0.4,
+        "lats": 0.2
+      },
+      "changes": [],
+      "note": "A short-range blade squeeze. The mid-traps do most of the work, and the upper traps join in more as the arms rise. The credits are based on muscle activity only.",
+      "confidence": "low"
+    }
+  ],
+  "unresolved": [
+    "No longitudinal study was found that measured latissimus dorsi, trapezius, rhomboid or posterior-deltoid size after pull-up, pulldown or row training as a single movement. All six pull/row profiles are 'growth-backed' only for the biceps; the back credits are EMG-ranked estimates. Paoli 2016 is the closest (lat CSA grew after a six-exercise programme with pulldowns and seated rows), and its full text describes the MR measure as 'muscle area of the upper limb', which does not match the abstract's 'whole muscle CSA of LDM'.",
+    "Regex bug: 'Rowing Machine' matches the chin-up profile (/chin/ inside 'maCHINe'); proposed NEW:rowing-ergometer.",
+    "Gentil 2015 (pulldown grows elbow flexors like curls, untrained) and Li 2025 (8 weeks of pulldowns, no arm-girth change) conflict on the vertical-pull biceps credit; kept 0.5 pull-up / 0.6 chin-up.",
+    "McCabe 2007 (N Am J Sports Phys Ther, PMID 21522201) reports scapular depression gives moderate lower-trap and minimal upper-trap activity, which would justify lowering traps for Scapular Pull-Up toward 0.1, but no DOI was found, so it is not cited and the credit is unchanged.",
+    "Leslie & Comfort 2013 (Strength Cond J, DOI 10.1519/ssc.0b013e318282120e) reviews pull-up/pulldown grip EMG; seen only as a Crossref title, not read.",
+    "Gorilla Chin/Crunch (chin-up hold plus knee raise) probably deserves more abdominal credit than 0.1; no evidence found, so unchanged.",
+    "Numeric %MVIC tables for Snarr 2017 and Walker 2023 are in tables the full-text tool did not return, so only directions are reported."
+  ]
+}

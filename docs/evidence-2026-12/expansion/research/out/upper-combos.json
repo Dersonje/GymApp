@@ -1,0 +1,1072 @@
+{
+ "group": "upper-combos",
+ "papers": {
+  "rendos2016": {
+   "pmid": "26694502",
+   "doi": "10.1519/JSC.0000000000001293",
+   "kind": "emg",
+   "finding": "Standing triceps pushdown (90 to 0 degrees of elbow flexion) was recorded on the triceps lateral and long heads, brachioradialis and forearm flexors/extensors; handle type did not change triceps or brachioradialis activity, only the forearm muscles. No amplitudes in the abstract.",
+   "quote": "No significant differences were seen for triceps or BR rmsEMG across handle conditions; however, relative patterns of activation did vary for the forearm muscles by handle condition",
+   "source_read": "abstract"
+  },
+  "hussain2020": {
+   "pmid": "32153422",
+   "doi": "10.3389/fphys.2020.00112",
+   "kind": "emg",
+   "finding": "In 25 people doing triceps push-down to failure at 30, 45 and 60% 1RM, sEMG of the lateral, long and medial triceps heads showed the three heads do not work in unison; fatigue rate rose with intensity and speed.",
+   "quote": "Twenty-five subjects performed triceps push-down exercise at three different intensities (30, 45, and 60% 1RM) and speeds (slow, medium, and fast) until failure, and surface electromyography (sEMG) signals were recorded from the lateral, long and medial heads of the TB.",
+   "source_read": "abstract"
+  },
+  "adachi2022": {
+   "pmid": "36425012",
+   "doi": "10.1177/23259671221132194",
+   "kind": "emg",
+   "finding": "Fine-wire/surface EMG in 16 men: the Y-exercise drove the lower trapezius to 63.2%MVIC and serratus anterior to 25.6%MVIC; rhomboid major activity (34.6-54.2%MVIC) did not differ between exercises.",
+   "quote": "There was no significant difference in Rhom activity between the exercises (34.6-54.2%MVIC; P = .25). LT activity was significantly greater in the trunk rotation (58.0 ± 24.6%MVIC) and Y-exercise (63.2 ± 40.1%MVIC) than in the cat and dog scapular retraction (19.6 ± 9.3%MVIC) and A-exercise (28.2 ± 14.2%MVIC) (P < .05). SA activity was significantly greater in the cat and dog scapular protraction (26.7 ± 11.0%MVIC) and Y-exercise (25.6 ± 19.3%MVIC)",
+   "source_read": "abstract"
+  },
+  "hwang2025": {
+   "pmid": "40101273",
+   "doi": "10.1177/10538127251320329",
+   "kind": "emg",
+   "finding": "Across three Y-raise variants in 15 men, upper trapezius ran 23.21-46.54% and lower trapezius 46.44-58.32%, so the lower trap does more than the upper trap in most variants.",
+   "quote": "UT activity decreased in YR2 (23.21%) compared to YR1 (46.54%) and YR3 (42.95%) (p = 0.001). LT activity increased in YR3 (58.32%) compared to YR1 (46.44%) and YR2 (47.96%) (p = 0.001).",
+   "source_read": "abstract"
+  },
+  "decker2003": {
+   "pmid": "12531769",
+   "doi": "10.1177/03635465030310010601",
+   "kind": "emg",
+   "finding": "In 15 people, EMG of lats, teres major, pec major, rotator cuff and subscapularis during seven shoulder exercises including internal rotation at 0 degrees of abduction; the push-up plus and diagonal exercises stressed the subscapularis more than traditional internal-rotation exercises. Lat/pec amplitudes not given in the abstract.",
+   "quote": "Fifteen healthy subjects performed seven shoulder-strengthening exercises. Electromyographic data were collected from the latissimus dorsi, teres major, pectoralis major, infraspinatus, supraspinatus, and upper and lower subscapularis muscles. ... In addition, the push-up plus and diagonal exercises were found to be superior to traditional internal rotation exercises for activating both functional portions of the subscapularis muscle.",
+   "source_read": "abstract"
+  },
+  "cordasco1996": {
+   "pmid": "8734893",
+   "doi": "10.1177/036354659602400323",
+   "kind": "emg",
+   "finding": "In 10 men throwing a two-handed overhead medicine ball, upper trapezius, pectoralis major and anterior deltoid were highly active (>40% to 60% of maximum manual test) in the cocking phase; upper trapezius stayed high through acceleration (>60%) and deceleration.",
+   "quote": "In the cocking phase, the upper trapezius, pectoralis major, and anterior deltoid muscles showed high activity ( > 40% to 60% maximum manual test), and the rotator cuff muscles had moderate activity ( > 20% to 40%). In the acceleration phase, five of the muscles demonstrated high levels of activity ( > 40% to 60%) and the upper trapezius and lower subscapularis muscles had very high levels of activity ( > 60%).",
+   "source_read": "abstract"
+  },
+  "isiklar2026": {
+   "pmid": "41944385",
+   "doi": "10.1080/09593985.2026.2654028",
+   "kind": "emg",
+   "finding": "In 20 men the bottoms-up kettlebell overhead press drove the upper trapezius to 30.4%MVIC and beat the traditional kettlebell press in upper and lower trapezius, biceps and infraspinatus; absolute between-exercise differences were modest.",
+   "quote": "the Bottoms-Up Kettlebell Overhead Press elicited significantly greater activation than the traditional Kettlebell Overhead Press in the upper trapezius, lower trapezius, biceps brachii, and infraspinatus (all p<.050), with upper trapezius activation reaching 30.4±13.4%MVIC.",
+   "source_read": "abstract"
+  },
+  "blazkiewicz2022": {
+   "pmid": "36560129",
+   "doi": "10.3390/s22249762",
+   "kind": "emg",
+   "finding": "In 20 people, seated overhead press with a kettlebell vs a dumbbell (6 kg and 70% 1RM) showed no significant differences, though every muscle except the upper trapezius was numerically higher with the kettlebell.",
+   "quote": "No significant differences were found in the activation of assessed muscles when comparing dumbbell to kettlebell press trials with the same load (6 kg and 70% of 1RM). However, muscle activity of all muscles except the upper trapezius was always higher for kettlebell pressing.",
+   "source_read": "abstract"
+  },
+  "yu2023": {
+   "pmid": "37458020",
+   "doi": "10.3233/BMR-220366",
+   "kind": "emg",
+   "finding": "In 15 men, Y exercise with a cue for scapular posterior tilt gave the greatest lower trapezius activity, while middle trapezius did not differ among the three cue conditions.",
+   "quote": "The greatest lower trapezius muscle activity was observed during Y exercise with cues for scapular posterior tilt, while the greatest EMG activity of the upper trapezius was observed during Y exercise with cues for scapular posterior tilt, adduction, and depression (p< 0.05). Middle trapezius muscle activity did not significantly differ among the three Y exercise conditions (p= 0.175).",
+   "source_read": "abstract"
+  }
+ },
+ "movements": [
+  {
+   "profile": "NEW:triceps-pushdown",
+   "applies_to": [
+    "Band Triceps Pushdown",
+    "Cable Single-Arm Triceps Pushdown",
+    "Reverse Grip Triceps Pushdown",
+    "Triceps Pushdown",
+    "Triceps Pushdown - Rope Attachment",
+    "Triceps Pushdown - V-Bar Attachment"
+   ],
+   "growth": {
+    "status": "direct",
+    "papers": [
+     "maeo2023"
+    ],
+    "summary": "Cable elbow extension with the arm at the side (the pushdown arm position) grew whole triceps 13.9% (MRI) over 12 weeks, about 0.7x the overhead version (19.9%).",
+    "measured": [
+     "triceps"
+    ]
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "rendos2016",
+     "hussain2020"
+    ],
+    "summary": "Standing pushdown EMG exists for all triceps heads and forearm muscles, but the abstracts give no %MVIC and nothing compares pushdown with other triceps lifts."
+   },
+   "searches": [
+    "(pushdown[tiab] OR \"push-down\"[tiab]) AND triceps[tiab] AND (electromyograph*[tiab] OR EMG[tiab])",
+    "triceps AND reverse grip AND pushdown (PubMed) - 0 hits"
+   ],
+   "credits": {
+    "triceps": 0.8
+   },
+   "changes": [
+    {
+     "muscle": "triceps",
+     "from": null,
+     "to": 0.8,
+     "paper": null,
+     "why": "New profile. Maeo 2023: neutral-arm cable extension grew whole triceps 13.9% vs 19.9% overhead; set at 0.8 against the library's overhead 1.0."
+    }
+   ],
+   "note": "Pushing the cable down with your arm at your side grew the triceps well in a 12-week MRI trial (+13.9%), but about 30% less than the same work overhead. Counts as 0.8 of a triceps set.",
+   "confidence": "medium"
+  },
+  {
+   "profile": "NEW:straight-arm-pulldown",
+   "applies_to": [
+    "Cable Incline Straight-Arm Pulldown",
+    "Cable Incline Pushdown",
+    "Rope Straight-Arm Pulldown",
+    "Straight-Arm Pulldown"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No training study of the straight-arm pulldown or pullover-type lat work measuring lat size was found."
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "marchetti2011",
+     "teixeira2022",
+     "difonza2026"
+    ],
+    "summary": "EMG of the closest movement, the pullover (and a review that discusses a barbell pullover vs straight-arm pulldown study by Muyor 2022, which found no lat or triceps advantage for the pullover): the pullover drives chest at least as much as lats; the straight-arm pulldown is the lat-leaning version."
+   },
+   "searches": [
+    "\"straight-arm pulldown\"[tiab] OR \"straight arm pulldown\"[tiab]  (0 hits)",
+    "(pullover[tiab] OR \"straight-arm\"[tiab]) AND latissimus[tiab] AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab])  (0 hits)",
+    "Europe PMC: straight arm pulldown electromyography latissimus -> only Di Fonza 2026 review"
+   ],
+   "credits": {
+    "lats": 0.6,
+    "triceps": 0.2,
+    "chest": 0.15
+   },
+   "changes": [
+    {
+     "muscle": "lats",
+     "from": null,
+     "to": 0.6,
+     "paper": null,
+     "why": "New profile, estimate from the pullover profile (chest .55, lats .5, triceps .3) shifted toward lats because the straight-arm pulldown loads the lats against a lengthened arm."
+    },
+    {
+     "muscle": "triceps",
+     "from": null,
+     "to": 0.2,
+     "paper": null,
+     "why": "New profile, estimate from the pullover profile (chest .55, lats .5, triceps .3) shifted toward lats because the straight-arm pulldown loads the lats against a lengthened arm."
+    },
+    {
+     "muscle": "chest",
+     "from": null,
+     "to": 0.15,
+     "paper": null,
+     "why": "New profile, estimate from the pullover profile (chest .55, lats .5, triceps .3) shifted toward lats because the straight-arm pulldown loads the lats against a lengthened arm."
+    }
+   ],
+   "note": "No study has measured growth from it. EMG of the related pullover shows chest and lats share the work; a straight-arm pulldown leans toward the lats. Credit is an estimate.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:y-raise",
+   "applies_to": [
+    "Prone Y-Raise",
+    "Prone Y-T-W Raise",
+    "Suspension Y-Fly",
+    "Band Y-Raise",
+    "Cable Y-Raise",
+    "Dumbbell Incline Y-Raise"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No longitudinal study measured scapular-muscle size after Y-raises."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "adachi2022",
+     "hwang2025",
+     "yu2023"
+    ],
+    "summary": "Y-exercise drove the lower trapezius to 63.2%MVIC and upper trapezius to 23-47%MVIC; rhomboid major 34.6-54.2%MVIC across exercises."
+   },
+   "searches": [
+    "(\"lower trapezius\"[tiab]) AND (hypertrophy[tiab] OR \"muscle thickness\"[tiab]) AND training[tiab]  (no Y-raise growth study)",
+    "Y-raise EMG trapezius (PubMed, 6 hits)"
+   ],
+   "credits": {
+    "middle back": 0.5,
+    "rear delt": 0.35,
+    "traps": 0.25,
+    "side delt": 0.2
+   },
+   "changes": [
+    {
+     "muscle": "middle back",
+     "from": null,
+     "to": 0.5,
+     "paper": null,
+     "why": "New profile. Adachi 2022 / Hwang 2025: lower trap is the main mover in a Y; loads are tiny, so every number is held well under a full set."
+    },
+    {
+     "muscle": "rear delt",
+     "from": null,
+     "to": 0.35,
+     "paper": null,
+     "why": "New profile. Adachi 2022 / Hwang 2025: lower trap is the main mover in a Y; loads are tiny, so every number is held well under a full set."
+    },
+    {
+     "muscle": "traps",
+     "from": null,
+     "to": 0.25,
+     "paper": null,
+     "why": "New profile. Adachi 2022 / Hwang 2025: lower trap is the main mover in a Y; loads are tiny, so every number is held well under a full set."
+    },
+    {
+     "muscle": "side delt",
+     "from": null,
+     "to": 0.2,
+     "paper": null,
+     "why": "New profile. Adachi 2022 / Hwang 2025: lower trap is the main mover in a Y; loads are tiny, so every number is held well under a full set."
+    }
+   ],
+   "note": "A light prone or cable raise that works the lower and middle trapezius (63% of max in a Y), with the upper trap and rear delt helping. Loads are tiny, so a set counts well under 1.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:shoulder-internal-rotation",
+   "applies_to": [
+    "Cable Seated Shoulder Internal Rotation",
+    "Cable Internal Rotation",
+    "Internal Rotation with Band"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No training study measured muscle size after shoulder internal-rotation exercises."
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "decker2003"
+    ],
+    "summary": "EMG covers lats, teres major, pec major and subscapularis during internal rotation, but the abstract does not give amplitudes; subscapularis (untracked) is the target."
+   },
+   "searches": [
+    "(\"shoulder internal rotation\"[tiab]) AND (\"resistance training\"[tiab]) AND (hypertrophy OR \"muscle thickness\"[tiab])  (0 hits)",
+    "subscapularis AND internal rotation AND EMG (PubMed, 9 hits)"
+   ],
+   "credits": {
+    "chest": 0.15,
+    "lats": 0.1
+   },
+   "changes": [
+    {
+     "muscle": "chest",
+     "from": null,
+     "to": 0.15,
+     "paper": null,
+     "why": "New profile. Mainly trains the untracked subscapularis; small credit for pec major and lats, which are internal rotators too (Decker 2003 recorded them, no amplitude readable)."
+    },
+    {
+     "muscle": "lats",
+     "from": null,
+     "to": 0.1,
+     "paper": null,
+     "why": "New profile. Mainly trains the untracked subscapularis; small credit for pec major and lats, which are internal rotators too (Decker 2003 recorded them, no amplitude readable)."
+    }
+   ],
+   "note": "Trains mostly the subscapularis (not tracked). Pecs and lats also turn the arm inward, so they get a small credit. Light, rehab-style work.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:push-press",
+   "applies_to": [
+    "Barbell Push Jerk",
+    "Barbell Snatch Balance",
+    "Barbell Split Jerk",
+    "Barbell Push Press",
+    "Dumbbell Push Press",
+    "Double Kettlebell Jerk",
+    "Double Kettlebell Push Press",
+    "One-Arm Kettlebell Jerk",
+    "One-Arm Kettlebell Push Press",
+    "One-Arm Kettlebell Split Jerk",
+    "Two-Arm Kettlebell Jerk"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No training study measured muscle size after push presses or jerks; even the strict overhead press has no growth study in the library."
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "saeterbakken2013",
+     "campos2020",
+     "isiklar2026",
+     "blazkiewicz2022"
+    ],
+    "summary": "Strict overhead presses: front delt leads, side delt about half; kettlebell press EMG shows upper trap 30.4%MVIC. Leg drive in a push press is not measured."
+   },
+   "searches": [
+    "(\"push press\" OR \"push jerk\" OR \"split jerk\" OR \"kettlebell jerk\") AND (EMG OR hypertrophy OR \"muscle thickness\")  (only a neck-training hit)",
+    "Europe PMC push press electromyography (217 irrelevant hits)",
+    "kettlebell press electromyography deltoid triceps -> strict presses only"
+   ],
+   "credits": {
+    "front delt": 0.65,
+    "triceps": 0.45,
+    "side delt": 0.3,
+    "traps": 0.25,
+    "quadriceps": 0.15,
+    "glutes": 0.1
+   },
+   "changes": [
+    {
+     "muscle": "front delt",
+     "from": null,
+     "to": 0.65,
+     "paper": null,
+     "why": "New profile. Overhead-press credits (front delt 1.0, side .5, triceps .5) scaled to ~0.65 because leg drive takes load off the delts; quads/glutes get small credit for the dip-drive."
+    },
+    {
+     "muscle": "triceps",
+     "from": null,
+     "to": 0.45,
+     "paper": null,
+     "why": "New profile. Overhead-press credits (front delt 1.0, side .5, triceps .5) scaled to ~0.65 because leg drive takes load off the delts; quads/glutes get small credit for the dip-drive."
+    },
+    {
+     "muscle": "side delt",
+     "from": null,
+     "to": 0.3,
+     "paper": null,
+     "why": "New profile. Overhead-press credits (front delt 1.0, side .5, triceps .5) scaled to ~0.65 because leg drive takes load off the delts; quads/glutes get small credit for the dip-drive."
+    },
+    {
+     "muscle": "traps",
+     "from": null,
+     "to": 0.25,
+     "paper": null,
+     "why": "New profile. Overhead-press credits (front delt 1.0, side .5, triceps .5) scaled to ~0.65 because leg drive takes load off the delts; quads/glutes get small credit for the dip-drive."
+    },
+    {
+     "muscle": "quadriceps",
+     "from": null,
+     "to": 0.15,
+     "paper": null,
+     "why": "New profile. Overhead-press credits (front delt 1.0, side .5, triceps .5) scaled to ~0.65 because leg drive takes load off the delts; quads/glutes get small credit for the dip-drive."
+    },
+    {
+     "muscle": "glutes",
+     "from": null,
+     "to": 0.1,
+     "paper": null,
+     "why": "New profile. Overhead-press credits (front delt 1.0, side .5, triceps .5) scaled to ~0.65 because leg drive takes load off the delts; quads/glutes get small credit for the dip-drive."
+    }
+   ],
+   "note": "Leg drive launches the weight, so the delts and triceps do less than in a strict press. Credits are scaled from the overhead press; no study of growth or EMG exists for push presses or jerks.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:landmine-press",
+   "applies_to": [
+    "Barbell Single-Arm Landmine Press",
+    "Barbell Landmine Press"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "chaves2020",
+     "lanza2024"
+    ],
+    "summary": "Landmine press is an inclined press along an arc; incline pressing grew the upper pec and bench pressing grew pec, front delt and triceps, but nothing tested the landmine itself.",
+    "measured": [
+     "chest",
+     "front delt",
+     "triceps"
+    ]
+   },
+   "emg": {
+    "status": "none",
+    "papers": [],
+    "summary": "No EMG study of the landmine press was found."
+   },
+   "searches": [
+    "\"landmine\"[tiab] AND (press OR exercise*) AND (EMG OR hypertrophy)  (only goblet vs landmine squat)",
+    "Europe PMC landmine press electromyographic pectoralis serratus (71 unrelated hits)"
+   ],
+   "credits": {
+    "chest": 0.6,
+    "front delt": 0.6,
+    "triceps": 0.4,
+    "side delt": 0.1,
+    "abdominals": 0.1
+   },
+   "changes": [
+    {
+     "muscle": "chest",
+     "from": null,
+     "to": 0.6,
+     "paper": null,
+     "why": "New profile. Estimated from incline press (chest 1.0, front delt .65, triceps .5) scaled down for lighter single-arm/standing loads."
+    },
+    {
+     "muscle": "front delt",
+     "from": null,
+     "to": 0.6,
+     "paper": null,
+     "why": "New profile. Estimated from incline press (chest 1.0, front delt .65, triceps .5) scaled down for lighter single-arm/standing loads."
+    },
+    {
+     "muscle": "triceps",
+     "from": null,
+     "to": 0.4,
+     "paper": null,
+     "why": "New profile. Estimated from incline press (chest 1.0, front delt .65, triceps .5) scaled down for lighter single-arm/standing loads."
+    },
+    {
+     "muscle": "side delt",
+     "from": null,
+     "to": 0.1,
+     "paper": null,
+     "why": "New profile. Estimated from incline press (chest 1.0, front delt .65, triceps .5) scaled down for lighter single-arm/standing loads."
+    },
+    {
+     "muscle": "abdominals",
+     "from": null,
+     "to": 0.1,
+     "paper": null,
+     "why": "New profile. Estimated from incline press (chest 1.0, front delt .65, triceps .5) scaled down for lighter single-arm/standing loads."
+    }
+   ],
+   "note": "An arcing press between a bench press and an overhead press. No study of the landmine itself; credits come from incline-press growth studies, reduced for the lighter load.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:curl-to-press",
+   "applies_to": [
+    "Dumbbell Alternating Hammer Curl to Press",
+    "Dumbbell Seated Curl to Press"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "mannarino2021",
+     "gentil2015"
+    ],
+    "summary": "Curls grew the elbow flexors 11.1% in Mannarino 2021; the press half has no growth study.",
+    "measured": [
+     "biceps"
+    ]
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "croskery2026",
+     "campos2020",
+     "saeterbakken2013"
+    ],
+    "summary": "EMG for the curl and overhead-press halves separately; none for the combination."
+   },
+   "searches": [
+    "(\"curl and press\" OR \"curl to press\" OR thruster) PubMed -> no relevant hits",
+    "(squat OR lunge) AND \"biceps curl\" AND EMG (1 irrelevant hit)"
+   ],
+   "credits": {
+    "biceps": 0.7,
+    "forearms": 0.25,
+    "front delt": 0.6,
+    "side delt": 0.3,
+    "triceps": 0.35,
+    "traps": 0.15
+   },
+   "changes": [
+    {
+     "muscle": "biceps",
+     "from": null,
+     "to": 0.7,
+     "paper": null,
+     "why": "New profile. Each half credited as roughly one set of a light version of the curl (biceps 1.0, forearms .35) and the overhead press (front delt 1.0, side .5, triceps .5)."
+    },
+    {
+     "muscle": "forearms",
+     "from": null,
+     "to": 0.25,
+     "paper": null,
+     "why": "New profile. Each half credited as roughly one set of a light version of the curl (biceps 1.0, forearms .35) and the overhead press (front delt 1.0, side .5, triceps .5)."
+    },
+    {
+     "muscle": "front delt",
+     "from": null,
+     "to": 0.6,
+     "paper": null,
+     "why": "New profile. Each half credited as roughly one set of a light version of the curl (biceps 1.0, forearms .35) and the overhead press (front delt 1.0, side .5, triceps .5)."
+    },
+    {
+     "muscle": "side delt",
+     "from": null,
+     "to": 0.3,
+     "paper": null,
+     "why": "New profile. Each half credited as roughly one set of a light version of the curl (biceps 1.0, forearms .35) and the overhead press (front delt 1.0, side .5, triceps .5)."
+    },
+    {
+     "muscle": "triceps",
+     "from": null,
+     "to": 0.35,
+     "paper": null,
+     "why": "New profile. Each half credited as roughly one set of a light version of the curl (biceps 1.0, forearms .35) and the overhead press (front delt 1.0, side .5, triceps .5)."
+    },
+    {
+     "muscle": "traps",
+     "from": null,
+     "to": 0.15,
+     "paper": null,
+     "why": "New profile. Each half credited as roughly one set of a light version of the curl (biceps 1.0, forearms .35) and the overhead press (front delt 1.0, side .5, triceps .5)."
+    }
+   ],
+   "note": "Two moves in one rep, so each gets a light version of its normal credit: the curl limits the weight and the press is weaker than a heavy press. No study of the combined move exists.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:curl-combo",
+   "applies_to": [
+    "Dumbbell Lunge to Curl",
+    "Dumbbell Squat to Curl",
+    "Dumbbell Step-Up to Curl"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "mannarino2021",
+     "kubo2019",
+     "amanuma2025"
+    ],
+    "summary": "Curls grew the elbow flexors 11.1% (Mannarino 2021); squats grew quads, adductors and glutes but not hamstrings (Kubo 2019); lunges grew vastus lateralis and rectus femoris (Amanuma 2025). No study combined them.",
+    "measured": [
+     "biceps",
+     "quadriceps",
+     "glutes",
+     "adductors",
+     "hamstrings"
+    ]
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "croskery2026",
+     "escamilla2025"
+    ],
+    "summary": "EMG exists for curls and for lunges separately, not for the combination."
+   },
+   "searches": [
+    "(lunge OR squat OR step-up) AND (\"biceps curl\" OR \"curl and press\") AND (EMG OR \"muscle thickness\") (1 irrelevant hit)"
+   ],
+   "credits": {
+    "biceps": 0.7,
+    "forearms": 0.25,
+    "quadriceps": 0.45,
+    "glutes": 0.4,
+    "adductors": 0.2,
+    "hamstrings": 0.05
+   },
+   "changes": [
+    {
+     "muscle": "biceps",
+     "from": null,
+     "to": 0.7,
+     "paper": null,
+     "why": "New profile. Light-load version of each part: curl biceps .7 / forearms .25; legs scaled from squat/lunge profiles with hamstrings kept low (Kubo 2019)."
+    },
+    {
+     "muscle": "forearms",
+     "from": null,
+     "to": 0.25,
+     "paper": null,
+     "why": "New profile. Light-load version of each part: curl biceps .7 / forearms .25; legs scaled from squat/lunge profiles with hamstrings kept low (Kubo 2019)."
+    },
+    {
+     "muscle": "quadriceps",
+     "from": null,
+     "to": 0.45,
+     "paper": null,
+     "why": "New profile. Light-load version of each part: curl biceps .7 / forearms .25; legs scaled from squat/lunge profiles with hamstrings kept low (Kubo 2019)."
+    },
+    {
+     "muscle": "glutes",
+     "from": null,
+     "to": 0.4,
+     "paper": null,
+     "why": "New profile. Light-load version of each part: curl biceps .7 / forearms .25; legs scaled from squat/lunge profiles with hamstrings kept low (Kubo 2019)."
+    },
+    {
+     "muscle": "adductors",
+     "from": null,
+     "to": 0.2,
+     "paper": null,
+     "why": "New profile. Light-load version of each part: curl biceps .7 / forearms .25; legs scaled from squat/lunge profiles with hamstrings kept low (Kubo 2019)."
+    },
+    {
+     "muscle": "hamstrings",
+     "from": null,
+     "to": 0.05,
+     "paper": null,
+     "why": "New profile. Light-load version of each part: curl biceps .7 / forearms .25; legs scaled from squat/lunge profiles with hamstrings kept low (Kubo 2019)."
+    }
+   ],
+   "note": "A light curl plus a light squat, lunge or step-up. No study of the combined move; each half counts as a reduced set of its own movement, hamstrings stay low because squats did not grow them.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:squat-to-row",
+   "applies_to": [
+    "Band Squat to Row",
+    "Cable Squat to Row"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "kubo2019",
+     "mannarino2021"
+    ],
+    "summary": "Squats grew quads, adductors and glutes but not hamstrings (Kubo 2019); rows grew the elbow flexors 5.2% against 11.1% from curls (Mannarino 2021). Nothing tested the combination.",
+    "measured": [
+     "quadriceps",
+     "glutes",
+     "adductors",
+     "hamstrings",
+     "biceps"
+    ]
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "lehman2004",
+     "fenwick2009"
+    ],
+    "summary": "EMG of rows (mid-trap/rhomboid and lats) and squats separately; none for the combined move."
+   },
+   "searches": [
+    "(squat AND row) combination exercise EMG/hypertrophy (PubMed, no relevant hit)"
+   ],
+   "credits": {
+    "quadriceps": 0.45,
+    "glutes": 0.4,
+    "adductors": 0.2,
+    "hamstrings": 0.05,
+    "middle back": 0.6,
+    "lats": 0.5,
+    "biceps": 0.3,
+    "rear delt": 0.15
+   },
+   "changes": [
+    {
+     "muscle": "quadriceps",
+     "from": null,
+     "to": 0.45,
+     "paper": null,
+     "why": "New profile. Light-load squat credits (quads .45, glutes .4) plus light row credits scaled from the barbell-row anchor (middle back 1.0, lats .8, biceps .45)."
+    },
+    {
+     "muscle": "glutes",
+     "from": null,
+     "to": 0.4,
+     "paper": null,
+     "why": "New profile. Light-load squat credits (quads .45, glutes .4) plus light row credits scaled from the barbell-row anchor (middle back 1.0, lats .8, biceps .45)."
+    },
+    {
+     "muscle": "adductors",
+     "from": null,
+     "to": 0.2,
+     "paper": null,
+     "why": "New profile. Light-load squat credits (quads .45, glutes .4) plus light row credits scaled from the barbell-row anchor (middle back 1.0, lats .8, biceps .45)."
+    },
+    {
+     "muscle": "hamstrings",
+     "from": null,
+     "to": 0.05,
+     "paper": null,
+     "why": "New profile. Light-load squat credits (quads .45, glutes .4) plus light row credits scaled from the barbell-row anchor (middle back 1.0, lats .8, biceps .45)."
+    },
+    {
+     "muscle": "middle back",
+     "from": null,
+     "to": 0.6,
+     "paper": null,
+     "why": "New profile. Light-load squat credits (quads .45, glutes .4) plus light row credits scaled from the barbell-row anchor (middle back 1.0, lats .8, biceps .45)."
+    },
+    {
+     "muscle": "lats",
+     "from": null,
+     "to": 0.5,
+     "paper": null,
+     "why": "New profile. Light-load squat credits (quads .45, glutes .4) plus light row credits scaled from the barbell-row anchor (middle back 1.0, lats .8, biceps .45)."
+    },
+    {
+     "muscle": "biceps",
+     "from": null,
+     "to": 0.3,
+     "paper": null,
+     "why": "New profile. Light-load squat credits (quads .45, glutes .4) plus light row credits scaled from the barbell-row anchor (middle back 1.0, lats .8, biceps .45)."
+    },
+    {
+     "muscle": "rear delt",
+     "from": null,
+     "to": 0.15,
+     "paper": null,
+     "why": "New profile. Light-load squat credits (quads .45, glutes .4) plus light row credits scaled from the barbell-row anchor (middle back 1.0, lats .8, biceps .45)."
+    }
+   ],
+   "note": "A squat and a cable or band row in one rep. No study of the combination; each half counts as a reduced set of its own movement.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:overhead-carry",
+   "applies_to": [
+    "Kettlebell Overhead Carry",
+    "Dumbbell Single-Arm Overhead Carry"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No training study measured muscle size after overhead carries."
+   },
+   "emg": {
+    "status": "analog",
+    "papers": [
+     "ellestad2024",
+     "mcgill2012",
+     "isiklar2026"
+    ],
+    "summary": "Carry EMG studied trunk muscles in farmer's carries and bottoms-up carries; a kettlebell overhead press reached upper-trap 30.4%MVIC. No EMG of an overhead carry itself."
+   },
+   "searches": [
+    "(\"overhead carry\" OR \"waiter walk\" OR \"suitcase carry\" OR \"bottoms-up\") AND (EMG OR \"muscle activity\") (5 hits, none of an overhead carry)"
+   ],
+   "credits": {
+    "front delt": 0.3,
+    "traps": 0.35,
+    "abdominals": 0.25,
+    "forearms": 0.25,
+    "triceps": 0.2,
+    "side delt": 0.2,
+    "lower back": 0.1
+   },
+   "changes": [
+    {
+     "muscle": "front delt",
+     "from": null,
+     "to": 0.3,
+     "paper": null,
+     "why": "New profile. A one-arm overhead hold: scaled from the loaded-carry profile (traps .6, forearms .6, abs .3) and a light overhead hold on the delts."
+    },
+    {
+     "muscle": "traps",
+     "from": null,
+     "to": 0.35,
+     "paper": null,
+     "why": "New profile. A one-arm overhead hold: scaled from the loaded-carry profile (traps .6, forearms .6, abs .3) and a light overhead hold on the delts."
+    },
+    {
+     "muscle": "abdominals",
+     "from": null,
+     "to": 0.25,
+     "paper": null,
+     "why": "New profile. A one-arm overhead hold: scaled from the loaded-carry profile (traps .6, forearms .6, abs .3) and a light overhead hold on the delts."
+    },
+    {
+     "muscle": "forearms",
+     "from": null,
+     "to": 0.25,
+     "paper": null,
+     "why": "New profile. A one-arm overhead hold: scaled from the loaded-carry profile (traps .6, forearms .6, abs .3) and a light overhead hold on the delts."
+    },
+    {
+     "muscle": "triceps",
+     "from": null,
+     "to": 0.2,
+     "paper": null,
+     "why": "New profile. A one-arm overhead hold: scaled from the loaded-carry profile (traps .6, forearms .6, abs .3) and a light overhead hold on the delts."
+    },
+    {
+     "muscle": "side delt",
+     "from": null,
+     "to": 0.2,
+     "paper": null,
+     "why": "New profile. A one-arm overhead hold: scaled from the loaded-carry profile (traps .6, forearms .6, abs .3) and a light overhead hold on the delts."
+    },
+    {
+     "muscle": "lower back",
+     "from": null,
+     "to": 0.1,
+     "paper": null,
+     "why": "New profile. A one-arm overhead hold: scaled from the loaded-carry profile (traps .6, forearms .6, abs .3) and a light overhead hold on the delts."
+    }
+   ],
+   "note": "A one-arm overhead hold while walking: the shoulder stabilisers, traps and abs work, but the load is light and the set is a timed hold. No study exists, credits are low estimates.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:med-ball-throw",
+   "applies_to": [
+    "Medicine Ball Overhead Throw",
+    "Backward Medicine Ball Throw",
+    "Catch and Overhead Throw",
+    "Standing Two-Arm Overhead Throw",
+    "Supine One-Arm Overhead Throw",
+    "Supine Two-Arm Overhead Throw"
+   ],
+   "growth": {
+    "status": "analog",
+    "papers": [
+     "garciacarrillo2023"
+    ],
+    "summary": "Upper-body plyometric training (4 to 16 weeks) had a moderate effect on upper-limb muscle volume, though GRADE certainty was low or very low; no throw-specific growth study found.",
+    "measured": []
+   },
+   "emg": {
+    "status": "direct",
+    "papers": [
+     "cordasco1996"
+    ],
+    "summary": "Two-handed overhead medicine-ball throw: upper trapezius, pec major and anterior deltoid highly active (>40% to 60% of maximum), upper trap and lower subscapularis >60% in acceleration."
+   },
+   "searches": [
+    "(\"medicine ball\" AND (throw* OR slam*) AND EMG) -> Cordasco 1996 only",
+    "(\"medicine ball\" AND training AND (hypertrophy OR \"muscle thickness\"))  (nothing about throws)"
+   ],
+   "credits": {
+    "front delt": 0.25,
+    "abdominals": 0.25,
+    "chest": 0.2,
+    "lats": 0.2,
+    "triceps": 0.2,
+    "traps": 0.1
+   },
+   "changes": [
+    {
+     "muscle": "front delt",
+     "from": null,
+     "to": 0.25,
+     "paper": null,
+     "why": "New profile. Plyometric-push precedent (chest .5, triceps .35, front delt .3) halved for light, explosive overhead/supine throws."
+    },
+    {
+     "muscle": "abdominals",
+     "from": null,
+     "to": 0.25,
+     "paper": null,
+     "why": "New profile. Plyometric-push precedent (chest .5, triceps .35, front delt .3) halved for light, explosive overhead/supine throws."
+    },
+    {
+     "muscle": "chest",
+     "from": null,
+     "to": 0.2,
+     "paper": null,
+     "why": "New profile. Plyometric-push precedent (chest .5, triceps .35, front delt .3) halved for light, explosive overhead/supine throws."
+    },
+    {
+     "muscle": "lats",
+     "from": null,
+     "to": 0.2,
+     "paper": null,
+     "why": "New profile. Plyometric-push precedent (chest .5, triceps .35, front delt .3) halved for light, explosive overhead/supine throws."
+    },
+    {
+     "muscle": "triceps",
+     "from": null,
+     "to": 0.2,
+     "paper": null,
+     "why": "New profile. Plyometric-push precedent (chest .5, triceps .35, front delt .3) halved for light, explosive overhead/supine throws."
+    },
+    {
+     "muscle": "traps",
+     "from": null,
+     "to": 0.1,
+     "paper": null,
+     "why": "New profile. Plyometric-push precedent (chest .5, triceps .35, front delt .3) halved for light, explosive overhead/supine throws."
+    }
+   ],
+   "note": "Explosive throws recruit the front delt, chest and upper trap (Cordasco 1996) but sets are short and light, so each counts as a fraction of a set. Backward and supine throws shift work to hips and abs.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:ball-slam",
+   "applies_to": [
+    "Medicine Ball Rotational Slam",
+    "One-Arm Medicine Ball Slam",
+    "Overhead Slam"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No growth study of slams was found."
+   },
+   "emg": {
+    "status": "none",
+    "papers": [],
+    "summary": "No EMG study of slams was found; a two-handed overhead throw (Cordasco 1996) is the nearest."
+   },
+   "searches": [
+    "(\"slam ball\" OR \"ball slam\" OR \"medicine ball slam\" OR \"overhead slam\") AND muscle (1 irrelevant hit)",
+    "Europe PMC slam ball electromyography"
+   ],
+   "credits": {
+    "abdominals": 0.3,
+    "lats": 0.3,
+    "front delt": 0.2,
+    "triceps": 0.15,
+    "lower back": 0.1,
+    "forearms": 0.1
+   },
+   "changes": [
+    {
+     "muscle": "abdominals",
+     "from": null,
+     "to": 0.3,
+     "paper": null,
+     "why": "New profile, matched to the sledgehammer-swing profile (abs .3, lats .25, front delt .2)."
+    },
+    {
+     "muscle": "lats",
+     "from": null,
+     "to": 0.3,
+     "paper": null,
+     "why": "New profile, matched to the sledgehammer-swing profile (abs .3, lats .25, front delt .2)."
+    },
+    {
+     "muscle": "front delt",
+     "from": null,
+     "to": 0.2,
+     "paper": null,
+     "why": "New profile, matched to the sledgehammer-swing profile (abs .3, lats .25, front delt .2)."
+    },
+    {
+     "muscle": "triceps",
+     "from": null,
+     "to": 0.15,
+     "paper": null,
+     "why": "New profile, matched to the sledgehammer-swing profile (abs .3, lats .25, front delt .2)."
+    },
+    {
+     "muscle": "lower back",
+     "from": null,
+     "to": 0.1,
+     "paper": null,
+     "why": "New profile, matched to the sledgehammer-swing profile (abs .3, lats .25, front delt .2)."
+    },
+    {
+     "muscle": "forearms",
+     "from": null,
+     "to": 0.1,
+     "paper": null,
+     "why": "New profile, matched to the sledgehammer-swing profile (abs .3, lats .25, front delt .2)."
+    }
+   ],
+   "note": "A fast overhead-to-floor strike. No studies exist; credits are low estimates in line with sledgehammer swings.",
+   "confidence": "low"
+  },
+  {
+   "profile": "NEW:sled-rope-pull",
+   "applies_to": [
+    "Sled Pull"
+   ],
+   "growth": {
+    "status": "none",
+    "papers": [],
+    "summary": "No training study measured muscle size after sled rope pulls."
+   },
+   "emg": {
+    "status": "none",
+    "papers": [],
+    "summary": "No EMG of a sled rope pull was found; rows and pull-ups are the nearest."
+   },
+   "searches": [
+    "(\"sled pull\" OR \"rope pull\" OR \"sled drag\" OR \"tug of war\") AND (EMG OR \"muscle activity\" OR hypertrophy) -> only pull-up and tug-of-war reviews"
+   ],
+   "credits": {
+    "lats": 0.4,
+    "forearms": 0.35,
+    "middle back": 0.3,
+    "biceps": 0.3,
+    "glutes": 0.1,
+    "hamstrings": 0.1,
+    "abdominals": 0.1
+   },
+   "changes": [
+    {
+     "muscle": "lats",
+     "from": null,
+     "to": 0.4,
+     "paper": null,
+     "why": "New profile. Estimated from a light horizontal pull (row precedent: lats .8, middle back 1.0, biceps .45) scaled to about 0.4 because hand-over-hand rope pulling is moderate-load, not a controlled row."
+    },
+    {
+     "muscle": "forearms",
+     "from": null,
+     "to": 0.35,
+     "paper": null,
+     "why": "New profile. Estimated from a light horizontal pull (row precedent: lats .8, middle back 1.0, biceps .45) scaled to about 0.4 because hand-over-hand rope pulling is moderate-load, not a controlled row."
+    },
+    {
+     "muscle": "middle back",
+     "from": null,
+     "to": 0.3,
+     "paper": null,
+     "why": "New profile. Estimated from a light horizontal pull (row precedent: lats .8, middle back 1.0, biceps .45) scaled to about 0.4 because hand-over-hand rope pulling is moderate-load, not a controlled row."
+    },
+    {
+     "muscle": "biceps",
+     "from": null,
+     "to": 0.3,
+     "paper": null,
+     "why": "New profile. Estimated from a light horizontal pull (row precedent: lats .8, middle back 1.0, biceps .45) scaled to about 0.4 because hand-over-hand rope pulling is moderate-load, not a controlled row."
+    },
+    {
+     "muscle": "glutes",
+     "from": null,
+     "to": 0.1,
+     "paper": null,
+     "why": "New profile. Estimated from a light horizontal pull (row precedent: lats .8, middle back 1.0, biceps .45) scaled to about 0.4 because hand-over-hand rope pulling is moderate-load, not a controlled row."
+    },
+    {
+     "muscle": "hamstrings",
+     "from": null,
+     "to": 0.1,
+     "paper": null,
+     "why": "New profile. Estimated from a light horizontal pull (row precedent: lats .8, middle back 1.0, biceps .45) scaled to about 0.4 because hand-over-hand rope pulling is moderate-load, not a controlled row."
+    },
+    {
+     "muscle": "abdominals",
+     "from": null,
+     "to": 0.1,
+     "paper": null,
+     "why": "New profile. Estimated from a light horizontal pull (row precedent: lats .8, middle back 1.0, biceps .45) scaled to about 0.4 because hand-over-hand rope pulling is moderate-load, not a controlled row."
+    }
+   ],
+   "note": "A hand-over-hand horizontal pull. No study exists; credits are estimates from row work, held low.",
+   "confidence": "low"
+  }
+ ],
+ "unresolved": [
+  "Muyor, Lopez-Minarro & Alacid 2022, Appl Sci 12(21):11138 (DOI 10.3390/app122111138): barbell pullover vs straight-arm pulldown EMG. DOI confirmed with doi.py but no abstract was readable in the permitted tools, so it is not cited; only described via Di Fonza 2026 review.",
+  "Alizadehkhaiyat 2015, Int J Sports Phys Ther 10(5):645 (PMID 26491615): EMG of shoulder internal-rotation exercises incl. lats and pecs. No DOI in PubMed or Crossref, so not cited.",
+  "Mixed members in med-ball-throw: Backward Medicine Ball Throw (hip/back throw) and Supine One-Arm/Two-Arm Overhead Throws (abs) differ from the overhead throws; kept together as assigned.",
+  "Every credit in this file is new (NEW profiles), so the 'changes' entries list each map value with from=null; paper=null where the number is an estimate not tied to one study."
+ ]
+}

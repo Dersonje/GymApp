@@ -1,0 +1,8 @@
+[Unit]
+Description=Gym Tracker daily database backup
+
+[Service]
+Type=oneshot
+EnvironmentFile=@ENV_FILE@
+ExecStart=@NODE@ @APP_DIR@/scripts/backup.mjs
+WorkingDirectory=@APP_DIR@

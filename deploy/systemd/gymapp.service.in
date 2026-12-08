@@ -1,0 +1,13 @@
+[Unit]
+Description=Gym Tracker web app
+After=network.target
+
+[Service]
+EnvironmentFile=@ENV_FILE@
+ExecStart=@NODE@ @APP_DIR@/server/index.mjs
+WorkingDirectory=@APP_DIR@/server
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target
