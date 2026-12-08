@@ -1040,7 +1040,7 @@ app.get('/ca.crt', (_req, res) => {
   if (!existsSync(TLS_CA)) return res.status(404).send('no CA configured');
   res.setHeader('Content-Type', 'application/x-x509-ca-cert');
   res.setHeader('Cache-Control', 'no-cache');
-  res.sendFile(TLS_CA);
+  res.sendFile(TLS_CA, { dotfiles: 'allow' }); // the default refuses paths under ~/.local
 });
 
 // ---------- static ----------
@@ -1057,7 +1057,7 @@ if (existsSync(WEB_DIST)) {
   // SPA fallback for client-side routes (Express 5: no bare '*')
   app.use((req, res, next) => {
     if (req.method === 'GET' && !req.path.startsWith('/api/') && req.accepts('html')) {
-      return res.sendFile(join(WEB_DIST, 'index.html'), { headers: { 'Cache-Control': 'no-cache' } });
+      return res.sendFile(join(WEB_DIST, 'index.html'), { headers: { 'Cache-Control': 'no-cache' }, dotfiles: 'allow' });
     }
     next();
   });
