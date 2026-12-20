@@ -8,3 +8,5 @@ noreply@anthropic\.com
 # Example values in the install guide and settings template.
 docs/INSTALL\.md:.*192\.168\.1\.(0/24|20)\b
 gymapp\.env\.example:.*/home/you\b
+# Commits made with GitHub's private noreply addresses. Both sides of the line must be one.
+^identity [0-9a-f]+: [^<]*<[^>@]+@users\.noreply\.github\.com> / [^<]*<([^>@]+@users\.noreply\.github\.com|noreply@github\.com)>$

@@ -1,0 +1,15 @@
+# Monthly update pull requests, small updates grouped into one per folder.
+# Security updates are separate: turn them on in the repo's security settings.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directories: [/server, /web]
+    schedule:
+      interval: monthly
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

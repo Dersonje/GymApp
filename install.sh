@@ -195,10 +195,15 @@ if [ "$NO_SYSTEMD" = 0 ]; then
 fi
 
 # ---------- 7. repo hygiene ----------
-if [ -d "$APP_DIR/.git" ] && [ ! -e "$APP_DIR/.git/hooks/pre-commit" ]; then
-  printf '#!/bin/sh\nexec "$(git rev-parse --show-toplevel)/scripts/check-pii.sh"\n' > "$APP_DIR/.git/hooks/pre-commit"
-  chmod +x "$APP_DIR/.git/hooks/pre-commit"; echo "pre-commit hook: scripts/check-pii.sh"
-fi
+add_hook() { # name, script: never replaces a hook that is already there
+  local hook="$APP_DIR/.git/hooks/$1"
+  [ -d "$APP_DIR/.git" ] && [ ! -e "$hook" ] || return 0
+  mkdir -p "$APP_DIR/.git/hooks"
+  printf '#!/bin/sh\nexec "$(git rev-parse --show-toplevel)/scripts/%s"\n' "$2" > "$hook"
+  chmod +x "$hook"; echo "$1 hook: scripts/$2"
+}
+add_hook pre-commit check-pii.sh
+add_hook pre-push pre-push.sh
 
 # ---------- 8. check ----------
 if [ "$NO_SYSTEMD" = 0 ]; then

@@ -99,7 +99,8 @@ The script:
    adds what's missing and never replaces your data.
 5. creates the local CA and server certificate
 6. installs and starts the systemd user units, and enables linger
-7. installs a pre-commit leak check
+7. installs two git hooks: a personal-information check before each commit, and that check plus the
+   tests before each push
 8. waits for the server and prints the phone steps
 
 Re-running it is safe, and it's also how you upgrade.

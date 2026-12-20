@@ -152,6 +152,17 @@ cd web && npm run dev              # Vite dev server (proxy /api to a running se
 cd web && npm run build && bin/gym restart
 ```
 
+Before you commit:
+1. Look at what will be published: `git status`, then `git diff --staged`.
+2. Use made-up names, weights and body stats in tests, examples and screenshots. The automatic
+   checks can't tell real numbers from invented ones.
+3. Keep each commit to one change, and use a branch and pull request for bigger ones.
+
+`install.sh` sets up git hooks that check for personal information before each commit, and run that
+check over the whole history plus the tests before each push. GitHub Actions
+(`.github/workflows/ci.yml`) builds the app, runs the tests and scans for secrets on every push to
+`main` and every pull request. If a secret is ever pushed, replace it; deleting the commit isn't enough.
+
 Tests build a fixture library from the pinned sources (cached in `.cache/`) and never read an
 install's database. Pure logic sits in import-free modules (`web/src/workoutReview.ts`,
 `startingWeights.ts`, `planSummary.ts`, …) so Node can test it directly.
