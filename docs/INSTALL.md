@@ -4,6 +4,24 @@ Two ways in: run `./install.sh`, or follow [Manual install](#manual-install) ste
 end in the same place: a Node server under a systemd **user** service (no root), one SQLite
 file, a local HTTPS certificate, and nightly backups.
 
+## What you are setting up
+
+| Part | What it is | Set up by |
+|---|---|---|
+| Server | one Node process, `server/index.mjs`, kept running by systemd | `install.sh`, or manual steps 1-3 and 6 |
+| Database | one SQLite file, `gym.db`; no database server | created on first start, filled by `bin/gym seed` (manual step 4) |
+| Web app | static files in `web/dist`, served by the same Node process; no nginx or Apache needed | `npm run build` (manual step 2), then [Phone setup](#phone-setup) |
+
+On a fresh Debian or Ubuntu server, install the basics first:
+```bash
+sudo apt update && sudo apt install -y git curl openssl tar xz-utils
+```
+Run everything else as a normal user, not root.
+
+**Already running Gym Tracker on this machine?** Running `install.sh` again as the same user upgrades
+that install: it backs up the database, then keeps it. To try a second copy without touching the first,
+see [Trying it next to an existing install](#trying-it-next-to-an-existing-install).
+
 ## Bill of materials
 
 ### Hardware
@@ -56,7 +74,7 @@ exercise datasets from GitHub.
 ## Quick install
 
 ```bash
-git clone <this repo> ~/gymapp && cd ~/gymapp
+git clone https://github.com/Dersonje/GymApp.git ~/gymapp && cd ~/gymapp
 ./install.sh
 ```
 
@@ -97,7 +115,7 @@ with `node -v`.
 
 ### 2. Code, dependencies, build
 ```bash
-git clone <this repo> ~/gymapp && cd ~/gymapp
+git clone https://github.com/Dersonje/GymApp.git ~/gymapp && cd ~/gymapp
 (cd server && npm ci)
 (cd web && npm ci && npm run build)        # produces web/dist, which the server serves
 ```
@@ -133,6 +151,7 @@ need to reinstall anything.
 ### 6. systemd user services
 Fill in the templates in `deploy/systemd/` and install them:
 ```bash
+mkdir -p ~/.config/systemd/user
 for f in deploy/systemd/*.in; do
   sed -e "s#@APP_DIR@#$PWD#g" -e "s#@NODE@#$(command -v node)#g" \
       -e "s#@ENV_FILE@#$HOME/.config/gymapp/gymapp.env#g" "$f" > ~/.config/systemd/user/$(basename "$f" .in)
@@ -149,6 +168,31 @@ sudo loginctl enable-linger "$USER"      # start at boot without logging in (onc
 
 No systemd? Run `set -a; . ~/.config/gymapp/gymapp.env; set +a; node server/index.mjs` under
 any supervisor you like, and schedule `node scripts/backup.mjs` daily.
+
+### 7. Check that it works
+```bash
+bin/gym status                                         # service state, URLs, where the data is
+curl -s http://127.0.0.1:8080/api/settings             # JSON: the server and database are up
+curl -s http://127.0.0.1:8080/ | grep -i '<title>'     # the web app is being served
+```
+Then open `http://<server-ip>:8080` in a browser on the same network, and do the [Phone setup](#phone-setup).
+
+## Trying it next to an existing install
+
+Use a separate checkout, settings file, data folder, certificate folder and ports, and leave systemd out
+of it. The service names are fixed, so a second systemd install under the same user would replace the first.
+```bash
+git clone https://github.com/Dersonje/GymApp.git ~/gymapp-test && cd ~/gymapp-test
+export GYM_ENV_FILE="$HOME/gymapp-test-data/gymapp.env"
+mkdir -p ~/gymapp-test-data
+./install.sh --no-systemd --no-images --data-dir ~/gymapp-test-data/data \
+  --tls-dir ~/gymapp-test-data/tls --port 18080 --https-port 18443
+set -a; . "$GYM_ENV_FILE"; set +a
+"$GYM_NODE" server/index.mjs                           # Ctrl+C stops it
+```
+Set `GYM_ENV_FILE` **before** running anything: without it, `install.sh` and `bin/gym` use the real
+install's settings and database. When you're done, close that terminal and delete `~/gymapp-test` and
+`~/gymapp-test-data`.
 
 ## Networking
 

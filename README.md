@@ -23,7 +23,7 @@ SQLite file, no cloud account.
 On any always-on Linux box with systemd (a Raspberry Pi 4/5 is plenty):
 
 ```bash
-git clone <this repo> gymapp && cd gymapp
+git clone https://github.com/Dersonje/GymApp.git gymapp && cd gymapp
 ./install.sh                     # see ./install.sh --help for options
 ```
 
